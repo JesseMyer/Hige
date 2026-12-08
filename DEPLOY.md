@@ -255,3 +255,20 @@ for the anchor form used by confirmed members:
 
 **Cloudflare Worker** (if using live status) — add the lowercase login to
 the `logins` array in section 4.
+
+
+---
+
+## 10. Holiday 2026 theme and the archive
+
+- **Holiday layer** lives in one block at the end of the `<style>` in `index.html`
+  (marked `HOLIDAY 2026`), plus the `#snow` canvas, the `.lights` strip under the nav,
+  and the snow script at the end of the page. Delete those to return to the base look.
+- **Snow** respects `prefers-reduced-motion`, pauses in background tabs, and has a
+  footer toggle saved per device (`hige.snow`).
+- **Countdown** target is one line: `Date.parse('2026-12-11T19:00:00Z')` (PoE2 1.0,
+  11:00 PST). At zero the tile flips itself to "Live".
+- **Archive**: each retired front page is kept whole under `archive/`
+  (`archive/2026-09.html` is the Wardogs / End Times / Slop Lab build) and linked
+  from The Vault section and the footer. To archive the next one, copy `index.html`
+  into `archive/`, prefix its `img/`, `audio/`, `video/` and `watch.html` paths with `../`.

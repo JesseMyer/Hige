@@ -3,21 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>HIGE.GG</title>
-<meta name="description" content="HIGE. Est. 1995. WARDOGS on NA Central, Lords of the End Times, EverQuest Legends, NCAA Dynasty. Multi-stream live.">
-<meta name="theme-color" content="#08090b">
+<title>HIGE.GG | Gaming Clan Since 1995: PoE2 1.0, EQ Legends Kunark</title>
+<meta name="description" content="HIGE is a gaming clan running since 1995. This week: EverQuest Legends Rulers of Kunark, Path of Exile 2 1.0, our Enshrouded builds, and crew streams on one grid.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="HIGE">
+<meta name="theme-color" content="#070a0f">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://hige.gg/">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="HIGE.GG">
-<meta property="og:title" content="HIGE.GG">
-<meta property="og:description" content="Est. 1995. Thirty years deep. Rolling deep on NA Central.">
+<meta property="og:title" content="HIGE.GG | Gaming Clan Since 1995">
+<meta property="og:description" content="Launch week: Rulers of Kunark and Path of Exile 2 1.0. Plus Hige Hold, Myervale and Harold's Castle from our Enshrouded server. Happy holidays from the Hold.">
 <meta property="og:url" content="https://hige.gg/">
 <meta property="og:image" content="https://hige.gg/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The HIGE.GG crest over the clan's snow-dusted Enshrouded town">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HIGE.GG | Gaming Clan Since 1995">
+<meta name="twitter:description" content="Launch week: Rulers of Kunark and Path of Exile 2 1.0. Enshrouded builds, crew streams, thirty years deep.">
+<meta name="twitter:image" content="https://hige.gg/og-image.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="img/hige-seal.webp" type="image/webp">
-<link rel="preload" as="image" href="img/hero-wardogs.webp" fetchpriority="high">
-<link rel="preload" as="image" href="img/hige-logo.webp" fetchpriority="high">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="preload" as="image" href="img/hero-myervale.webp" imagesrcset="img/hero-myervale-960.webp 960w, img/hero-myervale.webp 1920w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" href="img/hige-logo-524.webp" fetchpriority="high">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://hige.gg/#org","name":"HIGE","alternateName":["HIGE.GG","Hige Gaming"],"url":"https://hige.gg/","logo":"https://hige.gg/icon-512.png","image":"https://hige.gg/og-image.jpg","foundingDate":"1995","description":"A gaming clan running since 1995, active across MMOs, ARPGs, strategy and sports games.","sameAs":["https://www.twitch.tv/HIGEsoot","https://www.twitch.tv/KodyCQ"]},
+{"@type":"WebSite","@id":"https://hige.gg/#site","url":"https://hige.gg/","name":"HIGE.GG","inLanguage":"en-US","publisher":{"@id":"https://hige.gg/#org"}},
+{"@type":"WebPage","@id":"https://hige.gg/#page","url":"https://hige.gg/","name":"HIGE.GG | Gaming Clan Since 1995","isPartOf":{"@id":"https://hige.gg/#site"},"about":{"@id":"https://hige.gg/#org"},"dateModified":"2026-12-08","primaryImageOfPage":"https://hige.gg/og-image.jpg"}
+]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=Cinzel+Decorative:wght@700;900&family=Spectral:wght@300;400;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
@@ -366,170 +386,300 @@ html.js .rv.in{opacity:1;transform:none;transition:opacity .6s ease,transform .7
   .hero h1 span{opacity:1;transform:none;animation:none}
 }
 section:nth-of-type(n+5){content-visibility:auto;contain-intrinsic-size:1000px}
+
+/* ============================================================
+   HOLIDAY 2026 : frost palette, snow, lights, new sections
+   Remove this block (and #snow / .lights markup) after the season.
+   ============================================================ */
+:root{
+  --void:#070a0f; --pitch:#0b1017; --slab:#121923; --slab2:#19222e;
+  --iron:#27323f; --steel:#4c5b6b; --ash:#93a0ab; --bone:#f1f4f6; --parch:#cfd6dc;
+  --ember:#e2a53a; --ember-lit:#ffc95e; --blood:#b3202a; --blood-lit:#e8473d;
+  --plague:#3f8f5f; --frost:#9fd0e6; --pine:#1f5a3c;
+  --rule:rgba(220,235,245,.14); --grid:rgba(200,225,240,.05);
+}
+.rig .glow{background:
+  radial-gradient(60% 45% at 50% 0%, rgba(159,208,230,.13), transparent 70%),
+  radial-gradient(40% 30% at 12% 100%, rgba(31,90,60,.16), transparent 70%)}
+.skip{position:absolute;left:-9999px;top:0;z-index:300;background:var(--bone);color:#000;padding:10px 14px;font:700 12px/1 'Share Tech Mono',monospace}
+.skip:focus{left:8px;top:8px}
+a:focus-visible,button:focus-visible,.frame:focus-visible,.ens:focus-visible{outline:2px solid var(--frost);outline-offset:3px}
+#snow{position:fixed;inset:0;width:100%;height:100%;z-index:65;pointer-events:none}
+.prog{background:linear-gradient(90deg,var(--blood),var(--frost),var(--plague))}
+.eye{color:var(--frost)}
+.eye::before{background:var(--frost);transform:rotate(45deg)}
+.kick{color:var(--frost);line-height:1.7}
+.hero-l img{filter:saturate(.8) contrast(1.06) brightness(.94) hue-rotate(-6deg)}
+.hero-l::after{background:
+   radial-gradient(62% 48% at 50% 44%, rgba(7,10,15,.18), rgba(7,10,15,.62) 66%, rgba(7,10,15,.88) 100%),
+   linear-gradient(180deg, rgba(10,22,36,.66) 0%, rgba(10,22,36,.18) 26%, rgba(7,10,15,.52) 64%, rgba(7,10,15,.95) 88%, var(--void) 100%)}
+.crest-big{filter:drop-shadow(0 16px 50px rgba(0,0,0,.95)) drop-shadow(0 0 44px rgba(159,208,230,.34))}
+.nav .crest{filter:drop-shadow(0 0 10px rgba(159,208,230,.4))}
+.nav{background:rgba(7,10,15,.8)}
+
+/* string lights under the nav */
+.lights{position:absolute;left:0;right:0;top:100%;height:16px;pointer-events:none;overflow:hidden;
+  background:
+   radial-gradient(circle at 12px 9px,#e8473d 0 3.2px,transparent 4px) 0 0/96px 16px repeat-x,
+   radial-gradient(circle at 36px 11px,#ffc95e 0 3.2px,transparent 4px) 0 0/96px 16px repeat-x,
+   radial-gradient(circle at 60px 9px,#58c98a 0 3.2px,transparent 4px) 0 0/96px 16px repeat-x,
+   radial-gradient(circle at 84px 11px,#9fd0e6 0 3.2px,transparent 4px) 0 0/96px 16px repeat-x;
+  filter:drop-shadow(0 0 5px rgba(255,220,150,.75));animation:twinkle 2.6s ease-in-out infinite alternate}
+.lights::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;
+  background:radial-gradient(ellipse 13px 7px at 12px -1px,transparent 6px,rgba(200,215,225,.3) 6.5px,transparent 7.5px) 0 0/24px 8px repeat-x}
+@keyframes twinkle{0%{opacity:.55}100%{opacity:1}}
+
+/* snow caps on cards */
+.cap::before{content:"";position:absolute;left:0;right:0;top:-1px;height:15px;z-index:3;pointer-events:none;
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='15' viewBox='0 0 260 15'><path d='M0 0h260v5c-9 0-11 6-20 6s-10-5-19-5-9 8-19 8-11-9-21-8-10 5-19 5-9-4-17-4-10 7-20 7-12-8-21-8-9 5-18 5-10-6-19-6-9 9-18 9-11-8-20-8-10 4-17 4S9 5 0 5z' fill='%23eef5fa'/></svg>") 0 0/260px 15px repeat-x;
+  filter:drop-shadow(0 2px 3px rgba(0,0,0,.45));opacity:.95}
+.tile.cap .flag{top:10px}
+
+/* press / GTA headline */
+.press{position:relative;overflow:hidden;border:1px solid var(--iron);isolation:isolate;
+  background:
+   radial-gradient(90% 120% at 100% 0%,rgba(255,94,168,.34),transparent 60%),
+   radial-gradient(80% 120% at 0% 100%,rgba(64,214,208,.24),transparent 62%),
+   linear-gradient(160deg,#1a1026,#0b1017 62%)}
+.press::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;
+  background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 5px)}
+.press-bar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px clamp(16px,3vw,30px);
+  border-bottom:1px solid rgba(255,255,255,.16);font:400 10px/1.4 'Share Tech Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:#f6c9df}
+.press-in{padding:clamp(22px,4vw,44px) clamp(16px,3vw,30px) clamp(24px,4vw,40px)}
+.press-kick{display:inline-block;margin:0 0 14px;padding:7px 11px;background:#ff5ea8;color:#1a0612;
+  font:700 10.5px/1 'Share Tech Mono',monospace;letter-spacing:.24em;text-transform:uppercase}
+.press h2{font-size:clamp(28px,5.6vw,62px);max-width:18ch;text-wrap:balance;
+  background:linear-gradient(100deg,#fff 10%,#ffd3e6 55%,#9ff3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+.press-deck{margin:16px 0 0;max-width:64ch;color:var(--parch);font-size:17px}
+.press-crew{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.press-crew span{font:700 11px/1 'Share Tech Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:#fff;
+  padding:10px 14px;border:1px solid rgba(255,94,168,.55);background:rgba(255,94,168,.12)}
+.press-foot{margin:18px 0 0;font:400 10px/1.5 'Share Tech Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--ash)}
+
+/* embervale */
+.tile.ens{margin:0;cursor:zoom-in}
+.tile.half .body{min-height:clamp(200px,24vw,262px)}
+.tile.ens .shot img{filter:saturate(.95) contrast(1.04)}
+.cd+.stats{margin-top:16px}
+
+/* vault */
+.vault{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1px;background:var(--iron);border:1px solid var(--iron)}
+.vault a{display:block;background:rgba(11,16,23,.95);padding:16px 18px;transition:background .2s,transform .25s var(--ease)}
+.vault a:hover{background:var(--slab2);transform:translateY(-2px)}
+.vault b{display:block;font:600 15px/1.3 Cinzel,serif;color:var(--bone)}
+.vault i{font-style:normal;font:400 10px/1.5 'Share Tech Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ash)}
+.trucker{color:#ffd3e6;border-color:rgba(255,94,168,.5);background:rgba(255,94,168,.1)}
+.snowbtn{background:none;border:0;border-bottom:1px solid var(--rule);padding:0;cursor:pointer;color:var(--ash);
+  font:inherit;letter-spacing:inherit;text-transform:inherit}
+.snowbtn:hover{color:var(--bone)}
+.plate img{opacity:.42}
+.tile.cap .body{padding-top:58px}
+.press h2{max-width:21ch}
+.hero-l img{filter:saturate(.84) contrast(1.05) brightness(1.08) hue-rotate(-6deg)}
+@media(max-width:560px){.eye{letter-spacing:.2em;line-height:1.35}.kick{letter-spacing:.3em}}
+@media(max-width:560px){.cd{gap:6px}.cd div{min-width:0;flex:1 1 0;padding:10px 8px}.cd b{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.lights{animation:none}#snow{display:none}}
 </style>
 </head>
 <body>
 
+<a class="skip" href="#launches">Skip to content</a>
+
 <div class="rig" aria-hidden="true">
   <div class="glow"></div><div class="cols"></div><div class="rows"></div><div class="grain"></div>
 </div>
+<canvas id="snow" aria-hidden="true"></canvas>
 <div class="prog" id="prog" aria-hidden="true"></div>
 
 <nav class="rail" id="rail" aria-label="Section index">
-  <a href="#wardogs"><i>Wardogs</i><s></s></a>
-  <a href="#field"><i>Field</i><s></s></a>
-  <a href="#endtimes"><i>End Times</i><s></s></a>
+  <a href="#launches"><i>Launch Week</i><s></s></a>
+  <a href="#vicecity"><i>Vice City</i><s></s></a>
+  <a href="#embervale"><i>Embervale</i><s></s></a>
   <a href="#board"><i>The Board</i><s></s></a>
   <a href="#dynasty"><i>Dynasty</i><s></s></a>
-  <a href="#lab"><i>Slop Lab</i><s></s></a>
-  <a href="#hall"><i>The Hall</i><s></s></a>
   <a href="#streams"><i>Streams</i><s></s></a>
   <a href="#roster"><i>Roster</i><s></s></a>
+  <a href="#vault"><i>The Vault</i><s></s></a>
 </nav>
 
 <header class="nav">
   <div class="nav-in">
-    <a href="#top" style="display:flex;align-items:center;gap:10px">
-      <img class="crest" src="img/hige-seal.webp" alt="HIGE crest" width="320" height="320">
+    <a href="#top" style="display:flex;align-items:center;gap:10px" aria-label="HIGE home">
+      <img class="crest" src="img/hige-seal-168.webp" alt="HIGE crest" width="320" height="320">
       <span class="wm">HIGE</span>
     </a>
-    <nav>
-      <a href="#wardogs">Wardogs</a>
-      <a href="#field">Field</a>
-      <a href="#endtimes">End Times</a>
+    <nav aria-label="Primary">
+      <a href="#launches">Launch Week</a>
+      <a href="#vicecity">Vice City</a>
+      <a href="#embervale">Embervale</a>
       <a href="#board">The Board</a>
       <a href="#dynasty">Dynasty</a>
-      <a href="#lab">Slop Lab</a>
-      <a href="#hall">The Hall</a>
       <a href="#streams">Streams</a>
       <a href="#roster">Roster</a>
+      <a href="#vault">The Vault</a>
     </nav>
     <a class="live-btn" href="watch.html">Watch</a>
   </div>
+  <div class="lights" aria-hidden="true"></div>
 </header>
 
 <main id="top">
 
 <!-- ================= HERO ================= -->
 <section class="hero" style="padding-top:0">
-  <div class="hero-l" data-par="0.22"><img src="img/hero-wardogs.webp" alt="" width="1280" height="720" fetchpriority="high"></div>
+  <div class="hero-l" data-par="0.22">
+    <img src="img/hero-myervale.webp" srcset="img/hero-myervale-960.webp 960w, img/hero-myervale.webp 1920w" sizes="100vw"
+         alt="Myervale, the HIGE town in Enshrouded, under a wall of waterfalls" width="1920" height="1080" fetchpriority="high">
+  </div>
   <div class="hero-scan"></div>
   <div class="hero-in" id="heroIn">
-    <img class="crest-big" id="crest" src="img/hige-logo.webp" alt="HIGE.GG" width="760" height="895" fetchpriority="high">
+    <img class="crest-big" id="crest" src="img/hige-logo-524.webp" alt="HIGE.GG crest" width="524" height="617" fetchpriority="high">
     <h1 id="wordmark">HIGE</h1>
-    <p class="kick">Est. 1995 · Thirty Years Deep · Still Rolling</p>
+    <p class="kick">Est. 1995 · Thirty Years Deep · Happy Holidays from the Hold</p>
     <div class="cta">
       <a class="btn hot" href="watch.html">Watch the Grid</a>
-      <a class="btn" href="#wardogs">The Convoy</a>
-      <a class="btn" href="#board">The Board</a>
+      <a class="btn" href="#launches">Launch Week</a>
+      <a class="btn" href="#embervale">Hige Hold</a>
     </div>
   </div>
 </section>
 
 <div class="ticker" aria-hidden="true">
   <div>
-    <span>Breaker breaker · <b>&lt;HIGE&gt;</b> rolling on NA Central</span>
-    <span>Haul the cargo · <b>build the FOB</b> · hold the zone</span>
-    <span><b>End Times</b> 24.09 · four lords, one apocalypse</span>
-    <span>Norrath <b>cleared</b> · D0 to D4 · BiS across the roster</span>
-    <span>Merch store <b>coming soon</b></span>
-    <span>Breaker breaker · <b>&lt;HIGE&gt;</b> rolling on NA Central</span>
-    <span>Haul the cargo · <b>build the FOB</b> · hold the zone</span>
-    <span><b>End Times</b> 24.09 · four lords, one apocalypse</span>
-    <span>Norrath <b>cleared</b> · D0 to D4 · BiS across the roster</span>
-    <span>Merch store <b>coming soon</b></span>
+    <span>&#10052;&#65038; Happy holidays from <b>&lt;HIGE&gt;</b></span>
+    <span><b>Rulers of Kunark</b> is live · level 55 · 27 zones</span>
+    <span><b>Path of Exile 2</b> 1.0 · 11 Dec · free to play</span>
+    <span>Embervale <b>beaten</b> · Hige Hold still under the chisel</span>
+    <span>Console crew <b>lost to Leonida</b></span>
+    <span>Tigers vs Pirates <b>this week</b></span>
+    <span>&#10052;&#65038; Happy holidays from <b>&lt;HIGE&gt;</b></span>
+    <span><b>Rulers of Kunark</b> is live · level 55 · 27 zones</span>
+    <span><b>Path of Exile 2</b> 1.0 · 11 Dec · free to play</span>
+    <span>Embervale <b>beaten</b> · Hige Hold still under the chisel</span>
+    <span>Console crew <b>lost to Leonida</b></span>
+    <span>Tigers vs Pirates <b>this week</b></span>
   </div>
 </div>
 
-<!-- ================= HEADLINERS ================= -->
-<section id="wardogs">
+<!-- ================= LAUNCH WEEK ================= -->
+<section id="launches">
   <div class="wrap">
-    <div class="head rv"><div><p class="eye">Headliners</p><h2>Two Fronts</h2></div></div>
+    <div class="head rv">
+      <div><p class="eye">Headliners · Launch Week</p><h2>Two Launches, Four Days</h2></div>
+      <p>Kunark opens on the 8th. Wraeclast goes 1.0 on the 11th. Nobody is getting anything else done before the new year.</p>
+    </div>
 
     <div class="tiles duo">
-      <a class="tile big rv tilt" href="#streams">
-        <div class="shot"><img src="img/wardogs-3.webp" alt="WARDOGS" loading="lazy" decoding="async" width="880" height="495"></div>
-        <div class="flag"><b>Live Now</b><b class="cool">NA Central</b><b class="cool">&lt;HIGE&gt;</b></div>
+      <a class="tile big rv tilt cap" href="https://www.everquestlegends.com/news/eql-kunark-producers-letter" target="_blank" rel="noopener">
+        <div class="shot"><img src="img/art-kunark.jpg" alt="Adventurers fighting through the jungles of Kunark, painting by Keith Parkinson" loading="lazy" decoding="async" width="1180" height="517"></div>
+        <div class="flag"><b>Live</b><b class="cool">8 Dec</b><b class="cool">&lt;Hige&gt;</b></div>
         <span class="bk tl"></span><span class="bk br"></span>
         <div class="body">
-          <p class="sub">The Surprise · Bulkhead · Team17</p>
-          <h3>WARDOGS</h3>
-          <p>Nobody saw this one coming and now everybody is in it, Kody and Harold excepted. Hundred players, three teams, one enormous sandbox: we run cargo, we build, we hold the hot zone until the multiplier pays. Tagged <b style="color:var(--ember-lit)">&lt;HIGE&gt;</b>, parked on NA Central, rolling deep.</p>
+          <p class="sub">EverQuest Legends · First Expansion</p>
+          <h3>Rulers of Kunark</h3>
+          <p>We finished Norrath in the fall: every encounter on the highest difficulty, best-in-slot across the roster. Now there is a whole continent we have not broken yet. Harold never logged out, so he has a head start.</p>
           <div class="stats">
-            <div><b>100</b><i>Players / Server</i></div>
-            <div><b>256 km²</b><i>Sandbox</i></div>
-            <div><b>3</b><i>Teams</i></div>
-            <div><b>NA Central</b><i>Region</i></div>
+            <div><b>55</b><i>Level Cap</i></div>
+            <div><b>27</b><i>Zones</i></div>
+            <div><b>Reworked</b><i>Class Epics</i></div>
+            <div><b>Reincarnation</b><i>New System</i></div>
           </div>
         </div>
       </a>
 
-      <a class="tile big rv tilt" href="#endtimes">
-        <div class="shot"><img src="img/tww3-bg.webp" alt="Total War WARHAMMER III" loading="lazy" decoding="async" width="1280" height="720"></div>
-        <div class="flag"><b class="gold">24 Sept</b><b class="cool">Countdown</b></div>
+      <a class="tile big rv tilt cap" href="https://store.steampowered.com/app/2694490/Path_of_Exile_2/" target="_blank" rel="noopener">
+        <div class="shot"><img src="img/poe2-1.webp" alt="Path of Exile 2 boss fight" loading="lazy" decoding="async" width="1280" height="720"></div>
+        <div class="flag"><b class="gold" id="poeFlag">11 Dec</b><b class="cool" id="poeFlag2">Countdown</b></div>
         <span class="bk tr"></span><span class="bk bl"></span>
         <div class="body">
-          <p class="sub">Total War: WARHAMMER III</p>
-          <h3>Lords of the End Times</h3>
-          <p>The largest expansion the series has shipped, and the reason this site gets torn down and rebuilt again in a week. Co-op campaigns, four-way streams, and a whole lot of pre-patch Ham while we wait.</p>
-          <div class="cd" id="cd">
+          <p class="sub">Path of Exile 2 · Full Release</p>
+          <h3>Wraeclast Goes 1.0</h3>
+          <p>Two years of early access end Friday at 2 PM Eastern. Six acts, two new classes, a fresh league, and the price drops to free, so there are no excuses left.</p>
+          <div class="cd" id="cd" role="timer" aria-label="Countdown to Path of Exile 2 1.0">
             <div><b data-cd="d">--</b><i>Days</i></div>
             <div><b data-cd="h">--</b><i>Hrs</i></div>
             <div><b data-cd="m">--</b><i>Min</i></div>
             <div><b data-cd="s">--</b><i>Sec</i></div>
           </div>
+          <div class="stats">
+            <div><b>Acts 5 + 6</b><i>Campaign Complete</i></div>
+            <div><b>Shadow · Duelist</b><i>New Classes</i></div>
+            <div><b>Conquerors</b><i>of Wraeclast League</i></div>
+            <div><b>Free</b><i>To Play</i></div>
+          </div>
         </div>
       </a>
     </div>
   </div>
 </section>
 
-<!-- ================= FIELD NOTES ================= -->
-<section id="field" style="padding-top:0">
+<!-- ================= GTA VI HEADLINE ================= -->
+<section id="vicecity" style="padding-top:0">
   <div class="wrap">
-    <div class="head rv">
-      <div><p class="eye">Wardogs · From the Field</p><h2>Contact Reports</h2></div>
-      <p>Screenshots off the crew's own screens. NA Central, tagged &lt;HIGE&gt;, mostly going well.</p>
-    </div>
-    <div class="field rv">
-      <figure class="shotcard"><img src="img/wd-grass.webp" alt="Prone in the grass beside a body" loading="lazy" decoding="async" width="1200" height="675"><figcaption>Prone in the weeds · JaeDaedae one metre out</figcaption></figure>
-      <figure class="shotcard"><img src="img/wd-scope.webp" alt="Enemy through a 4x scope" loading="lazy" decoding="async" width="1200" height="675"><figcaption>Glass on him at three metres · "safe zone"</figcaption></figure>
-      <figure class="shotcard"><img src="img/wd-truck.webp" alt="Full squad inside a truck" loading="lazy" decoding="async" width="1200" height="675"><figcaption>Full truck, control Manticore, 2.5 km to HQ</figcaption></figure>
-      <figure class="shotcard"><img src="img/wd-tree.webp" alt="A Ural truck standing vertically in a tree" loading="lazy" decoding="async" width="1200" height="675"><figcaption>The Ural found a tree · Soot was driving</figcaption></figure>
-    </div>
+    <article class="press rv">
+      <div class="press-bar"><span>The Hige Herald</span><span>Console Desk</span><span>Vice City, Leonida</span></div>
+      <div class="press-in">
+        <p class="press-kick">Breaking</p>
+        <h2>Four Controllers Missing, Last Seen Headed for Leonida</h2>
+        <p class="press-deck">Everyone with a console is playing Grand Theft Auto VI. Tat, Soot, Higgins and Pugh went in at launch and have filed no reports since. The PC-only half of the roster is holding the line and waiting on a port date that Rockstar has not announced.</p>
+        <div class="press-crew" aria-label="Console crew">
+          <span>Tat</span><span>Soot</span><span>Higgins</span><span>Pugh</span>
+        </div>
+        <p class="press-foot">Grand Theft Auto VI · PS5 and Xbox Series X|S · out since 19 Nov</p>
+      </div>
+    </article>
   </div>
 </section>
 
-<!-- ================= END TIMES ================= -->
-<section id="endtimes" style="padding-top:0">
+<!-- ================= EMBERVALE ================= -->
+<section id="embervale" style="padding-top:0">
   <div class="wrap">
-    <div class="tile deep rv">
-      <div class="shot" data-par="0.10"><img src="img/nagash-bg.webp" alt="Nagash and the undead legions" loading="lazy" decoding="async" width="1400" height="788"></div>
-      <span class="bk tl"></span><span class="bk tr"></span><span class="bk bl"></span><span class="bk br"></span>
-      <div class="body" style="min-height:auto">
-        <p class="sub">Four Lords · One Apocalypse</p>
-        <h3 style="font-size:clamp(20px,2.6vw,32px)">Who We're Taking</h3>
-        <div class="et-split" style="margin-top:20px">
-        <figure class="poster" style="margin:0">
-          <img src="img/nagash-art.webp" alt="Nagash, Supreme Lord of the Undead" loading="lazy" decoding="async" width="820" height="1448">
-          <figcaption>Nagash · Supreme Lord of the Undead</figcaption>
+    <div class="head rv">
+      <div><p class="eye">Enshrouded 1.0 · Cleared</p><h2>Embervale, Beaten</h2></div>
+      <p>We beat Enshrouded 1.0 and had a blast doing it. The credits rolled; the building did not stop. Screenshots straight off the HIGE dedicated server.</p>
+    </div>
+
+    <div class="tiles duo">
+      <figure class="tile big rv cap ens" data-open="0">
+        <div class="shot"><img src="img/ens-hold-wheel-sm.webp" srcset="img/ens-hold-wheel-sm.webp 960w, img/ens-hold-wheel.webp 1920w" sizes="(max-width:940px) 100vw, 640px" alt="Inside Hige Hold: a waterfall drops past a waterwheel into a lantern-lit dwarven hall" loading="lazy" decoding="async" width="960" height="529"></div>
+        <div class="flag"><b class="gold">In Progress</b><b class="cool">Veilwater Basin</b></div>
+        <span class="bk tl"></span><span class="bk br"></span>
+        <figcaption class="body">
+          <p class="sub">The Clan Seat</p>
+          <h3>Hige Hold</h3>
+          <p>A dwarven mountain in Veilwater Basin, hollowed out one block at a time. Waterwheel, waterfall, brass and stained glass on the inside; a lot of rock still to move.</p>
+        </figcaption>
+      </figure>
+
+      <div class="tiles" style="grid-template-rows:1fr 1fr">
+        <figure class="tile rv cap ens half" data-open="2">
+          <div class="shot"><img src="img/ens-myervale-sm.webp" alt="Myervale: half-timbered houses with red tile roofs beneath a cliff of waterfalls" loading="lazy" decoding="async" width="960" height="540"></div>
+          <div class="flag"><b class="green">Rebuilt</b><b class="cool">Pikki &amp; Soot</b></div>
+          <figcaption class="body">
+            <h3>Myervale</h3>
+            <p>Pikki and Soot tore it down and built it back better: timber frames, red tile, canals, all of it tucked under the falls.</p>
+          </figcaption>
         </figure>
-        <div>
-        <div class="lords" style="margin-top:0">
-          <div class="lord"><img src="img/lord-nagash.webp" alt="Nagash" loading="lazy" decoding="async" width="460" height="215"><span>Nagash · Undead</span></div>
-          <div class="lord"><img src="img/lord-thanquol.webp" alt="Grey Seer Thanquol" loading="lazy" decoding="async" width="460" height="215"><span>Thanquol · Skaven</span></div>
-          <div class="lord"><img src="img/lord-boris.webp" alt="Boris Todbringer" loading="lazy" decoding="async" width="460" height="215"><span>Todbringer · Empire</span></div>
-          <div class="lord"><img src="img/lord-glottkin.webp" alt="The Glottkin" loading="lazy" decoding="async" width="460" height="215"><span>The Glottkin · Nurgle</span></div>
-        </div>
-        <div class="stats">
-          <div><b>Neferata</b><i>Free Lord + VC Overhaul</i></div>
-          <div><b>Chaos Invasion</b><i>Endgame</i></div>
-          <div><b>Vermintide</b><i>Endgame</i></div>
-          <div><b>Nagash Rises</b><i>Endgame</i></div>
-        </div>
-        </div>
-        </div>
+        <figure class="tile rv cap ens half" data-open="5">
+          <div class="shot"><img src="img/ens-castle-sm.webp" alt="Harold's Castle: a stepped stone keep with torches, green roofs and a tall tower" loading="lazy" decoding="async" width="960" height="540"></div>
+          <div class="flag"><b class="cool">Harold</b></div>
+          <figcaption class="body">
+            <h3>Harold's Castle</h3>
+            <p>Stepped keep, torchlit walls, a tower you can see from the next biome. Harold builds like he raids: thoroughly.</p>
+          </figcaption>
+        </figure>
       </div>
+    </div>
+
+    <p class="hint rv" style="margin:26px 0 12px">Click any plate to open it full size · drag the rail to scroll</p>
+    <div class="rail-x rv" id="hallRail">
+      <figure class="frame" data-full="img/ens-hold-wheel.webp"><img src="img/ens-hold-wheel-sm.webp" alt="Hige Hold interior with waterwheel and waterfall" loading="lazy" decoding="async" width="960" height="529"><span class="zoom mono">+</span><figcaption><b>Hige Hold, the Wheel Hall</b>Veilwater Basin · in progress</figcaption></figure>
+      <figure class="frame" data-full="img/ens-hold-cave.webp"><img src="img/ens-hold-cave-sm.webp" alt="A torchlit cavern being dug out inside the mountain" loading="lazy" decoding="async" width="960" height="422"><span class="zoom mono">+</span><figcaption><b>The Hollowing</b>Where the next hall goes</figcaption></figure>
+      <figure class="frame" data-full="img/ens-myervale.webp"><img src="img/ens-myervale-sm.webp" alt="Myervale rooftops in daylight beneath the waterfalls" loading="lazy" decoding="async" width="960" height="540"><span class="zoom mono">+</span><figcaption><b>Myervale</b>Rebuilt by Pikki and Soot</figcaption></figure>
+      <figure class="frame" data-full="img/ens-myervale-2.webp"><img src="img/ens-myervale-2-sm.webp" alt="Myervale from above in the shade of the cliff" loading="lazy" decoding="async" width="960" height="540"><span class="zoom mono">+</span><figcaption><b>Myervale, From the Cliff</b>Canals, stairs and too many roof tiles</figcaption></figure>
+      <figure class="frame" data-full="img/ens-greenhouse.webp"><img src="img/ens-greenhouse-sm.webp" alt="A lantern-lit greenhouse full of potted flowers and seedling tables" loading="lazy" decoding="async" width="960" height="540"><span class="zoom mono">+</span><figcaption><b>The Greenhouse</b>Lanterns, seedlings, one gnome on watch</figcaption></figure>
+      <figure class="frame" data-full="img/ens-castle.webp"><img src="img/ens-castle-sm.webp" alt="Harold's Castle keep and tower" loading="lazy" decoding="async" width="960" height="540"><span class="zoom mono">+</span><figcaption><b>Harold's Castle</b>The keep and the tower</figcaption></figure>
+      <figure class="frame" data-full="img/ens-fountain.webp"><img src="img/ens-fountain-sm.webp" alt="A flowered stone fountain in a castle courtyard at sunset" loading="lazy" decoding="async" width="960" height="540"><span class="zoom mono">+</span><figcaption><b>The Courtyard Fountain</b>Three spouts, a lot of morning glory</figcaption></figure>
     </div>
   </div>
 </section>
@@ -541,65 +691,35 @@ section:nth-of-type(n+5){content-visibility:auto;contain-intrinsic-size:1000px}
 
     <div class="tiles trio">
 
-      <a class="tile mid rv tilt" href="#wardogs">
-        <div class="shot"><img src="img/wd-tree.webp" alt="WARDOGS" loading="lazy" decoding="async" width="1200" height="675"></div>
-        <div class="flag"><b>Live Now</b></div>
+      <div class="tile mid rv tilt cap">
+        <div class="shot"><img src="img/tww3-bg.webp" alt="Total War: WARHAMMER III" loading="lazy" decoding="async" width="1280" height="720"></div>
+        <div class="flag"><b class="green">Holiday Campaign</b><b class="cool">Off and On</b></div>
         <div class="body">
-          <p class="sub">Everyone but Kody and Harold</p>
-          <h3>WARDOGS</h3>
-          <p>Cargo runs, base building, and holding the zone on NA Central. The whole clan, most nights.</p>
-        </div>
-      </a>
-
-      <a class="tile mid rv tilt" href="#lab">
-        <div class="shot"><img src="img/eql-jade.webp" alt="EverQuest Legends" loading="lazy" decoding="async" width="1500" height="804"></div>
-        <div class="flag"><b class="green">Cleared</b><b class="cool">Qeynos</b></div>
-        <div class="body">
-          <p class="sub">EverQuest Legends</p>
-          <h3>Norrath, Finished</h3>
-          <p>Every encounter down on the highest difficulty, BiS across the roster. Harold is still in there most nights unlocking more classes, and raids still fire on a weeknight when the mood takes us.</p>
-        </div>
-      </a>
-
-      <a class="tile mid rv tilt" href="https://store.steampowered.com/app/1295660/" target="_blank" rel="noopener">
-        <div class="shot"><img src="img/civ7.webp" alt="Civilization VII" loading="lazy" decoding="async" width="880" height="495"></div>
-        <div class="flag"><b class="cool">On Deck</b></div>
-        <div class="body">
-          <p class="sub">Kody &amp; Soot</p>
-          <h3>Civilization VII</h3>
-          <p>Patch 1.5 landed with new leaders, new maps and a true-start Earth. Queued up for the next quiet week.</p>
-        </div>
-      </a>
-
-      <a class="tile mid rv tilt" href="https://twitch.tv/KodyCQ" target="_blank" rel="noopener">
-        <div class="shot"><img src="img/herosiege-kody.webp" alt="Hero Siege run from Kody" loading="lazy" decoding="async" width="1062" height="873"></div>
-        <div class="flag"><b class="green">Climbed</b></div>
-        <div class="body">
-          <p class="sub">Kody · Solo Ladder</p>
-          <h3>Hero Siege</h3>
-          <p>Kody climbed the ladder like a champ, on stream, the whole way up. Twenty thousand gold into the gamba machine and no regrets.</p>
-        </div>
-      </a>
-
-      <a class="tile mid rv tilt" href="https://store.steampowered.com/app/1203620/" target="_blank" rel="noopener">
-        <div class="shot"><img src="img/enshrouded-2.webp" alt="Enshrouded" loading="lazy" decoding="async" width="880" height="495"></div>
-        <div class="flag"><b class="cool">October</b></div>
-        <div class="body">
-          <p class="sub">On Deck</p>
-          <h3>Enshrouded 1.0</h3>
-          <p>We already put real hours into Higetown. A proper 1.0 is worth showing up for.</p>
-        </div>
-      </a>
-
-      <div class="tile mid rv tilt">
-        <div class="shot"><img src="img/valheim-1.webp" alt="Valheim Deep North" loading="lazy" decoding="async" width="1000" height="563"></div>
-        <div class="flag"><b class="cool">Passing</b></div>
-        <div class="body">
-          <p class="sub">Not This Time</p>
-          <h3>Valheim 1.0</h3>
-          <p>Deep North looks amazing, and we still can't get there. The curse of early access got them: we played so much already that a 1.0 badge doesn't move the needle. Maybe later.</p>
+          <p class="sub">Total War: WARHAMMER III</p>
+          <h3>North vs Chaos</h3>
+          <p>Still playing, off and on. A holiday campaign is in the mix: the good guys up north against Chaos, with eggnog.</p>
         </div>
       </div>
+
+      <a class="tile mid rv tilt cap" href="#dynasty">
+        <div class="shot"><img src="img/ncaa-poster.webp" alt="Memphis Tigers player in NCAA 27" loading="lazy" decoding="async" width="1000" height="562"></div>
+        <div class="flag"><b>This Week</b></div>
+        <div class="body">
+          <p class="sub">NCAA 27 · Soot &amp; Pugh</p>
+          <h3>Tigers vs Pirates</h3>
+          <p>The dynasty rolls on. Memphis and ECU meet this week, and one of us is going to be insufferable about it.</p>
+        </div>
+      </a>
+
+      <a class="tile mid rv tilt cap" href="archive/2026-09.html#wardogs">
+        <div class="shot"><img src="img/wd-tree.webp" alt="WARDOGS: a truck standing vertically in a tree" loading="lazy" decoding="async" width="1200" height="675"></div>
+        <div class="flag"><b class="cool">Back Burner</b></div>
+        <div class="body">
+          <p class="sub">NA Central · &lt;HIGE&gt;</p>
+          <h3>WARDOGS</h3>
+          <p>Parked for now. The trucks are fine; the one in the tree is still in the tree. Contact reports live in the Vault.</p>
+        </div>
+      </a>
 
     </div>
   </div>
@@ -609,8 +729,8 @@ section:nth-of-type(n+5){content-visibility:auto;contain-intrinsic-size:1000px}
 <section id="dynasty" style="padding-top:0">
   <div class="wrap">
     <div class="head rv">
-      <div><p class="eye">NCAA Dynasty · 2028 Season</p><h2>Tigers vs Pirates</h2></div>
-      <p>Soot and Pugh, two programs, one dynasty. All of 2027 the schedule kept them apart. 2028 finally put them across from each other, both inside the top 6.</p>
+      <div><p class="eye">NCAA 27 · Dynasty</p><h2>Tigers vs Pirates</h2></div>
+      <p>Soot and Pugh, two programs, one dynasty, still going. Memphis and ECU line up across from each other this week.</p>
     </div>
 
     <div class="dyn-wrap rv">
@@ -622,11 +742,11 @@ section:nth-of-type(n+5){content-visibility:auto;contain-intrinsic-size:1000px}
       </figure>
 
       <div class="matchup">
-        <p class="eye" style="margin:0">The Matchup</p>
+        <p class="eye" style="margin:0">The Matchup · This Week</p>
         <div class="vs">
-          <span><b>Memphis Tigers</b><i>Soot</i><i class="rk">Top 6</i></span>
+          <span><b>Memphis Tigers</b><i>Soot</i></span>
           <span class="x">VS</span>
-          <span><b>ECU Pirates</b><i>Pugh</i><i class="rk">Top 6</i></span>
+          <span><b>ECU Pirates</b><i>Pugh</i></span>
         </div>
         <div class="booth">
           <figure class="booth-art">
@@ -645,61 +765,6 @@ section:nth-of-type(n+5){content-visibility:auto;contain-intrinsic-size:1000px}
   </div>
 </section>
 
-<!-- ================= SLOP LAB ================= -->
-<section id="lab">
-  <div class="wrap">
-    <div class="head rv">
-      <div><p class="eye">Norrath Post-Game</p><h2>The Parse Slop Lab</h2></div>
-      <p>We beat the game, so now we feed EQLogParses to the machines and see what crawls out. Comics, videos, songs, all of it dumber and better than it needs to be.</p>
-    </div>
-
-    <div class="lab rv">
-      <span class="bk tl"></span><span class="bk tr"></span><span class="bk bl"></span><span class="bk br"></span>
-      <div class="lab-art"><img src="img/eql-comic.webp" alt="HIGE raid comic generated from EQ log parses" loading="lazy" decoding="async" width="1700" height="949"></div>
-      <div class="lab-grid">
-        <div class="lab-cell">
-          <h3 style="font-size:20px">Input: The Parse</h3>
-          <p style="color:var(--ash);margin:8px 0 0;font-size:15px">Cazic-Thule and Fright, raw out of the parser. Grimwolf tanking and healing the same fight, because of course.</p>
-          <div class="parse"><img src="img/eql-parse1.webp" alt="DPS, tanking and healing summary for Cazic-Thule" loading="lazy" decoding="async" width="1500" height="350"></div>
-          <div class="parse"><img src="img/eql-parse2.webp" alt="DPS, tanking and healing summary for Fright" loading="lazy" decoding="async" width="1500" height="300"></div>
-        </div>
-        <div class="lab-cell">
-          <h3 style="font-size:20px">Output: Hige Wave</h3>
-          <div class="player">
-            <span class="meta"><b>Fifty-Eight Fights in Hate</b><i>Hige Wave</i></span>
-            <audio controls preload="none" src="audio/fifty-eight-fights-in-hate.mp3"></audio>
-          </div>
-          <div class="parse" style="margin-top:14px"><img src="img/eql-nagafen.webp" alt="Tatimus standing on Lord Nagafen's corpse" loading="lazy" decoding="async" width="1200" height="800"></div>
-          <div class="parse"><img src="img/eql-classes.webp" alt="HIGE class list at level 50" loading="lazy" decoding="async" width="833" height="261"></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= THE HALL ================= -->
-<section id="hall" style="padding-top:0">
-  <div class="wrap">
-    <div class="head rv">
-      <div><p class="eye">The Gallery</p><h2>The Hall</h2></div>
-      <p class="hint">Click any plate to open it full size · drag the rail to scroll</p>
-    </div>
-  </div>
-  <div class="wrap">
-    <div class="rail-x rv" id="hallRail">
-      <figure class="frame" data-full="img/eql-harold.webp"><img src="img/eql-harold.webp" alt="Harold Troutman the Ember" loading="lazy" decoding="async" width="1364" height="768"><span class="zoom mono">+</span><figcaption><b>Harold Troutman, the Ember</b>Still in there, still unlocking classes</figcaption></figure>
-      <figure class="frame" data-full="img/art-frogknight.webp"><img src="img/art-frogknight.webp" alt="Armored frog knight" loading="lazy" decoding="async" width="900" height="740"><span class="zoom mono">+</span><figcaption><b>The Frog Knight</b>Order of the Damp Halberd</figcaption></figure>
-      <figure class="frame" data-full="img/eql-tatimus.webp"><img src="img/eql-tatimus.webp" alt="Tatimus the Coldeye" loading="lazy" decoding="async" width="1024" height="471"><span class="zoom mono">+</span><figcaption><b>Tatimus the Coldeye</b>Data-magik, fizzle-krak</figcaption></figure>
-      <figure class="frame" data-full="img/eql-grimwolf.webp"><img src="img/eql-grimwolf.webp" alt="Grimwolf the Redfist" loading="lazy" decoding="async" width="1024" height="634"><span class="zoom mono">+</span><figcaption><b>Grimwolf the Redfist</b>Sky-high pleasures and spiritual relief</figcaption></figure>
-      <figure class="frame" data-full="img/art-lizards.webp"><img src="img/art-lizards.webp" alt="Two warriors before a wall of fire" loading="lazy" decoding="async" width="1200" height="1019"><span class="zoom mono">+</span><figcaption><b>Plane of Fear, Again</b>Standing where we used to wipe</figcaption></figure>
-      <figure class="frame" data-full="img/eql-warder.webp"><img src="img/eql-warder.webp" alt="Harold's warder, a skunk" loading="lazy" decoding="async" width="1024" height="858"><span class="zoom mono">+</span><figcaption><b>Harold's Warder</b>Undefeated, unwashed</figcaption></figure>
-      <figure class="frame" data-full="img/eql-harold2.webp"><img src="img/eql-harold2.webp" alt="Harold clearing a room of skeletons" loading="lazy" decoding="async" width="1364" height="768"><span class="zoom mono">+</span><figcaption><b>The Warrior's Path</b>Skree, crash, krak</figcaption></figure>
-      <figure class="frame" data-full="img/art-quijibo.webp"><img src="img/art-quijibo.webp" alt="Quijibo fight poster" loading="lazy" decoding="async" width="700" height="1687"><span class="zoom mono">+</span><figcaption><b>Unleash the Eldritch Fury</b>Quijibo, fastest fists in the guild</figcaption></figure>
-      <figure class="frame" data-full="img/eql-tatimus2.webp"><img src="img/eql-tatimus2.webp" alt="Tatimus overseeing kobold workstations" loading="lazy" decoding="async" width="1024" height="414"><span class="zoom mono">+</span><figcaption><b>The Kobold Workstations</b>Tatimus, middle management</figcaption></figure>
-    </div>
-  </div>
-</section>
-
 <!-- ================= STREAMS ================= -->
 <section id="streams">
   <div class="wrap">
@@ -707,12 +772,12 @@ section:nth-of-type(n+5){content-visibility:auto;contain-intrinsic-size:1000px}
 
     <div class="tiles duo">
       <a class="tile sm rv tilt" href="https://twitch.tv/HIGEsoot" target="_blank" rel="noopener">
-        <div class="shot"><img src="img/wd-truck.webp" alt="" loading="lazy" decoding="async" width="1200" height="675"></div>
+        <div class="shot"><img src="img/poe2-bg.webp" alt="" loading="lazy" decoding="async" width="1400" height="789"></div>
         <div class="flag"><b>Active</b></div>
         <div class="body">
           <p class="sub">twitch.tv/HIGEsoot</p>
           <h3>Soot</h3>
-          <p>Chaos Architect. Wardogs convoys, Warhammer campaigns, and Memphis on Saturdays.</p>
+          <p>Chaos Architect. Kunark nights, Wraeclast at launch, and Memphis on Saturdays.</p>
         </div>
       </a>
       <a class="tile sm rv tilt" href="https://twitch.tv/KodyCQ" target="_blank" rel="noopener">
@@ -721,7 +786,7 @@ section:nth-of-type(n+5){content-visibility:auto;contain-intrinsic-size:1000px}
         <div class="body">
           <p class="sub">twitch.tv/KodyCQ</p>
           <h3>Kody</h3>
-          <p>Climbed the Hero Siege ladder and streamed every step of it. Sitting out Wardogs, which we are working on.</p>
+          <p>Climbed the Hero Siege ladder and streamed every step of it.</p>
         </div>
       </a>
     </div>
@@ -740,12 +805,12 @@ section:nth-of-type(n+5){content-visibility:auto;contain-intrinsic-size:1000px}
 <!-- ================= MERCH ================= -->
 <section id="merch" style="padding-top:0">
   <div class="wrap">
-    <div class="merch rv">
+    <div class="merch rv cap">
       <div class="mp" data-par="0.08"><img src="img/art-tavern.webp" alt="" loading="lazy" decoding="async" width="1600" height="464"></div>
       <span class="bk tl"></span><span class="bk tr"></span><span class="bk bl"></span><span class="bk br"></span>
       <p class="eye" style="justify-content:center">The Quartermaster</p>
       <h2 style="font-size:clamp(26px,4.5vw,46px)">Merch Store</h2>
-      <p style="color:var(--parch);max-width:52ch;margin:16px auto 0">Coming soon. The crest and thirty years of inside jokes, printed on things you can actually own. Tell us what belongs on a shirt before we decide for you.</p>
+      <p style="color:var(--parch);max-width:52ch;margin:16px auto 0">Coming soon, and not in time for this year's stockings. The crest and thirty years of inside jokes, printed on things you can actually own.</p>
       <div class="goods">
         <span>Crest Hoodies</span><span>Tees</span><span>Mugs</span><span>Die-Cut Vinyl</span><span>Patches</span><span>Convoy Plates</span>
       </div>
@@ -756,16 +821,33 @@ section:nth-of-type(n+5){content-visibility:auto;contain-intrinsic-size:1000px}
 
 <!-- ================= ROSTER ================= -->
 <section id="roster">
-  <div class="plate" data-par="0.12"><img src="img/art-party.webp" alt="" loading="lazy" decoding="async" width="1600" height="636"></div>
+  <div class="plate" data-par="0.12"><img src="img/art-velious.jpg" alt="" loading="lazy" decoding="async" width="1189" height="460"></div>
   <div class="wrap">
     <div class="head rv">
       <div><p class="eye">The Guild</p><h2>Current Roster</h2></div>
-      <p>&lt;Hige&gt; on Qeynos, &lt;HIGE&gt; on NA Central. Same names, different maps, thirty years running. Hats mark the crew running Wardogs early access.</p>
+      <p>&lt;Hige&gt; in Norrath, &lt;HIGE&gt; everywhere else. Same names, different maps, thirty years running. Tags mark the console crew currently lost in Vice City.</p>
     </div>
     <div class="roster rv" id="rosterGrid"></div>
     <div class="cta" style="justify-content:flex-start;margin-top:26px">
       <a class="btn hot" href="watch.html">Watch the Grid</a>
-      <a class="btn" href="#wardogs">Join the Convoy</a>
+      <a class="btn" href="#launches">Launch Week</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= THE VAULT ================= -->
+<section id="vault" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv">
+      <div><p class="eye">Archive</p><h2>The Vault</h2></div>
+      <p>Nothing gets deleted around here. The fall 2026 front page is kept whole, exactly as it ran.</p>
+    </div>
+    <div class="vault rv">
+      <a href="archive/2026-09.html#wardogs"><b>Wardogs: The Convoy</b><i>Headliner and contact reports · Sept 2026</i></a>
+      <a href="archive/2026-09.html#endtimes"><b>Lords of the End Times</b><i>Four lords, one apocalypse · Sept 2026</i></a>
+      <a href="archive/2026-09.html#lab"><b>The Parse Slop Lab</b><i>Comics and Hige Wave tracks from EQ parses</i></a>
+      <a href="archive/2026-09.html#hall"><b>The Hall</b><i>The original art gallery</i></a>
+      <a href="archive/2026-09.html#board"><b>The Fall Board</b><i>Civ VII, Hero Siege, Valheim and the rest</i></a>
     </div>
   </div>
 </section>
@@ -774,19 +856,20 @@ section:nth-of-type(n+5){content-visibility:auto;contain-intrinsic-size:1000px}
 
 <footer>
   <div class="wrap">
-    <img src="img/hige-seal.webp" alt="HIGE crest" width="320" height="320" loading="lazy">
-    <p class="mono">Guild tag &lt;Hige&gt; · Est. 1995 · NA Central</p>
+    <img src="img/hige-seal-168.webp" alt="HIGE crest" width="320" height="320" loading="lazy">
+    <p class="mono">Guild tag &lt;Hige&gt; · Est. 1995 · Happy Holidays</p>
     <p>© 2026 HIGE.GG · Sharing 30+ years of fun gaming with the world</p>
     <p class="mono">Game art © their publishers · Norrath paintings by <a href="https://www.keithparkinson.com/artwork/" target="_blank" rel="noopener">Keith Parkinson</a></p>
+    <p class="mono"><a href="archive/2026-09.html">Archive</a> · <a href="watch.html">Multi-Stream</a> · <button class="snowbtn" id="snowBtn" type="button" aria-pressed="true">Snow: on</button></p>
   </div>
 </footer>
 
-<div class="lbx" id="lbx" role="dialog" aria-modal="true" aria-label="Artwork viewer">
+<div class="lbx" id="lbx" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
   <button class="cl" id="lbxClose" type="button" aria-label="Close">×</button>
   <button class="pv" id="lbxPrev" type="button" aria-label="Previous">‹</button>
   <button class="nx" id="lbxNext" type="button" aria-label="Next">›</button>
   <figure>
-    <img id="lbxImg" src="" alt="">
+    <img id="lbxImg" alt="">
     <figcaption><b id="lbxTitle"></b><i id="lbxSub"></i></figcaption>
   </figure>
   <span class="ct" id="lbxCount"></span>
@@ -795,24 +878,19 @@ section:nth-of-type(n+5){content-visibility:auto;contain-intrinsic-size:1000px}
 <script>
 (function(){
   var ROSTER = [
-    ['Soot','Puck Periwinkle · 50',1],['Jibbish','Jibbish · 50',1],['Tat','Tatimus · 50',1],
-    ['Grim','Kajunc · 50',1],['Ursula','Jae · WAR/MNK/ROG',1],['Higgins','jackie jackson · 48',1],
+    ['Soot','Puck Periwinkle · 50',1],['Jibbish','Jibbish · 50',0],['Tat','Tatimus · 50',1],
+    ['Grim','Kajunc · 50',0],['Ursula','Jae · WAR/MNK/ROG',0],['Higgins','jackie jackson · 48',1],
     ['Harold','Harold Troutman · 50',0],['Zalimus','Zalimus · 50',0],['Quijibo','Cabernets · 50',0],
     ['Talz','#1 Dog Walker · 37',0],['Lotek','EQ:L Roster',0],['Kody','Flannannigan · 16',0],
-    ['Capin Crunch','Capn · 5',0],['Pugh','ECU Pirates',0],['Pikki','Co-Lead',0],
+    ['Capin Crunch','Capn · 5',0],['Pugh','ECU Pirates',1],['Pikki','Co-Lead',0],
     ['Guac','West Coast Slayer',0],['Ding','Norrath',0],['Lopt','Norrath',0]
   ];
-  var HAT = '<svg viewBox="0 0 24 16" width="13" height="9" aria-hidden="true">'+
-    '<path d="M4 10c0-4 3.4-7 8-7s8 3 8 7z" fill="none" stroke="currentColor" stroke-width="1.4"/>'+
-    '<path d="M2.5 10.5h19c0 1.5-1 2.3-2.4 2.3H4.9c-1.4 0-2.4-.8-2.4-2.3z" fill="none" stroke="currentColor" stroke-width="1.4"/>'+
-    '<path d="M8 4.6v5.4M12 3.3v6.7M16 4.6v5.4" stroke="currentColor" stroke-width=".9" opacity=".55"/></svg>';
-
   function build(){
     var g = document.getElementById('rosterGrid');
     if(!g) return;
     g.innerHTML = ROSTER.map(function(r){
       return '<div><b>'+r[0]+'</b><i>'+r[1]+'</i>'+
-        (r[2] ? '<span class="trucker">'+HAT+'Wardog Trucker</span>' : '')+'</div>';
+        (r[2] ? '<span class="trucker">GTA VI · Console Crew</span>' : '')+'</div>';
     }).join('');
   }
 
@@ -835,19 +913,26 @@ section:nth-of-type(n+5){content-visibility:auto;contain-intrinsic-size:1000px}
     }
 
     /* ---- countdown ---- */
-    var target = new Date('2026-09-24T00:00:00-04:00').getTime(), c = {};
+    var target = Date.parse('2026-12-11T19:00:00Z'), c = {}, cdTimer = 0;   /* PoE2 1.0: 11:00 PST */
     ['d','h','m','s'].forEach(function(k){ c[k] = document.querySelector('[data-cd="'+k+'"]'); });
     function pad(n){ return (n<10?'0':'')+n; }
     function tick(){
       var gap = target - Date.now();
-      if(gap <= 0){ ['d','h','m','s'].forEach(function(k){ if(c[k]) c[k].textContent='00'; }); return; }
+      if(gap <= 0){
+        ['d','h','m','s'].forEach(function(k){ if(c[k]) c[k].textContent='00'; });
+        var f1 = document.getElementById('poeFlag'), f2 = document.getElementById('poeFlag2');
+        if(f1){ f1.textContent = 'Live'; f1.className = ''; }
+        if(f2) f2.textContent = '1.0 Out Now';
+        if(cdTimer) clearInterval(cdTimer);
+        return;
+      }
       var s = Math.floor(gap/1000);
       if(c.d) c.d.textContent = Math.floor(s/86400);
       if(c.h) c.h.textContent = pad(Math.floor(s/3600)%24);
       if(c.m) c.m.textContent = pad(Math.floor(s/60)%60);
       if(c.s) c.s.textContent = pad(s%60);
     }
-    tick(); setInterval(tick,1000);
+    tick(); cdTimer = setInterval(tick,1000);
 
     /* ---- reveal ---- */
     var rv = document.querySelectorAll('.rv');
@@ -1033,6 +1118,13 @@ section:nth-of-type(n+5){content-visibility:auto;contain-intrinsic-size:1000px}
       [].slice.call(railx.querySelectorAll('.frame')).forEach(function(fig){ fig.setAttribute('tabindex','0'); });
     }
 
+    [].slice.call(document.querySelectorAll('.ens[data-open]')).forEach(function(el){
+      el.setAttribute('tabindex','0'); el.setAttribute('role','button');
+      function open(){ show(parseInt(el.getAttribute('data-open'),10) || 0); }
+      el.addEventListener('click', open);
+      el.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); open(); } });
+    });
+
     var lbx = document.getElementById('lbx');
     var lImg = document.getElementById('lbxImg'), lT = document.getElementById('lbxTitle'),
         lS = document.getElementById('lbxSub'), lC = document.getElementById('lbxCount');
@@ -1075,6 +1167,63 @@ section:nth-of-type(n+5){content-visibility:auto;contain-intrinsic-size:1000px}
       [].slice.call(document.querySelectorAll('.rv')).forEach(function(el){ el.classList.add('in'); });
     }catch(e){}
   }
+})();
+
+/* ---- holiday snow: own scope, own try, never blocks the page ---- */
+(function(){
+  try{
+    var cv = document.getElementById('snow'), btn = document.getElementById('snowBtn');
+    if(!cv || !cv.getContext) return;
+    var ctx = cv.getContext('2d'), KEY = 'hige.snow', on = true, raf = 0, flakes = [], W = 0, H = 0, dpr = 1, last = 0;
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    try{ if(localStorage.getItem(KEY) === '0') on = false; }catch(e){}
+    if(still) on = false;
+    function size(){
+      dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      W = window.innerWidth; H = window.innerHeight;
+      cv.width = Math.round(W*dpr); cv.height = Math.round(H*dpr);
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+      var n = Math.max(28, Math.min(110, Math.round(W*H/16000)));
+      while(flakes.length < n) flakes.push(mk(true));
+      flakes.length = n;
+    }
+    function mk(any){
+      var z = Math.random();
+      return { x: Math.random()*W, y: any ? Math.random()*H : -8, r: .7 + z*2.3, v: 16 + z*42,
+               d: (Math.random()-.5)*14, p: Math.random()*6.28, a: .28 + z*.55 };
+    }
+    function frame(t){
+      raf = 0;
+      if(!on || document.hidden) return;
+      var dt = last ? Math.min(.05, (t-last)/1000) : .016; last = t;
+      ctx.clearRect(0,0,W,H);
+      ctx.fillStyle = '#fff';
+      for(var i=0;i<flakes.length;i++){
+        var f = flakes[i];
+        f.p += dt*1.1; f.y += f.v*dt; f.x += (f.d + Math.sin(f.p)*12)*dt;
+        if(f.y > H+8 || f.x < -12 || f.x > W+12){ flakes[i] = f = mk(false); if(f.x < 0) f.x = 0; }
+        ctx.globalAlpha = f.a;
+        ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.2832); ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+      raf = requestAnimationFrame(frame);
+    }
+    function start(){ if(on && !raf){ last = 0; raf = requestAnimationFrame(frame); } }
+    function paint(){
+      cv.style.display = on ? '' : 'none';
+      if(btn){ btn.textContent = 'Snow: ' + (on ? 'on' : 'off'); btn.setAttribute('aria-pressed', on ? 'true' : 'false'); }
+      if(on) start(); else ctx.clearRect(0,0,W,H);
+    }
+    if(btn) btn.addEventListener('click', function(){
+      on = !on;
+      try{ localStorage.setItem(KEY, on ? '1' : '0'); }catch(e){}
+      paint();
+    });
+    var rz = 0;
+    window.addEventListener('resize', function(){ clearTimeout(rz); rz = setTimeout(size, 150); }, {passive:true});
+    document.addEventListener('visibilitychange', start);
+    size(); paint();
+  }catch(err){}
 })();
 </script>
 </body>

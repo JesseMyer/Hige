@@ -3,15 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>HIGE.GG · Multi-Stream</title>
-<meta name="description" content="Every HIGE channel, one grid. Wardogs convoys, Warhammer campaigns, Hero Siege ladder, Civ VII, EQ:Legends raids.">
-<meta name="theme-color" content="#08090b">
+<title>HIGE.GG Multi-Stream | Every HIGE Twitch Channel on One Grid</title>
+<meta name="description" content="Watch every HIGE Twitch channel side by side: EverQuest Legends Kunark raids, Path of Exile 2 1.0 launch, Warhammer campaigns and NCAA dynasty games.">
+<meta name="theme-color" content="#070a0f">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://hige.gg/watch">
-<meta property="og:title" content="HIGE.GG · Multi-Stream">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HIGE.GG">
+<meta property="og:url" content="https://hige.gg/watch">
+<meta property="og:title" content="HIGE.GG Multi-Stream">
 <meta property="og:description" content="Every HIGE channel, one grid. Pick your angles.">
 <meta property="og:image" content="https://hige.gg/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HIGE.GG Multi-Stream">
+<meta name="twitter:description" content="Every HIGE channel, one grid. Pick your angles.">
+<meta name="twitter:image" content="https://hige.gg/og-image.jpg">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="icon" href="img/hige-seal.webp" type="image/webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,7 +29,10 @@
 <style>
 :root{--void:#08090b;--pitch:#0d0f12;--slab:#14171c;--slab2:#1b2027;--iron:#272d36;--steel:#49525f;
 --ash:#8b8778;--bone:#ece5d5;--parch:#c9c2b0;--ember:#e0912b;--ember-lit:#ffb648;--blood:#b8232b;--blood-lit:#e64a3c;
---rule:rgba(236,229,213,.13)}
+--rule:rgba(220,235,245,.14)}
+:root{--void:#070a0f;--pitch:#0b1017;--slab:#121923;--iron:#27323f;--steel:#4c5b6b;--ash:#93a0ab;--bone:#f1f4f6;--parch:#cfd6dc}
+.bar::after{content:"";position:absolute;left:0;right:0;top:100%;height:14px;pointer-events:none;z-index:6;background:radial-gradient(circle at 12px 8px,#e8473d 0 3px,transparent 3.8px) 0 0/96px 14px repeat-x,radial-gradient(circle at 36px 10px,#ffc95e 0 3px,transparent 3.8px) 0 0/96px 14px repeat-x,radial-gradient(circle at 60px 8px,#58c98a 0 3px,transparent 3.8px) 0 0/96px 14px repeat-x,radial-gradient(circle at 84px 10px,#9fd0e6 0 3px,transparent 3.8px) 0 0/96px 14px repeat-x;filter:drop-shadow(0 0 5px rgba(255,220,150,.7))}
+.picker{padding-top:20px}
 *{box-sizing:border-box}
 html,body{height:100%}
 body{margin:0;background:var(--void);color:var(--parch);font-family:'Share Tech Mono',ui-monospace,monospace;display:flex;flex-direction:column;min-height:100svh;overflow-x:hidden}
@@ -64,10 +77,10 @@ a{color:inherit;text-decoration:none}
 
 <div class="bar">
   <a href="index.html" style="display:flex;align-items:center;gap:10px">
-    <img class="crest" src="img/hige-seal.webp" alt="HIGE" width="320" height="320">
+    <img class="crest" src="img/hige-seal-168.webp" alt="HIGE" width="320" height="320">
     <span class="wm">HIGE</span>
   </a>
-  <span class="ctx">Multi-Stream · NA Central</span>
+  <span class="ctx">Multi-Stream · Happy Holidays</span>
   <div class="right">
     <button class="tb" id="chatBtn" type="button">Chat</button>
     <a class="tb" href="index.html">← Site</a>
@@ -89,7 +102,7 @@ a{color:inherit;text-decoration:none}
 <div class="foot">
   <span>Streams open muted · unmute the one you want</span>
   <span>Picks saved on this device</span>
-  <a href="index.html#endtimes">End Times 24.09</a>
+  <a href="index.html#launches">Kunark live · PoE2 1.0 on 11.12</a>
   <a href="index.html">HIGE.GG</a>
 </div>
 
@@ -158,7 +171,7 @@ a{color:inherit;text-decoration:none}
 
     if(!picked.length){
       grid.style.gridTemplateColumns='1fr'; grid.style.gridTemplateRows='1fr';
-      grid.innerHTML='<div class="empty"><img src="img/hige-logo.webp" alt="HIGE.GG"><h2>Pick Your Angles</h2>'+
+      grid.innerHTML='<div class="empty"><img src="img/hige-logo.webp" alt="HIGE.GG"><h1 style="font-family:Cinzel,serif;font-size:clamp(20px,3.6vw,30px);font-weight:900;color:var(--bone);margin:0;letter-spacing:.04em">Pick Your Angles</h1>'+
         '<p>Any combination of channels above. Two gets you side by side, six gets you a 3&times;2. Everything starts muted.</p></div>';
       return;
     }

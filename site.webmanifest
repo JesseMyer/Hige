@@ -1,10 +1,10 @@
 {
-  "name": "HIGE \u2014 EverQuest Legends Launch",
+  "name": "HIGE.GG: Gaming Clan Since 1995",
   "short_name": "HIGE",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#07090f",
-  "theme_color": "#07090f",
+  "background_color": "#070a0f",
+  "theme_color": "#070a0f",
   "icons": [
     {
       "src": "/icon-192.png",
@@ -17,5 +17,6 @@
       "type": "image/png",
       "purpose": "any maskable"
     }
-  ]
+  ],
+  "description": "HIGE clan hub: launches, builds, streams and thirty years of history."
 }
