@@ -16,11 +16,12 @@
   --text-transform-heading:none;
   --primary-btn-bg-color:#e2a53a;
   --hg-void:#070a0f;--hg-pitch:#0b1017;--hg-iron:#1d2733;--hg-bone:#f1f4f6;
-  --hg-ember:#e2a53a;--hg-ember-lit:#ffc95e;--hg-blood:#b3202a;--hg-frost:#9fd0e6;
+  --hg-ember:#e2a53a;--hg-ember-lit:#ffc95e;--hg-blood:#b3202a;--hg-frost:#9fd0e6;--hg-arcane:#8f5bd6;
 }
 html,body{background:var(--hg-void)!important;color:var(--hg-bone)}
 body{background:
-  radial-gradient(1200px 600px at 50% -10%,rgba(159,208,230,.10),transparent 70%),
+  radial-gradient(1200px 600px at 50% -10%,rgba(143,91,214,.16),transparent 70%),
+  radial-gradient(900px 500px at 100% 100%,rgba(226,165,58,.06),transparent 70%),
   linear-gradient(180deg,#070a0f 0%,#0b1017 60%,#070a0f 100%)!important;
   background-attachment:fixed!important;font-family:'Spectral',Georgia,serif}
 h1,h2,h3,h4,.section-header__heading,.tile__heading,.product__title{font-family:'Cinzel',serif!important;letter-spacing:.02em}
@@ -38,10 +39,11 @@ h1,h2,h3,h4,.section-header__heading,.tile__heading,.product__title{font-family:
 .header{background:rgba(7,10,15,.92)!important;border-bottom:1px solid var(--hg-iron);backdrop-filter:blur(8px)}
 .header a,.header button,.header__link,.header__icon{color:var(--hg-bone)!important}
 .header svg{color:var(--hg-bone);fill:currentColor}
-.header__link{font:400 12px/1 'Share Tech Mono',monospace!important;letter-spacing:.18em;text-transform:uppercase}
+.header__link{font:400 11px/1 'Share Tech Mono',monospace!important;letter-spacing:.14em;text-transform:uppercase}
+.header__nav .header__list{gap:2px 14px}
 .header__link:hover{color:var(--hg-ember-lit)!important}
 .header__logo-link{display:flex;align-items:center;gap:12px;text-decoration:none}
-.header__logo-link::before{content:"";width:46px;height:46px;flex:none;background:url(https://hige.gg/img/hige-seal-168.webp) center/contain no-repeat;filter:drop-shadow(0 0 10px rgba(226,165,58,.35))}
+.header__logo-link::before{content:"";width:52px;height:52px;flex:none;background:url(https://hige.gg/img/hige-racer-240.webp) center/contain no-repeat;filter:drop-shadow(0 0 10px rgba(143,91,214,.45))}
 .text-logo{font:900 26px/1 'Cinzel Decorative','Cinzel',serif!important;letter-spacing:.08em;color:var(--hg-bone)!important}
 .text-logo span{color:var(--hg-ember)}
 .header__dropdown,.footer__dropdown,.drawer__content{background:#0b1017!important;color:var(--hg-bone)!important;border:1px solid var(--hg-iron)}
@@ -52,7 +54,7 @@ h1,h2,h3,h4,.section-header__heading,.tile__heading,.product__title{font-family:
   linear-gradient(180deg,rgba(7,10,15,.55) 0%,rgba(7,10,15,.25) 40%,rgba(7,10,15,.92) 100%),
   url(https://hige.gg/img/hero-myervale.webp)!important;background-size:cover!important;background-position:center 40%!important}
 .hero__content{display:flex;flex-direction:column;align-items:center}
-.hero__content::before{content:"";width:min(230px,44vw);aspect-ratio:1/1;background:url(https://hige.gg/img/hige-logo-524.webp) center/contain no-repeat;filter:drop-shadow(0 8px 30px rgba(0,0,0,.7))}
+.hero__content::before{content:"";width:min(230px,44vw);aspect-ratio:1/1;background:url(https://hige.gg/img/hige-forge-520.webp) center/contain no-repeat;filter:drop-shadow(0 8px 30px rgba(0,0,0,.7)) drop-shadow(0 0 26px rgba(143,91,214,.45))}
 .hero__heading{font:900 clamp(26px,4.4vw,52px)/1.1 'Cinzel Decorative','Cinzel',serif!important;color:var(--hg-bone)!important;text-shadow:0 2px 18px rgba(0,0,0,.8);margin:14px 0 6px!important;text-align:center}
 .hero__heading::after{content:"Sold at cost. No clan markup. Since 1995.";display:block;margin-top:10px;font:400 12px/1.5 'Share Tech Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--hg-ember-lit)}
 
@@ -64,10 +66,10 @@ h1,h2,h3,h4,.section-header__heading,.tile__heading,.product__title{font-family:
 
 /* sections and product tiles */
 .section-header__heading,.featured-collection h2{color:var(--hg-bone)!important;text-align:center}
-.featured-collection h2::after,.section-header__heading::after{content:"";display:block;width:72px;height:2px;margin:12px auto 0;background:linear-gradient(90deg,transparent,var(--hg-ember),transparent)}
+.featured-collection h2::after,.section-header__heading::after{content:"";display:block;width:72px;height:2px;margin:12px auto 0;background:linear-gradient(90deg,transparent,var(--hg-arcane),var(--hg-ember),var(--hg-arcane),transparent)}
 .product-tile .tile{display:block;background:rgba(11,16,23,.86);border:1px solid var(--hg-iron);transition:transform .25s cubic-bezier(.2,.7,.2,1),border-color .2s,box-shadow .2s;text-decoration:none}
 .product-tile .tile:hover{transform:translateY(-3px);border-color:rgba(226,165,58,.6);box-shadow:0 14px 40px rgba(0,0,0,.5)}
-.image--background-color,.tile__image .image{background:#0b1017!important}
+.image--background-color,.tile__image .image{background:#0e1420!important}
 .tile__description{padding:12px 12px 14px!important}
 .tile__heading{font:600 14px/1.25 'Cinzel',serif!important;color:var(--hg-bone)!important}
 .tile__price,.tile__prices{font:400 11px/1.4 'Share Tech Mono',monospace!important;letter-spacing:.14em;color:var(--hg-ember-lit)!important}
@@ -109,7 +111,7 @@ input,select,textarea{background:#0b1017!important;color:var(--hg-bone)!importan
     if(hh&&!hh.textContent.trim())hh.textContent='The Clan Armory';
     var c=document.querySelector('.hero__cta a');
     if(c&&/browse new merch/i.test(c.textContent))c.textContent='Enter the Armory';
-    var L=[['Shop All','/collections/all'],['Apparel','/collections/apparel'],['Drinkware','/collections/drinkware'],['Desk + Gear','/collections/desk-and-gear'],['Stickers + Posters','/collections/stickers-and-posters'],['HIGE.GG','https://hige.gg/']];
+    var L=[['Shop All','/collections/all'],['New','/collections/new-emblems'],['Apparel','/collections/apparel'],['Hats','/collections/hats'],['Drinkware','/collections/drinkware'],['Desk + Gear','/collections/desk-and-gear'],['Stickers + Posters','/collections/stickers-and-posters'],['HIGE.GG','https://hige.gg/']];
     function add(list,itemCls,linkCls,before){
       if(!list||list.querySelector('[data-hg]'))return;
       L.forEach(function(x){var li=document.createElement('li');li.className=itemCls;li.setAttribute('data-hg','1');
@@ -122,7 +124,7 @@ input,select,textarea{background:#0b1017!important;color:var(--hg-bone)!importan
     var fc=document.querySelector('.main__sections .featured-collection');
     if(fc&&document.body.classList.contains('index')&&!document.getElementById('hg-cats')){
       var d=document.createElement('nav');d.id='hg-cats';d.setAttribute('aria-label','Shop by category');
-      L.slice(0,5).forEach(function(x){var a=document.createElement('a');a.href=x[1];a.textContent=x[0];d.appendChild(a);});
+      L.slice(0,7).forEach(function(x){var a=document.createElement('a');a.href=x[1];a.textContent=x[0];d.appendChild(a);});
       fc.parentNode.parentNode.insertBefore(d,fc.parentNode);
       var m=document.createElement('div');m.id='hg-more';m.innerHTML='<a class="button button--primary button--large" href="/collections/all">See all merchandise</a>';
       fc.parentNode.parentNode.insertBefore(m,fc.parentNode.nextSibling);
