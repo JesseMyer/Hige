@@ -92,9 +92,11 @@ input,select,textarea{background:#0b1017!important;color:var(--hg-bone)!importan
 .footer__inner::before{content:"HIGE.GG  \00B7  Gaming clan since 1995  \00B7  hige.gg";display:block;text-align:center;margin-bottom:18px;font:600 13px/1.4 'Cinzel',serif;letter-spacing:.2em;color:var(--hg-bone)}
 
 /* category strip and see-all */
-#hg-cats{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:28px 16px 0;position:relative;z-index:2}
-#hg-cats a{padding:11px 18px;border:1px solid var(--hg-iron);background:rgba(11,16,23,.86);color:var(--hg-bone);text-decoration:none;font:400 12px/1 'Share Tech Mono',monospace;letter-spacing:.16em;text-transform:uppercase;transition:border-color .2s,color .2s}
-#hg-cats a:hover,#hg-cats a:first-child{border-color:rgba(226,165,58,.7);color:var(--hg-ember-lit)}
+#hg-cats,#hg-crests{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:28px 16px 0;position:relative;z-index:2}
+#hg-cats a,#hg-crests a{padding:11px 18px;border:1px solid var(--hg-iron);background:rgba(11,16,23,.86);color:var(--hg-bone);text-decoration:none;font:400 12px/1 'Share Tech Mono',monospace;letter-spacing:.16em;text-transform:uppercase;transition:border-color .2s,color .2s}
+#hg-crests{padding-top:10px}
+#hg-crests span{align-self:center;font:400 11px/1 'Share Tech Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--hg-ember-lit)}
+#hg-cats a:hover,#hg-crests a:hover,#hg-cats a:first-child{border-color:rgba(226,165,58,.7);color:var(--hg-ember-lit)}
 #hg-more{text-align:center;padding:4px 16px 56px;position:relative;z-index:2}
 .header__list.list--horizontal{flex-wrap:wrap}
 .mobile-menu,.mobile-menu a{color:var(--hg-bone)!important}
@@ -130,6 +132,9 @@ input,select,textarea{background:#0b1017!important;color:var(--hg-bone)!importan
       var d=document.createElement('nav');d.id='hg-cats';d.setAttribute('aria-label','Shop by category');
       L.slice(0,8).forEach(function(x){var a=document.createElement('a');a.href=x[1];a.textContent=x[0];d.appendChild(a);});
       fc.parentNode.parentNode.insertBefore(d,fc.parentNode);
+      var k=document.createElement('nav');k.id='hg-crests';k.setAttribute('aria-label','Shop by crest');k.innerHTML='<span>By crest</span>';
+      [['Original','/collections/original-crest'],['Color','/collections/color-crest'],['Racer','/collections/racer-emblem'],['Fantasy','/collections/fantasy-crest']].forEach(function(x){var a=document.createElement('a');a.href=x[1];a.textContent=x[0];k.appendChild(a);});
+      fc.parentNode.parentNode.insertBefore(k,fc.parentNode);
       var m=document.createElement('div');m.id='hg-more';m.innerHTML='<a class="button button--primary button--large" href="/collections/all">See all merchandise</a>';
       fc.parentNode.parentNode.insertBefore(m,fc.parentNode.nextSibling);
     }
