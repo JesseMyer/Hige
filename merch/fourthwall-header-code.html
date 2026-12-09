@@ -85,6 +85,15 @@ input,select,textarea{background:#0b1017!important;color:var(--hg-bone)!importan
 .footer a:hover{color:var(--hg-ember-lit)!important}
 .footer__inner::before{content:"HIGE.GG  \00B7  Gaming clan since 1995  \00B7  hige.gg";display:block;text-align:center;margin-bottom:18px;font:600 13px/1.4 'Cinzel',serif;letter-spacing:.2em;color:var(--hg-bone)}
 
+/* category strip and see-all */
+#hg-cats{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:28px 16px 0;position:relative;z-index:2}
+#hg-cats a{padding:11px 18px;border:1px solid var(--hg-iron);background:rgba(11,16,23,.86);color:var(--hg-bone);text-decoration:none;font:400 12px/1 'Share Tech Mono',monospace;letter-spacing:.16em;text-transform:uppercase;transition:border-color .2s,color .2s}
+#hg-cats a:hover,#hg-cats a:first-child{border-color:rgba(226,165,58,.7);color:var(--hg-ember-lit)}
+#hg-more{text-align:center;padding:4px 16px 56px;position:relative;z-index:2}
+.header__list.list--horizontal{flex-wrap:wrap}
+.mobile-menu,.mobile-menu a{color:var(--hg-bone)!important}
+.mobile-menu__link{font-family:'Cinzel',serif!important;letter-spacing:.06em}
+
 /* snow */
 #hg-snow{position:fixed;inset:0;pointer-events:none;z-index:40}
 @media (prefers-reduced-motion:reduce){#hg-snow{display:none}}
@@ -100,11 +109,23 @@ input,select,textarea{background:#0b1017!important;color:var(--hg-bone)!importan
     if(hh&&!hh.textContent.trim())hh.textContent='The Clan Armory';
     var c=document.querySelector('.hero__cta a');
     if(c&&/browse new merch/i.test(c.textContent))c.textContent='Enter the Armory';
-    var nav=document.querySelector('.header__nav .header__list');
-    if(nav&&!nav.querySelector('[data-hg]')){
-      [['Shop All','/collections/all'],['HIGE.GG','https://hige.gg/']].forEach(function(x){
-        var li=document.createElement('li');li.className='header__list-item';li.setAttribute('data-hg','1');
-        var a=document.createElement('a');a.className='header__link';a.href=x[1];a.textContent=x[0];li.appendChild(a);nav.appendChild(li);});
+    var L=[['Shop All','/collections/all'],['Apparel','/collections/apparel'],['Drinkware','/collections/drinkware'],['Desk + Gear','/collections/desk-and-gear'],['Stickers + Posters','/collections/stickers-and-posters'],['HIGE.GG','https://hige.gg/']];
+    function add(list,itemCls,linkCls,before){
+      if(!list||list.querySelector('[data-hg]'))return;
+      L.forEach(function(x){var li=document.createElement('li');li.className=itemCls;li.setAttribute('data-hg','1');
+        var a=document.createElement('a');a.className=linkCls;a.href=x[1];a.textContent=x[0];li.appendChild(a);
+        if(before)list.insertBefore(li,before);else list.appendChild(li);});
+    }
+    add(document.querySelector('.header__nav .header__list'),'header__list-item','header__link');
+    var ml=document.querySelector('.mobile-menu__list');
+    if(ml)add(ml,'mobile-menu__list-item','mobile-menu__link',ml.children[1]||null);
+    var fc=document.querySelector('.main__sections .featured-collection');
+    if(fc&&document.body.classList.contains('index')&&!document.getElementById('hg-cats')){
+      var d=document.createElement('nav');d.id='hg-cats';d.setAttribute('aria-label','Shop by category');
+      L.slice(0,5).forEach(function(x){var a=document.createElement('a');a.href=x[1];a.textContent=x[0];d.appendChild(a);});
+      fc.parentNode.parentNode.insertBefore(d,fc.parentNode);
+      var m=document.createElement('div');m.id='hg-more';m.innerHTML='<a class="button button--primary button--large" href="/collections/all">See all merchandise</a>';
+      fc.parentNode.parentNode.insertBefore(m,fc.parentNode.nextSibling);
     }
     if(matchMedia('(prefers-reduced-motion:reduce)').matches||document.getElementById('hg-snow'))return;
     var cv=document.createElement('canvas');cv.id='hg-snow';document.body.appendChild(cv);
