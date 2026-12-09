@@ -43,7 +43,7 @@ h1,h2,h3,h4,.section-header__heading,.tile__heading,.product__title{font-family:
 .header__logo-link{display:flex;align-items:center;gap:12px;text-decoration:none}
 .header__logo-link::before{content:"";width:46px;height:46px;flex:none;background:url(https://hige.gg/img/hige-seal-168.webp) center/contain no-repeat;filter:drop-shadow(0 0 10px rgba(226,165,58,.35))}
 .text-logo{font:900 26px/1 'Cinzel Decorative','Cinzel',serif!important;letter-spacing:.08em;color:var(--hg-bone)!important}
-.text-logo::after{content:".GG";color:var(--hg-ember)}
+.text-logo span{color:var(--hg-ember)}
 .header__dropdown,.footer__dropdown,.drawer__content{background:#0b1017!important;color:var(--hg-bone)!important;border:1px solid var(--hg-iron)}
 .header__dropdown a,.footer__dropdown a,.drawer__content a{color:var(--hg-bone)!important}
 
@@ -54,7 +54,6 @@ h1,h2,h3,h4,.section-header__heading,.tile__heading,.product__title{font-family:
 .hero__content{display:flex;flex-direction:column;align-items:center}
 .hero__content::before{content:"";width:min(230px,44vw);aspect-ratio:1/1;background:url(https://hige.gg/img/hige-logo-524.webp) center/contain no-repeat;filter:drop-shadow(0 8px 30px rgba(0,0,0,.7))}
 .hero__heading{font:900 clamp(26px,4.4vw,52px)/1.1 'Cinzel Decorative','Cinzel',serif!important;color:var(--hg-bone)!important;text-shadow:0 2px 18px rgba(0,0,0,.8);margin:14px 0 6px!important;text-align:center}
-.hero__heading:empty::before{content:"The Clan Armory"}
 .hero__heading::after{content:"Sold at cost. No clan markup. Since 1995.";display:block;margin-top:10px;font:400 12px/1.5 'Share Tech Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--hg-ember-lit)}
 
 /* buttons */
@@ -95,6 +94,10 @@ input,select,textarea{background:#0b1017!important;color:var(--hg-bone)!importan
   function go(){
     var l=document.querySelector('.announcement-bar__label');
     if(l&&/new arrivals/i.test(l.textContent))l.textContent='Winter muster: every item sold at cost';
+    var tl=document.querySelector('.text-logo');
+    if(tl&&tl.textContent.trim()==='HIGE')tl.innerHTML='HIGE<span>.GG</span>';
+    var hh=document.querySelector('.hero__heading');
+    if(hh&&!hh.textContent.trim())hh.textContent='The Clan Armory';
     var c=document.querySelector('.hero__cta a');
     if(c&&/browse new merch/i.test(c.textContent))c.textContent='Enter the Armory';
     var nav=document.querySelector('.header__nav .header__list');
