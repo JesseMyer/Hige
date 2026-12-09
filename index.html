@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>(function(){var d=document.documentElement;if(Date.now()<Date.UTC(2027,0,11,5,0,0))d.classList.add("xmas26");})();</script>
+
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>HIGE.GG | Gaming Clan Since 1995: PoE2 1.0, EQ Legends Kunark</title>
 <meta name="description" content="HIGE is a gaming clan running since 1995. This week: EverQuest Legends Rulers of Kunark, Path of Exile 2 1.0, our Enshrouded builds, and crew streams on one grid.">
@@ -29,7 +31,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
-<link rel="preload" as="image" href="img/hero-myervale.webp" imagesrcset="img/hero-myervale-960.webp 960w, img/hero-myervale.webp 1920w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" href="img/holiday-2026.webp" imagesrcset="img/holiday-2026-960.webp 960w, img/holiday-2026.webp 1920w" imagesizes="100vw" fetchpriority="high">
 <link rel="preload" as="image" href="img/hige-logo-524.webp" fetchpriority="high">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -486,6 +488,23 @@ a:focus-visible,button:focus-visible,.frame:focus-visible,.ens:focus-visible{out
 .mcard i{display:block;padding:0 12px 11px;font:400 10px/1.4 'Share Tech Mono',monospace;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--ember-lit)}
 @media(max-width:860px){.mgrid{grid-template-columns:repeat(2,1fr)}}
 @media(prefers-reduced-motion:reduce){.lights{animation:none}#snow{display:none}}
+
+/* HOLIDAY 2026 WALLPAPER PALETTE: pine, crimson, cream, gold. Auto-off after Jan 10 2027 (class set in <head>). */
+html.xmas26{
+  --void:#08160f; --pitch:#0c1f16; --slab:#11291d; --slab2:#173426;
+  --iron:#2b4a39; --steel:#4f715e; --ash:#a9b8a6; --bone:#f5ecd6; --parch:#dfd3b8;
+  --ember:#d8b262; --ember-lit:#f3d88e; --blood:#b3202a; --blood-lit:#e2463c;
+  --plague:#4f9a66; --frost:#f1e9d4; --pine:#1f5a3c;
+  --rule:rgba(245,236,214,.16); --grid:rgba(245,236,214,.05);
+}
+html.xmas26 body{background:
+  radial-gradient(1100px 520px at 50% -8%,rgba(179,32,42,.20),transparent 70%),
+  radial-gradient(900px 600px at 0% 100%,rgba(31,90,60,.35),transparent 70%),var(--void)}
+html.xmas26 .hero .crest-big{display:none}
+html.xmas26 .hero-l img{object-position:50% 42%;filter:saturate(1.05) brightness(.62)}
+html.xmas26 .hero h1{text-shadow:0 4px 30px rgba(0,0,0,.9),0 0 2px #000}
+html:not(.xmas26) .xmas-only{display:none!important}
+.mcrest{display:block;width:min(260px,58vw);height:auto;margin:0 auto 14px;filter:drop-shadow(0 10px 30px rgba(0,0,0,.6))}
 </style>
 </head>
 <body>
@@ -537,8 +556,9 @@ a:focus-visible,button:focus-visible,.frame:focus-visible,.ens:focus-visible{out
 <!-- ================= HERO ================= -->
 <section class="hero" style="padding-top:0">
   <div class="hero-l" data-par="0.22">
-    <img src="img/hero-myervale.webp" srcset="img/hero-myervale-960.webp 960w, img/hero-myervale.webp 1920w" sizes="100vw"
-         alt="Myervale, the HIGE town in Enshrouded, under a wall of waterfalls" width="1920" height="1080" fetchpriority="high">
+    <img id="heroImg" src="img/holiday-2026.webp" srcset="img/holiday-2026-960.webp 960w, img/holiday-2026.webp 1920w" sizes="100vw"
+         alt="HIGE Holiday 2026 wallpaper: the clan crest snowed in among the games of the year" width="1920" height="1080" fetchpriority="high">
+    <script>if(!document.documentElement.classList.contains("xmas26")){var h=document.getElementById("heroImg");h.srcset="img/hero-myervale-960.webp 960w, img/hero-myervale.webp 1920w";h.src="img/hero-myervale.webp";h.alt="Myervale, the HIGE town in Enshrouded, under a wall of waterfalls";}</script>
   </div>
   <div class="hero-scan"></div>
   <div class="hero-in" id="heroIn">
@@ -549,6 +569,7 @@ a:focus-visible,button:focus-visible,.frame:focus-visible,.ens:focus-visible{out
       <a class="btn hot" href="watch.html">Watch the Grid</a>
       <a class="btn" href="#launches">Launch Week</a>
       <a class="btn" href="#merch">Merch</a>
+      <a class="btn xmas-only" href="img/hige-holiday-2026-4k.jpg" download>4K Wallpaper</a>
     </div>
   </div>
 </section>
@@ -819,25 +840,26 @@ a:focus-visible,button:focus-visible,.frame:focus-visible,.ens:focus-visible{out
     <div class="merch rv cap">
       <div class="mp" data-par="0.08"><img src="img/art-tavern.webp" alt="" loading="lazy" decoding="async" width="1600" height="464"></div>
       <span class="bk tl"></span><span class="bk tr"></span><span class="bk bl"></span><span class="bk br"></span>
+      <img class="mcrest" src="img/hige-cosmic-crest.webp" alt="HIGE.GG fantasy crest" loading="lazy" decoding="async" width="900" height="900">
       <p class="eye" style="justify-content:center">The Quartermaster · Now Open</p>
       <h2 style="font-size:clamp(26px,4.5vw,46px)">Merch Store</h2>
       <p style="color:var(--parch);max-width:56ch;margin:16px auto 0">The crest, in mono or full color, on things you can actually own. Everything is sold at cost: the clan takes nothing.</p>
       <div class="mgrid">
         <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-color-crest-tee" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/e85d600f-19dc-4b75-9344-c4cc888736e3.webp" alt="HIGE Color Crest Tee" loading="lazy" decoding="async" width="1536" height="2048"><b>Color Crest Tee</b><i>from $13.25</i></a>
         <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-crest-hoodie" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/32242102-e119-4014-bf29-c0ee131ab6c8.webp" alt="HIGE Crest Hoodie" loading="lazy" decoding="async" width="1536" height="2048"><b>Crest Hoodie</b><i>from $28.79</i></a>
-        <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-color-crest-long-sleeve-tee" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/17f152f9-d7f9-48a5-9707-a280fd06a472.webp" alt="HIGE Color Crest Long Sleeve Tee" loading="lazy" decoding="async" width="1536" height="2048"><b>Color Crest Long Sleeve</b><i>from $19.79</i></a>
-        <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-color-crest-tote-bag" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/29b0df53-896e-49fc-8703-c97f430c3744.webp" alt="HIGE Color Crest Tote Bag" loading="lazy" decoding="async" width="1536" height="2048"><b>Color Crest Tote</b><i>$17.06</i></a>
+        <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-fantasy-crest-tee" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/3859955d-a8dd-430b-bee6-c3c94ef1319d.webp" alt="HIGE Fantasy Crest Tee" loading="lazy" decoding="async" width="1536" height="2048"><b>Fantasy Crest Tee</b><i>from $13.25</i></a>
+        <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-holiday-2026-crest-poster" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/c012450d-dbaa-4b58-be8b-e4b299679886.webp" alt="HIGE Holiday 2026 Crest Poster" loading="lazy" decoding="async" width="1536" height="2048"><b>Holiday 2026 Poster</b><i>$14.50</i></a>
         <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-color-crest-desk-mat" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/70e85120-e978-4a5b-897f-97cb0cfb329e.webp" alt="HIGE Color Crest Desk Mat" loading="lazy" decoding="async" width="1536" height="2048"><b>Color Crest Desk Mat</b><i>$14.50</i></a>
         <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-crest-gaming-mouse-pad" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/f1ee64ef-fca7-4ded-8d34-ee3aa83d42f5.webp" alt="HIGE Crest Gaming Mouse Pad" loading="lazy" decoding="async" width="1536" height="2048"><b>Crest Gaming Mouse Pad</b><i>from $12.67</i></a>
         <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-color-crest-mug" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/6b411dbd-00ac-4ba6-a1a7-b0f74db49bcd.webp" alt="HIGE Color Crest Mug" loading="lazy" decoding="async" width="1536" height="2048"><b>Color Crest Mug</b><i>from $10.45</i></a>
         <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-crest-die-cut-sticker" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/615b5dbe-1822-4897-a20a-06f0fe3fece2.webp" alt="HIGE Crest Die-Cut Sticker" loading="lazy" decoding="async" width="1536" height="2048"><b>Crest Die-Cut Sticker</b><i>from $5.77</i></a>
         <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-color-crest-crewneck-sweatshirt" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/3e723d18-5dba-4ce2-a9d3-6f42f182cd02.webp" alt="HIGE Color Crest Crewneck Sweatshirt" loading="lazy" decoding="async" width="1536" height="2048"><b>Color Crest Crewneck</b><i>from $20.29</i></a>
-        <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-color-crest-tumbler" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/a5fbba0c-f204-40b6-a92f-8c5a111858c6.webp" alt="HIGE Color Crest Tumbler" loading="lazy" decoding="async" width="1536" height="2048"><b>Color Crest Tumbler</b><i>$22.45</i></a>
+        <a class="mcard" href="https://hige-shop.fourthwall.com/products/harolds-warder-framed-print" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/2085f2cb-a9b9-472f-938a-878091e5272d.webp" alt="Harold's Warder framed print" loading="lazy" decoding="async" width="1536" height="2048"><b>Harold's Warder, Framed</b><i>$21.85</i></a>
         <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-color-crest-poster" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/e788a059-1f2a-4368-a0e5-30354eb41198.webp" alt="HIGE Color Crest Poster" loading="lazy" decoding="async" width="1536" height="2048"><b>Color Crest Poster</b><i>from $13.00</i></a>
-        <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-crest-enamel-camp-mug" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/4aca1aa2-1081-4ab2-9702-872834320979.webp" alt="HIGE Crest Enamel Camp Mug" loading="lazy" decoding="async" width="1536" height="2048"><b>Crest Enamel Camp Mug</b><i>$13.92</i></a>
+        <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-racer-foam-trucker-hat" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/3ff00375-0d1e-402a-a030-4a6c49fcb300.webp" alt="HIGE Racer Foam Trucker Hat" loading="lazy" decoding="async" width="1536" height="2048"><b>Racer Foam Trucker</b><i>$12.95</i></a>
       </div>
       <div class="goods">
-        <span>Tees</span><span>Hoodies</span><span>Crewnecks</span><span>Long Sleeves</span><span>Joggers</span><span>Desk Mats</span><span>Mouse Pads</span><span>Laptop Sleeves</span><span>Mugs</span><span>Tumblers</span><span>Posters</span><span>Totes</span><span>Stickers</span>
+        <span>Tees</span><span>Hoodies</span><span>Crewnecks</span><span>Long Sleeves</span><span>Joggers</span><span>Desk Mats</span><span>Mouse Pads</span><span>Laptop Sleeves</span><span>Mugs</span><span>Tumblers</span><span>Posters</span><span>Totes</span><span>Hats</span><span>Postcards</span><span>Framed Prints</span><span>Stickers</span>
       </div>
       <div class="cta"><a class="btn gold" href="https://hige-shop.fourthwall.com/" target="_blank" rel="noopener">Open the Shop</a></div>
     </div>
