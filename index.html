@@ -478,6 +478,13 @@ a:focus-visible,button:focus-visible,.frame:focus-visible,.ens:focus-visible{out
 .hero-l img{filter:saturate(.84) contrast(1.05) brightness(1.08) hue-rotate(-6deg)}
 @media(max-width:560px){.eye{letter-spacing:.2em;line-height:1.35}.kick{letter-spacing:.3em}}
 @media(max-width:560px){.cd{gap:6px}.cd div{min-width:0;flex:1 1 0;padding:10px 8px}.cd b{font-size:22px}}
+.mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:26px auto 0;max-width:980px}
+.mcard{display:block;background:rgba(7,10,15,.82);border:1px solid var(--iron);text-align:left;transition:transform .25s var(--ease),border-color .2s}
+.mcard:hover{transform:translateY(-3px);border-color:rgba(226,165,58,.6)}
+.mcard img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 38%;background:#fff}
+.mcard b{display:block;padding:10px 12px 2px;font:600 14px/1.25 Cinzel,serif;color:var(--bone)}
+.mcard i{display:block;padding:0 12px 11px;font:400 10px/1.4 'Share Tech Mono',monospace;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--ember-lit)}
+@media(max-width:860px){.mgrid{grid-template-columns:repeat(2,1fr)}}
 @media(prefers-reduced-motion:reduce){.lights{animation:none}#snow{display:none}}
 </style>
 </head>
@@ -498,6 +505,7 @@ a:focus-visible,button:focus-visible,.frame:focus-visible,.ens:focus-visible{out
   <a href="#board"><i>The Board</i><s></s></a>
   <a href="#dynasty"><i>Dynasty</i><s></s></a>
   <a href="#streams"><i>Streams</i><s></s></a>
+  <a href="#merch"><i>Merch</i><s></s></a>
   <a href="#roster"><i>Roster</i><s></s></a>
   <a href="#vault"><i>The Vault</i><s></s></a>
 </nav>
@@ -515,6 +523,7 @@ a:focus-visible,button:focus-visible,.frame:focus-visible,.ens:focus-visible{out
       <a href="#board">The Board</a>
       <a href="#dynasty">Dynasty</a>
       <a href="#streams">Streams</a>
+      <a href="#merch">Merch</a>
       <a href="#roster">Roster</a>
       <a href="#vault">The Vault</a>
     </nav>
@@ -539,7 +548,7 @@ a:focus-visible,button:focus-visible,.frame:focus-visible,.ens:focus-visible{out
     <div class="cta">
       <a class="btn hot" href="watch.html">Watch the Grid</a>
       <a class="btn" href="#launches">Launch Week</a>
-      <a class="btn" href="#embervale">Hige Hold</a>
+      <a class="btn" href="#merch">Merch</a>
     </div>
   </div>
 </section>
@@ -552,12 +561,14 @@ a:focus-visible,button:focus-visible,.frame:focus-visible,.ens:focus-visible{out
     <span>Embervale <b>beaten</b> · Hige Hold still under the chisel</span>
     <span>Console crew <b>lost to Leonida</b></span>
     <span>Tigers vs Pirates <b>this week</b></span>
+    <span>Merch store <b>now open</b> · sold at cost</span>
     <span>&#10052;&#65038; Happy holidays from <b>&lt;HIGE&gt;</b></span>
     <span><b>Rulers of Kunark</b> is live · level 55 · 27 zones</span>
     <span><b>Path of Exile 2</b> 1.0 · 11 Dec · free to play</span>
     <span>Embervale <b>beaten</b> · Hige Hold still under the chisel</span>
     <span>Console crew <b>lost to Leonida</b></span>
     <span>Tigers vs Pirates <b>this week</b></span>
+    <span>Merch store <b>now open</b> · sold at cost</span>
   </div>
 </div>
 
@@ -808,13 +819,23 @@ a:focus-visible,button:focus-visible,.frame:focus-visible,.ens:focus-visible{out
     <div class="merch rv cap">
       <div class="mp" data-par="0.08"><img src="img/art-tavern.webp" alt="" loading="lazy" decoding="async" width="1600" height="464"></div>
       <span class="bk tl"></span><span class="bk tr"></span><span class="bk bl"></span><span class="bk br"></span>
-      <p class="eye" style="justify-content:center">The Quartermaster</p>
+      <p class="eye" style="justify-content:center">The Quartermaster · Now Open</p>
       <h2 style="font-size:clamp(26px,4.5vw,46px)">Merch Store</h2>
-      <p style="color:var(--parch);max-width:52ch;margin:16px auto 0">Coming soon, and not in time for this year's stockings. The crest and thirty years of inside jokes, printed on things you can actually own.</p>
-      <div class="goods">
-        <span>Crest Hoodies</span><span>Tees</span><span>Mugs</span><span>Die-Cut Vinyl</span><span>Patches</span><span>Convoy Plates</span>
+      <p style="color:var(--parch);max-width:56ch;margin:16px auto 0">The crest, in mono or full color, on things you can actually own. Everything is sold at cost: the clan takes nothing.</p>
+      <div class="mgrid">
+        <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-color-crest-tee" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/e85d600f-19dc-4b75-9344-c4cc888736e3.webp" alt="HIGE Color Crest Tee" loading="lazy" decoding="async" width="1536" height="2048"><b>Color Crest Tee</b><i>from $13.25</i></a>
+        <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-crest-hoodie" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/32242102-e119-4014-bf29-c0ee131ab6c8.webp" alt="HIGE Crest Hoodie" loading="lazy" decoding="async" width="1536" height="2048"><b>Crest Hoodie</b><i>from $28.79</i></a>
+        <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-color-crest-foam-trucker-hat" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/7c33f026-bde1-4689-9233-6aabcbee76ac.webp" alt="HIGE Color Crest Foam Trucker" loading="lazy" decoding="async" width="1536" height="2048"><b>Color Crest Foam Trucker</b><i>$12.95</i></a>
+        <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-crest-trucker-cap" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/c21d8f6a-de6e-497d-b2f2-ee80345f79d3.webp" alt="HIGE Crest Trucker Cap" loading="lazy" decoding="async" width="1536" height="2048"><b>Crest Trucker Cap</b><i>$16.35</i></a>
+        <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-color-crest-desk-mat" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/70e85120-e978-4a5b-897f-97cb0cfb329e.webp" alt="HIGE Color Crest Desk Mat" loading="lazy" decoding="async" width="1536" height="2048"><b>Color Crest Desk Mat</b><i>$14.50</i></a>
+        <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-crest-gaming-mouse-pad" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/f1ee64ef-fca7-4ded-8d34-ee3aa83d42f5.webp" alt="HIGE Crest Gaming Mouse Pad" loading="lazy" decoding="async" width="1536" height="2048"><b>Crest Gaming Mouse Pad</b><i>from $12.67</i></a>
+        <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-color-crest-mug" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/6b411dbd-00ac-4ba6-a1a7-b0f74db49bcd.webp" alt="HIGE Color Crest Mug" loading="lazy" decoding="async" width="1536" height="2048"><b>Color Crest Mug</b><i>from $10.45</i></a>
+        <a class="mcard" href="https://hige-shop.fourthwall.com/products/hige-crest-die-cut-sticker" target="_blank" rel="noopener"><img src="https://cdn.fourthwall.com/customizations/sh_027c3820-320d-4899-a70f-7a8c144efe73/615b5dbe-1822-4897-a20a-06f0fe3fece2.webp" alt="HIGE Crest Die-Cut Sticker" loading="lazy" decoding="async" width="1536" height="2048"><b>Crest Die-Cut Sticker</b><i>from $5.77</i></a>
       </div>
-      <div class="cta"><span class="btn gold" style="cursor:default">Opening Soon</span></div>
+      <div class="goods">
+        <span>Tees</span><span>Hoodies</span><span>Trucker Hats</span><span>Dad &amp; Bucket Hats</span><span>Desk Mats</span><span>Mouse Pads</span><span>Laptop Sleeves</span><span>Mugs</span><span>Stickers</span>
+      </div>
+      <div class="cta"><a class="btn gold" href="https://hige-shop.fourthwall.com/" target="_blank" rel="noopener">Open the Shop</a></div>
     </div>
   </div>
 </section>
