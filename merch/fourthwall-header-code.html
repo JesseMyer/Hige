@@ -49,14 +49,18 @@ h1,h2,h3,h4,.section-header__heading,.tile__heading,.product__title{font-family:
 .header__dropdown,.footer__dropdown,.drawer__content{background:#0b1017!important;color:var(--hg-bone)!important;border:1px solid var(--hg-iron)}
 .header__dropdown a,.footer__dropdown a,.drawer__content a{color:var(--hg-bone)!important}
 
-/* hero: Myervale under snow */
+/* hero: works with the split collage hero and the full-bleed hero */
+.hero{position:relative}
 .hero .section-background__image{background-image:
   linear-gradient(180deg,rgba(7,10,15,.55) 0%,rgba(7,10,15,.25) 40%,rgba(7,10,15,.92) 100%),
   url(https://hige.gg/img/hero-myervale.webp)!important;background-size:cover!important;background-position:center 40%!important}
-.hero__content{display:flex;flex-direction:column;align-items:center}
-.hero__content::before{content:"";width:min(230px,44vw);aspect-ratio:1/1;background:url(https://hige.gg/img/hige-forge-520.webp) center/contain no-repeat;filter:drop-shadow(0 8px 30px rgba(0,0,0,.7)) drop-shadow(0 0 26px rgba(143,91,214,.45))}
-.hero__heading{font:900 clamp(26px,4.4vw,52px)/1.1 'Cinzel Decorative','Cinzel',serif!important;color:var(--hg-bone)!important;text-shadow:0 2px 18px rgba(0,0,0,.8);margin:14px 0 6px!important;text-align:center}
-.hero__heading::after{content:"Sold at cost. No clan markup. Since 1995.";display:block;margin-top:10px;font:400 12px/1.5 'Share Tech Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--hg-ember-lit)}
+.hero__heading{font:900 clamp(28px,4.6vw,56px)/1.08 'Cinzel Decorative','Cinzel',serif!important;color:var(--hg-bone)!important;text-shadow:0 2px 18px rgba(0,0,0,.8);margin:0 0 6px!important}
+.hero__heading em{font-family:'Cinzel Decorative','Cinzel',serif!important;font-style:normal;color:var(--hg-ember-lit)}
+.hero__heading::after{content:"Sold at cost. No clan markup. Since 1995.";display:block;margin-top:14px;font:400 12px/1.5 'Share Tech Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--hg-ember-lit);text-shadow:none}
+.collage__background{background:linear-gradient(135deg,var(--hg-arcane),var(--hg-ember))!important;opacity:.14!important}
+.collage__image{border:1px solid rgba(226,165,58,.45);box-shadow:0 18px 50px rgba(0,0,0,.6);background-size:cover!important;background-position:center!important}
+.collage__image--1{background-image:url(https://hige.gg/img/hero-myervale-960.webp)!important}
+.collage__image--2{background:#120a1c url(https://hige.gg/img/hige-forge-520.webp) center/88% no-repeat!important;border-color:rgba(143,91,214,.6)}
 
 /* buttons */
 .button,.button--primary{font:600 13px/1 'Cinzel',serif!important;letter-spacing:.16em;text-transform:uppercase!important;border-radius:0!important}
@@ -108,9 +112,9 @@ input,select,textarea{background:#0b1017!important;color:var(--hg-bone)!importan
     var tl=document.querySelector('.text-logo');
     if(tl&&tl.textContent.trim()==='HIGE')tl.innerHTML='HIGE<span>.GG</span>';
     var hh=document.querySelector('.hero__heading');
-    if(hh&&!hh.textContent.trim())hh.textContent='The Clan Armory';
-    var c=document.querySelector('.hero__cta a');
-    if(c&&/browse new merch/i.test(c.textContent))c.textContent='Enter the Armory';
+    if(hh&&(!hh.textContent.trim()||/shop the new/i.test(hh.textContent)))hh.innerHTML='The Clan <em>Armory</em>';
+    var c=document.querySelector('.hero__cta a, .hero__button a');
+    if(c&&/browse new merch|shop the collection/i.test(c.textContent))c.textContent='Enter the Armory';
     var L=[['Shop All','/collections/all'],['New','/collections/new-emblems'],['Apparel','/collections/apparel'],['Hats','/collections/hats'],['Drinkware','/collections/drinkware'],['Desk + Gear','/collections/desk-and-gear'],['Stickers + Posters','/collections/stickers-and-posters'],['HIGE.GG','https://hige.gg/']];
     function add(list,itemCls,linkCls,before){
       if(!list||list.querySelector('[data-hg]'))return;
