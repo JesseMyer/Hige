@@ -42,10 +42,13 @@ h1,h2,h3,h4,.section-header__heading,.tile__heading,.product__title{font-family:
 .header__link{font:400 11px/1 'Share Tech Mono',monospace!important;letter-spacing:.14em;text-transform:uppercase}
 .header__nav .header__list{gap:2px 14px}
 .header__link:hover{color:var(--hg-ember-lit)!important}
-.header__logo-link{display:flex;align-items:center;gap:12px;text-decoration:none}
-.header__logo-link::before{content:"";width:52px;height:52px;flex:none;background:url(https://hige.gg/img/hige-logo-524.webp) center/contain no-repeat;filter:drop-shadow(0 0 10px rgba(226,165,58,.4))}
-.text-logo{font:900 26px/1 'Cinzel Decorative','Cinzel',serif!important;letter-spacing:.08em;color:var(--hg-bone)!important}
+.header__logo-link{display:flex;align-items:center;gap:14px;text-decoration:none;line-height:1!important;padding:6px 0}
+.header__logo-link::before{content:"";width:50px;height:59px;flex:none;background:url(https://hige.gg/img/hige-mark-320.webp?v=1) center/contain no-repeat;transition:transform .3s}
+.header__logo-link:hover::before{transform:rotate(-4deg) scale(1.05)}
+.text-logo{display:flex!important;flex-direction:column;gap:7px;white-space:nowrap;padding-left:14px;border-left:1px solid rgba(226,165,58,.45);font:900 25px/1 'Cinzel Decorative','Cinzel',serif!important;letter-spacing:.1em;color:var(--hg-bone)!important}
 .text-logo span{color:var(--hg-ember)}
+.text-logo small{font:400 10px/1 'Share Tech Mono',monospace;letter-spacing:.34em;text-transform:uppercase;color:var(--hg-ember-lit)}
+@media (max-width:640px){.header__logo-link{gap:10px}.header__logo-link::before{width:40px;height:47px}.text-logo{font-size:20px!important;padding-left:10px;gap:5px}.text-logo small{font-size:8px;letter-spacing:.26em}}
 .header__dropdown,.footer__dropdown,.drawer__content{background:#0b1017!important;color:var(--hg-bone)!important;border:1px solid var(--hg-iron)}
 .header__dropdown a,.footer__dropdown a,.drawer__content a{color:var(--hg-bone)!important}
 
@@ -112,7 +115,7 @@ input,select,textarea{background:#0b1017!important;color:var(--hg-bone)!importan
     var l=document.querySelector('.announcement-bar__label');
     if(l&&/new arrivals/i.test(l.textContent))l.textContent='Winter muster: every item sold at cost';
     var tl=document.querySelector('.text-logo');
-    if(tl&&tl.textContent.trim()==='HIGE')tl.innerHTML='HIGE<span>.GG</span>';
+    if(tl&&!tl.querySelector('small')&&/^HIGE/i.test(tl.textContent.trim()))tl.innerHTML='<b>HIGE<span>.GG</span></b><small>The Clan Armory</small>';
     var hh=document.querySelector('.hero__heading');
     if(hh&&(!hh.textContent.trim()||/shop the new/i.test(hh.textContent)))hh.innerHTML='The Clan <em>Armory</em>';
     var c=document.querySelector('.hero__cta a, .hero__button a');
