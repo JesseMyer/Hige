@@ -123,7 +123,7 @@ input,select,textarea{background:#0b1017!important;color:var(--hg-bone)!importan
     if(hh&&(!hh.textContent.trim()||/shop the new/i.test(hh.textContent)))hh.innerHTML='The Clan <em>Armory</em>';
     var c=document.querySelector('.hero__cta a, .hero__button a');
     if(c&&/browse new merch|shop the collection/i.test(c.textContent))c.textContent='Enter the Armory';
-    var L=[['Shop All','/collections/all'],['New','/collections/fresh-drops'],['Premium','/collections/premium'],['Apparel','/collections/apparel'],['Hats','/collections/hats'],['Drinkware','/collections/drinkware'],['Desk + Gear','/collections/desk-and-gear'],['Stickers + Patches','/collections/stickers-and-posters'],['HIGE.GG','https://hige.gg/']];
+    var L=[['Shop All','/collections/all'],['New','/collections/fresh-drops'],['Premium','/collections/premium'],['Apparel','/collections/apparel'],['Hats','/collections/hats'],['Drinkware','/collections/drinkware'],['Desk + Gear','/collections/desk-and-gear'],['Pins + Patches','/collections/stickers-and-posters'],['HIGE.GG','https://hige.gg/']];
     function add(list,itemCls,linkCls,before){
       if(!list||list.querySelector('[data-hg]'))return;
       L.forEach(function(x){var li=document.createElement('li');li.className=itemCls;li.setAttribute('data-hg','1');
