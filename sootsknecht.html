@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sootsknecht: A Blood Knight Built in Conversation | HIGE.GG</title>
+<meta name="description" content="Six days, level 50 to 79, ten Path of Building exports. How Soot built a Path of Exile 2 1.0 Blood Knight with an AI theorycrafter, on one 4K board: the blood economy, the gear river, the cost and the mistakes.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="HIGE">
+<meta name="theme-color" content="#070a0f">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://hige.gg/sootsknecht">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="HIGE.GG">
+<meta property="og:title" content="Sootsknecht: A Blood Knight Built in Conversation">
+<meta property="og:description" content="A Path of Exile 2 1.0 Master at Arms, theorycrafted over six days with an AI. The whole build on one 4K board.">
+<meta property="og:url" content="https://hige.gg/sootsknecht">
+<meta property="og:image" content="https://hige.gg/img/sootsknecht-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Infographic: the Sootsknecht blood economy as a Sankey diagram, with a gear timeline and a portrait of the character">
+<meta property="article:published_time" content="2026-12-19">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sootsknecht: A Blood Knight Built in Conversation">
+<meta name="twitter:description" content="A Path of Exile 2 1.0 Master at Arms, theorycrafted over six days with an AI. The whole build on one 4K board.">
+<meta name="twitter:image" content="https://hige.gg/img/sootsknecht-og.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="img/hige-seal.webp" type="image/webp">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Sootsknecht: A Blood Knight Built in Conversation","description":"How Soot built a Path of Exile 2 1.0 Blood Knight over six days with an AI theorycrafter: the blood economy, the gear river, the cost and the mistakes.","image":["https://hige.gg/img/sootsknecht-og.jpg","https://hige.gg/img/sootsknecht-blood-economy-4k.webp"],"datePublished":"2026-12-19","dateModified":"2026-12-19","author":{"@type":"Organization","name":"HIGE","url":"https://hige.gg/"},"publisher":{"@type":"Organization","name":"HIGE","logo":{"@type":"ImageObject","url":"https://hige.gg/icon-512.png"}},"mainEntityOfPage":"https://hige.gg/sootsknecht","about":"Path of Exile 2"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=Cinzel+Decorative:wght@700;900&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+:root{
+  --void:#08090b; --pitch:#0d0f12; --slab:#14171c; --slab2:#1b2027;
+  --iron:#272d36; --steel:#49525f; --ash:#8b8778; --bone:#ece5d5; --parch:#c9c2b0;
+  --ember:#e0912b; --ember-lit:#ffb648; --blood:#b8232b; --blood-lit:#e64a3c;
+  --plague:#94a63f; --frost:#6f9ab0; --rule:rgba(236,229,213,.13);
+  --pad:clamp(16px,4vw,26px); --maxw:1280px; --read:74ch;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:
+  radial-gradient(1200px 600px at 10% -10%,rgba(184,35,43,.22),transparent 60%),
+  linear-gradient(180deg,#0b0c0f,var(--void));
+  background-attachment:fixed;color:var(--parch);font:400 18px/1.62 Spectral,Georgia,serif}
+a{color:var(--ember-lit);text-underline-offset:3px}
+a:hover{color:var(--bone)}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:var(--maxw);margin:0 auto;padding-inline:var(--pad)}
+.nav{position:sticky;top:0;z-index:20;background:rgba(8,9,11,.82);backdrop-filter:blur(16px) saturate(1.25);border-bottom:1px solid var(--rule)}
+.nav-in{display:flex;align-items:center;gap:14px;height:62px;max-width:var(--maxw);margin:0 auto;padding-inline:var(--pad)}
+.nav-in>a:first-child{display:flex;align-items:center;gap:10px;text-decoration:none}
+.crest{width:34px;height:34px;object-fit:contain;filter:drop-shadow(0 0 10px rgba(224,145,43,.35))}
+.wm{font-family:'Cinzel Decorative',serif;font-size:19px;font-weight:900;color:var(--bone);letter-spacing:.18em}
+.nav-in nav{margin-left:auto;display:flex;gap:18px}
+.nav-in nav a{font:400 11px/1 'Share Tech Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--ash);text-decoration:none}
+.nav-in nav a:hover{color:var(--bone)}
+.live-btn{display:inline-flex;align-items:center;padding:10px 16px;background:var(--blood);color:#fff!important;font:700 11px/1 'Share Tech Mono',monospace;letter-spacing:.18em;text-transform:uppercase;text-decoration:none}
+.live-btn:hover{background:var(--blood-lit)}
+.eye{font:400 11px/1 'Share Tech Mono',monospace;letter-spacing:.34em;text-transform:uppercase;color:var(--ember);margin:0 0 14px}
+header.top{padding:clamp(34px,6vw,70px) 0 clamp(18px,3vw,30px)}
+h1{font:900 clamp(34px,6.2vw,76px)/1.02 'Cinzel Decorative',Cinzel,serif;letter-spacing:.02em;margin:0 0 16px;
+  background:linear-gradient(180deg,#f6efe0 20%,#d2a84c 72%,#8a6a25);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stand{font-size:clamp(18px,2.2vw,23px);line-height:1.45;color:var(--bone);max-width:62ch;margin:0}
+.meta{font:400 11px/1.6 'Share Tech Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--steel);margin-top:18px}
+.counts{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:clamp(20px,3vw,30px) 0 0}
+.counts div{background:linear-gradient(180deg,var(--slab2),var(--slab));border:1px solid var(--iron);border-top:3px solid var(--blood);padding:14px 10px 12px;text-align:center}
+.counts div.gold{border-top-color:var(--ember)}
+.counts b{display:block;font:900 clamp(22px,3vw,34px)/1 Cinzel,serif;color:var(--bone)}
+.counts .gold b{color:var(--ember-lit)}
+.counts i{display:block;font:400 10px/1.3 'Share Tech Mono',monospace;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--ash);margin-top:8px}
+figure{margin:0}
+.board{margin:clamp(22px,3vw,34px) 0 10px;border:1px solid var(--iron);background:var(--pitch);box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.board a{display:block}
+.board img{width:100%}
+figcaption{font-size:14.5px;color:var(--ash);padding:10px 2px 0;font-style:italic}
+.open{display:inline-flex;margin-top:12px;padding:12px 18px;border:1px solid var(--iron);background:linear-gradient(160deg,rgba(27,32,39,.9),rgba(13,15,18,.9));
+  font:700 11.5px/1 'Share Tech Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--bone);text-decoration:none}
+.open:hover{border-color:var(--ember);color:var(--ember-lit)}
+article{padding:clamp(26px,4vw,48px) 0 clamp(40px,6vw,80px)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:clamp(24px,4vw,56px);align-items:start}
+.prose{max-width:var(--read)}
+h2{font:900 clamp(22px,2.8vw,32px)/1.15 Cinzel,serif;letter-spacing:.06em;color:var(--bone);margin:clamp(34px,4vw,52px) 0 12px;padding-top:18px;border-top:1px solid var(--rule)}
+.prose>h2:first-child{margin-top:0;border-top:0;padding-top:0}
+p{margin:0 0 16px}
+strong,b{color:var(--bone);font-weight:600}
+ul,ol{margin:0 0 18px;padding-left:22px}
+li{margin:0 0 8px}
+code{font:400 .86em/1.4 'Share Tech Mono',ui-monospace,monospace;background:#0b0c0f;border:1px solid #3a2326;color:#ffb9a8;padding:2px 7px;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+.chips li{margin:0;border:1px solid var(--ember);background:rgba(224,145,43,.08);border-radius:40px;padding:6px 14px;font:600 13px/1.2 Cinzel,serif;letter-spacing:.06em;color:var(--bone)}
+.tbl{overflow-x:auto;margin:0 0 10px;border:1px solid var(--iron)}
+table{border-collapse:collapse;width:100%;font-size:16px;min-width:420px}
+th,td{padding:9px 14px;border-bottom:1px solid var(--iron);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+th{font:400 10.5px/1 'Share Tech Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--ash);background:var(--slab)}
+tr.tot td{color:var(--ember-lit);font-weight:600;border-top:2px solid var(--ember)}
+tr.hot td{color:#f08a3c}
+tr:last-child td{border-bottom:0}
+.note{font-size:15px;color:var(--ash);font-style:italic}
+.led{list-style:none;padding:0}
+.led li{padding:10px 0;border-bottom:1px solid var(--rule)}
+.led s{display:block;color:#f3c3c4;text-decoration-color:rgba(230,74,60,.8)}
+.led span{color:#a9c98a}
+aside{position:sticky;top:84px}
+aside figure{border:2px solid #d2a84c;background:var(--pitch);box-shadow:0 0 50px rgba(184,35,43,.3)}
+aside figcaption{padding:10px 12px 12px;text-align:center;font-style:normal}
+aside figcaption b{display:block;font:900 18px/1.1 Cinzel,serif;letter-spacing:.2em;color:#d2a84c}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 18px}
+.pair>div{border:1px solid var(--iron);background:var(--slab);padding:14px 16px}
+.pair h3{font:900 14px/1.2 Cinzel,serif;letter-spacing:.18em;margin:0 0 8px}
+.pair p{font-size:16px;margin:0 0 8px}
+.pair .wk{border-top:3px solid var(--blood-lit)}.pair .wk h3{color:var(--blood-lit)}
+.pair .nx{border-top:3px solid var(--frost)}.pair .nx h3{color:#9cc3d6}
+footer{border-top:1px solid var(--rule);padding:34px 0 46px;text-align:center}
+footer img{width:84px;height:84px;object-fit:contain;margin:0 auto 18px;opacity:.9}
+footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
+.mono{font-family:'Share Tech Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;font-size:10px;color:var(--steel)}
+@media (max-width:980px){.cols{grid-template-columns:minmax(0,1fr)}aside{position:static;max-width:420px}.counts{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){body{font-size:17px}code{white-space:normal}table{min-width:360px;font-size:15px}th,td{padding:8px 10px}.nav-in nav{display:none}.live-btn{margin-left:auto}.pair{grid-template-columns:1fr}.counts{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-in">
+    <a href="/" aria-label="HIGE home">
+      <img class="crest" src="img/hige-seal-168.webp" alt="HIGE crest" width="320" height="320">
+      <span class="wm">HIGE</span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="/#launches">Launch Week</a>
+      <a href="/#board">The Board</a>
+      <a href="/#streams">Streams</a>
+      <a href="/#roster">Roster</a>
+    </nav>
+    <a class="live-btn" href="watch.html">Watch</a>
+  </div>
+</header>
+
+<main>
+<header class="top">
+  <div class="wrap">
+    <p class="eye">Path of Exile 2 · 1.0 · Conquerors of Wraeclast</p>
+    <h1>Sootsknecht</h1>
+    <p class="stand">A Blood Knight built in conversation. Six days, level 50 to 79, ten Path of Building exports, one AI theorycrafter and two AI illustrators. This is the whole character on one screen, including the parts that went wrong.</p>
+    <p class="meta">By Soot · Duelist, Master at Arms · 19 December 2026</p>
+
+    <div class="counts" aria-label="The build by the numbers">
+      <div><b>6</b><i>Days, Dec 14 to 19</i></div>
+      <div><b>50 → 79</b><i>Character level</i></div>
+      <div><b>10</b><i>PoB exports decoded</i></div>
+      <div><b>130+</b><i>Questions asked</i></div>
+      <div><b>20</b><i>Course corrections</i></div>
+      <div class="gold"><b>17.7 div</b><i>Kit at floor, about 340c</i></div>
+    </div>
+
+    <figure class="board">
+      <a href="img/sootsknecht-blood-economy-4k.webp" target="_blank" rel="noopener" aria-label="Open the full 4K infographic">
+        <img src="img/sootsknecht-blood-economy-1920.webp"
+             srcset="img/sootsknecht-blood-economy-960.webp 960w, img/sootsknecht-blood-economy-1920.webp 1920w, img/sootsknecht-blood-economy-4k.webp 3840w"
+             sizes="(max-width:1280px) 100vw, 1280px"
+             alt="Infographic. A Sankey diagram traces Life from flask and recoup into the Life pool, out through skill costs, Sevira's Devotion, Berserk and Silas' Hunger, into added Physical damage, Rage, Blood Nova and Blood Ground, through the hit, and out as hit damage, bleed, leech, Herald of Blood explosions and Blood Fever. Below it, a timeline shows every gear slot from level 50 to 79, ending in a portrait of the character."
+             width="1920" height="1080" fetchpriority="high">
+      </a>
+    </figure>
+    <a class="open" href="img/sootsknecht-blood-economy-4k.webp" target="_blank" rel="noopener">Open the full 4K board</a>
+  </div>
+</header>
+
+<article>
+  <div class="wrap cols">
+    <div class="prose">
+
+      <h2>The rules came first</h2>
+      <p>Sootsknecht is a Death Knight by way of Wraeclast: plate, a two-handed sword, and a habit of paying for everything in his own blood. Before any gear was bought, the constraints were set, and every answer had to fit inside them.</p>
+      <ul class="chips">
+        <li>Low fatigue: two buttons for packs</li>
+        <li>Blood Knight RP: blood, leech, fear</li>
+        <li>Big Life, big Armour</li>
+        <li>No elemental, no Int</li>
+        <li>Duskblight and Herald of Blood stay</li>
+        <li>Sockets are for fun</li>
+      </ul>
+      <p>One rule did not survive. "No Rage" held for five days and fell on December 18, when Berserk turned out to be too good to leave on the shelf.</p>
+
+      <h2>How the loop worked</h2>
+      <ol>
+        <li><strong>Soot sends the truth.</strong> A Path of Building export, a character sheet, an Alt-held tooltip. When the game and a guide disagree, the game wins.</li>
+        <li><strong>Claude cracks the export.</strong> <code>base64url → zlib → XML</code>, then every item line, gem link and passive node gets compared with the last one.</li>
+        <li><strong>Claude walks the tree.</strong> A breadth-first search over the passive tree data gives the point cost to any notable. Blood of Rage was 3 points away. Thrill of the Hunt was 13, so it became an anoint target instead.</li>
+        <li><strong>Live 1.0 check, ranked table out.</strong> Patch-current sources, priority order, and a plain note on anything not verified.</li>
+        <li><strong>Soot tests it and pushes back.</strong> The correction goes into the project notes and the loop runs again.</li>
+      </ol>
+
+      <h2>The blood economy</h2>
+      <p>The build runs on Blood Magic, so there is no mana. Every attack is paid in Life, and the trick is making each drop do three jobs on the way out.</p>
+      <ul>
+        <li><strong>Life spent becomes damage.</strong> Blood Price and Karui Artefacts turn 35% of every Life cost into added Physical. The same spending charges Cradle of Blood.</li>
+        <li><strong>Leech stops being healing.</strong> Sable Edge's Feasting Blade cannot be switched off. It turns leech into Blood Tithe, and 8,200 Tithe buys ten seconds of Blood Harvest. Healing had to move to the flask, 10% recoup and Time of Need.</li>
+        <li><strong>Bleed follows the biggest hit.</strong> Thirty percent of the hit per second, one bleed per target, and Sable Edge runs it twice as fast. Attack speed does nothing for it; a higher maximum hit does everything.</li>
+        <li><strong>Rage pays rent.</strong> 44 maximum Rage with Berserk is 67% more Attack damage, at a cost of about 4.4% of Life per second while it is full.</li>
+        <li><strong>Blood Ground is automatic.</strong> Sevira's Devotion eats 25% of current Life and leaves a pool. Coagulation makes it bigger and Sanguinic Corruption makes it spread Blood Fever.</li>
+      </ul>
+      <p class="note">On the board, the ribbon widths show what feeds what. They are a schematic of the flow, not measured damage.</p>
+
+      <h2>Three models, three jobs</h2>
+      <p><strong>Claude</strong> did the theorycraft: decoding exports, the maths, the notes, and writing every art prompt from the real gear. Those prompts were written for <strong>ChatGPT</strong> (the comic pages and character portraits) and <strong>Gemini</strong> (the faction painting and the launch-day wallpaper). Answers from elsewhere came back into the loop as second opinions and were checked against the tooltip before anything changed.</p>
+
+      <h2>What it cost</h2>
+      <div class="tbl">
+        <table>
+          <thead><tr><th>Worn kit at market floor</th><th>Divine</th><th>Chaos</th></tr></thead>
+          <tbody>
+            <tr><td>9 uniques</td><td>10.2</td><td>195</td></tr>
+            <tr><td>3 lineage supports</td><td>6.6</td><td>127</td></tr>
+            <tr><td>3 soul cores, 4 runes</td><td>0.9</td><td>18</td></tr>
+            <tr class="tot"><td>Kit</td><td>17.7</td><td>340</td></tr>
+            <tr class="hot"><td>Plus Silas' Hunger at that day's price</td><td>99.2</td><td>1,906</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Cheapest listings of any roll on 19 December 2026, at 19.2 chaos per Divine, from <a href="https://outof.games/realms/poe2/economy/" target="_blank" rel="noopener">outof.games</a>. The two rare pieces are not priced, and league prices move by the hour.</p>
+
+      <h2>Weak spots, and what is next</h2>
+      <div class="pair">
+        <div class="wk"><h3>Weak spots</h3>
+          <p><strong>Big telegraphed hits.</strong> All healing is over time. Nothing is instant.</p>
+          <p><strong>Invulnerable boss phases.</strong> With no target, Rage and Blood Harvest lapse while Berserk keeps draining.</p>
+          <p><strong>Fire resistance</strong> sat at 61% on the day this was written.</p>
+        </div>
+        <div class="nx"><h3>What is next</h3>
+          <p><strong>A second Master at Arms</strong> from the other end of the armoury: ranged with a bow, or stealth with daggers.</p>
+          <p><strong>For Sootsknecht:</strong> the open jewel socket, Hard to Kill, Rivers of Blood.</p>
+        </div>
+      </div>
+
+      <h2>Where the AI was wrong</h2>
+      <p>Twenty course corrections in six days. These four changed the build.</p>
+      <ul class="led">
+        <li><s>"Leave Feasting Blade toggled off."</s><span>It comes with the sword and cannot be toggled. The whole sustain plan was redone.</span></li>
+        <li><s>"Sevira's Devotion does not make Blood Ground."</s><span>The tooltip says it leaves a four second pool. A passive route opened up.</span></li>
+        <li><s>"Boss dips are Sevira's draining you."</s><span>The character sheet said resistances were 30, 32 and 42.</span></li>
+        <li><s>"Socket Bloodlust."</s><span>No such gem in the game. Bloodthirst is the real one.</span></li>
+      </ul>
+      <p>The lesson for anyone trying this: send screenshots, and do not let the confident answer win an argument with the tooltip.</p>
+
+    </div>
+
+    <aside>
+      <figure>
+        <img src="img/sootsknecht-knight.webp" alt="Sootsknecht in game: wine-dark plate armour, a crested war helm with a snarling mask and glowing red eyes, and a blood-red greatsword" width="900" height="1218" decoding="async">
+        <figcaption><b>Level 79</b>In-game screenshot by Soot</figcaption>
+      </figure>
+    </aside>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="img/hige-seal-168.webp" alt="HIGE crest" width="320" height="320" loading="lazy">
+    <p class="mono">Guild tag &lt;Hige&gt; · Est. 1995</p>
+    <p>© 2026 HIGE.GG · Sharing 30+ years of fun gaming with the world</p>
+    <p class="mono">Path of Exile 2 © Grinding Gear Games · Screenshots are our own</p>
+    <p class="mono"><a href="/">Home</a> · <a href="watch.html">Multi-Stream</a> · <a href="archive/2026-09.html">Archive</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
