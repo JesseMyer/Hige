@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sootsknecht: A Blood Knight Built in Conversation | HIGE.GG</title>
-<meta name="description" content="Six days, level 50 to 79, ten Path of Building exports. How Soot built a Path of Exile 2 1.0 Blood Knight with an AI theorycrafter, on one 4K board: the blood economy, the gear river, the cost and the mistakes.">
+<meta name="description" content="Six days, level 50 to 80, sixteen Path of Building exports. How Soot built a Path of Exile 2 1.0 Blood Knight with an AI theorycrafter, on one 4K board: the blood economy, three weapon sets, the cost and the mistakes.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="HIGE">
 <meta name="theme-color" content="#070a0f">
@@ -16,21 +16,21 @@
 <meta property="og:title" content="Sootsknecht: A Blood Knight Built in Conversation">
 <meta property="og:description" content="A Path of Exile 2 1.0 Master at Arms, theorycrafted over six days with an AI. The whole build on one 4K board.">
 <meta property="og:url" content="https://hige.gg/sootsknecht">
-<meta property="og:image" content="https://hige.gg/img/sootsknecht-og.jpg">
+<meta property="og:image" content="https://hige.gg/img/sootsknecht-og.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Infographic: the Sootsknecht blood economy as a Sankey diagram, with a gear timeline and a portrait of the character">
+<meta property="og:image:alt" content="Infographic: the Sootsknecht blood economy as a Sankey diagram, with a gear timeline, three weapon sets and a portrait of the character">
 <meta property="article:published_time" content="2026-12-19">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Sootsknecht: A Blood Knight Built in Conversation">
 <meta name="twitter:description" content="A Path of Exile 2 1.0 Master at Arms, theorycrafted over six days with an AI. The whole build on one 4K board.">
-<meta name="twitter:image" content="https://hige.gg/img/sootsknecht-og.jpg">
+<meta name="twitter:image" content="https://hige.gg/img/sootsknecht-og.jpg?v=2">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="img/hige-seal.webp" type="image/webp">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"Sootsknecht: A Blood Knight Built in Conversation","description":"How Soot built a Path of Exile 2 1.0 Blood Knight over six days with an AI theorycrafter: the blood economy, the gear river, the cost and the mistakes.","image":["https://hige.gg/img/sootsknecht-og.jpg","https://hige.gg/img/sootsknecht-blood-economy-4k.webp"],"datePublished":"2026-12-19","dateModified":"2026-12-19","author":{"@type":"Organization","name":"HIGE","url":"https://hige.gg/"},"publisher":{"@type":"Organization","name":"HIGE","logo":{"@type":"ImageObject","url":"https://hige.gg/icon-512.png"}},"mainEntityOfPage":"https://hige.gg/sootsknecht","about":"Path of Exile 2"}
+{"@context":"https://schema.org","@type":"Article","headline":"Sootsknecht: A Blood Knight Built in Conversation","description":"How Soot built a Path of Exile 2 1.0 Blood Knight over six days with an AI theorycrafter: the blood economy, three weapon sets, the cost and the mistakes.","image":["https://hige.gg/img/sootsknecht-og.jpg?v=2","https://hige.gg/img/sootsknecht-blood-economy-4k.webp"],"datePublished":"2026-12-19","dateModified":"2026-12-19T20:00:00-05:00","author":{"@type":"Organization","name":"HIGE","url":"https://hige.gg/"},"publisher":{"@type":"Organization","name":"HIGE","logo":{"@type":"ImageObject","url":"https://hige.gg/icon-512.png"}},"mainEntityOfPage":"https://hige.gg/sootsknecht","about":"Path of Exile 2"}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -117,13 +117,14 @@ aside figcaption b{display:block;font:900 18px/1.1 Cinzel,serif;letter-spacing:.
 .pair h3{font:900 14px/1.2 Cinzel,serif;letter-spacing:.18em;margin:0 0 8px}
 .pair p{font-size:16px;margin:0 0 8px}
 .pair .wk{border-top:3px solid var(--blood-lit)}.pair .wk h3{color:var(--blood-lit)}
+table.sets td{white-space:normal;text-align:left;vertical-align:top}table.sets td:first-child{font:900 18px/1.3 Cinzel,serif;color:#d2a84c;width:1%}table.sets th{text-align:left}table.sets{min-width:520px}
 .pair .nx{border-top:3px solid var(--frost)}.pair .nx h3{color:#9cc3d6}
 footer{border-top:1px solid var(--rule);padding:34px 0 46px;text-align:center}
 footer img{width:84px;height:84px;object-fit:contain;margin:0 auto 18px;opacity:.9}
 footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
 .mono{font-family:'Share Tech Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;font-size:10px;color:var(--steel)}
 @media (max-width:980px){.cols{grid-template-columns:minmax(0,1fr)}aside{position:static;max-width:420px}.counts{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:560px){body{font-size:17px}code{white-space:normal}table{min-width:360px;font-size:15px}th,td{padding:8px 10px}.nav-in nav{display:none}.live-btn{margin-left:auto}.pair{grid-template-columns:1fr}.counts{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){body{font-size:17px}table.sets{min-width:0;font-size:14.5px;table-layout:fixed}table.sets th{white-space:normal;letter-spacing:.1em}table.sets th:first-child,table.sets td:first-child{width:52px;overflow-wrap:normal;white-space:nowrap}table.sets th:nth-child(2),table.sets td:nth-child(2){width:36%}table.sets td{overflow-wrap:anywhere}code{white-space:normal}table{min-width:360px;font-size:15px}th,td{padding:8px 10px}.nav-in nav{display:none}.live-btn{margin-left:auto}.pair{grid-template-columns:1fr}.counts{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
@@ -149,28 +150,28 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
   <div class="wrap">
     <p class="eye">Path of Exile 2 · 1.0 · Conquerors of Wraeclast</p>
     <h1>Sootsknecht</h1>
-    <p class="stand">A Blood Knight built in conversation. Six days, level 50 to 79, ten Path of Building exports, one AI theorycrafter and two AI illustrators. This is the whole character on one screen, including the parts that went wrong.</p>
-    <p class="meta">By Soot · Duelist, Master at Arms · 19 December 2026</p>
+    <p class="stand">A Blood Knight built in conversation. Six days, level 50 to 80, sixteen Path of Building exports, one AI theorycrafter and two AI illustrators. This is the whole character on one screen, including the parts that went wrong and the night he picked up two more weapon sets.</p>
+    <p class="meta">By Soot · Duelist, Master at Arms · 19 December 2026 · updated that evening</p>
 
     <div class="counts" aria-label="The build by the numbers">
-      <div><b>6</b><i>Days, Dec 14 to 19</i></div>
-      <div><b>50 → 79</b><i>Character level</i></div>
-      <div><b>10</b><i>PoB exports decoded</i></div>
-      <div><b>130+</b><i>Questions asked</i></div>
-      <div><b>20</b><i>Course corrections</i></div>
-      <div class="gold"><b>17.7 div</b><i>Kit at floor, about 340c</i></div>
+      <div><b>3</b><i>Weapon sets, one knight</i></div>
+      <div><b>50 → 80</b><i>Character level</i></div>
+      <div><b>16</b><i>PoB exports decoded</i></div>
+      <div><b>190+</b><i>Questions asked</i></div>
+      <div><b>28</b><i>Course corrections</i></div>
+      <div class="gold"><b>17.1 div</b><i>Sword kit at floor, about 328c</i></div>
     </div>
 
     <figure class="board">
-      <a href="img/sootsknecht-blood-economy-4k.webp" target="_blank" rel="noopener" aria-label="Open the full 4K infographic">
-        <img src="img/sootsknecht-blood-economy-1920.webp"
-             srcset="img/sootsknecht-blood-economy-960.webp 960w, img/sootsknecht-blood-economy-1920.webp 1920w, img/sootsknecht-blood-economy-4k.webp 3840w"
+      <a href="img/sootsknecht-blood-economy-4k.webp?v=2" target="_blank" rel="noopener" aria-label="Open the full 4K infographic">
+        <img src="img/sootsknecht-blood-economy-1920.webp?v=2"
+             srcset="img/sootsknecht-blood-economy-960.webp?v=2 960w, img/sootsknecht-blood-economy-1920.webp?v=2 1920w, img/sootsknecht-blood-economy-4k.webp?v=2 3840w"
              sizes="(max-width:1280px) 100vw, 1280px"
-             alt="Infographic. A Sankey diagram traces Life from flask and recoup into the Life pool, out through skill costs, Sevira's Devotion, Berserk and Silas' Hunger, into added Physical damage, Rage, Blood Nova and Blood Ground, through the hit, and out as hit damage, bleed, leech, Herald of Blood explosions and Blood Fever. Below it, a timeline shows every gear slot from level 50 to 79, ending in a portrait of the character."
+             alt="Infographic. A Sankey diagram traces Life from flask and recoup into the Life pool, out through skill costs, Sevira's Devotion, Blood Sacrifice, Berserk and Silas' Hunger, into added Physical damage, Rage, Blood Nova and Blood Ground, through the sword hit, Batwing Brume and Spear Throw, and out as hit damage, bleed, leech, Herald of Blood explosions and Blood Fever. Below it, a timeline shows every gear slot from level 50 to 80, with two swap weapon sets arriving at 79, ending in a portrait of the character. A side panel lists the three weapon sets and what each answers."
              width="1920" height="1080" fetchpriority="high">
       </a>
     </figure>
-    <a class="open" href="img/sootsknecht-blood-economy-4k.webp" target="_blank" rel="noopener">Open the full 4K board</a>
+    <a class="open" href="img/sootsknecht-blood-economy-4k.webp?v=2" target="_blank" rel="noopener">Open the full 4K board</a>
   </div>
 </header>
 
@@ -184,11 +185,11 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
         <li>Low fatigue: two buttons for packs</li>
         <li>Blood Knight RP: blood, leech, fear</li>
         <li>Big Life, big Armour</li>
-        <li>No elemental, no Int</li>
+        <li>No elemental</li>
         <li>Duskblight and Herald of Blood stay</li>
         <li>Sockets are for fun</li>
       </ul>
-      <p>One rule did not survive. "No Rage" held for five days and fell on December 18, when Berserk turned out to be too good to leave on the shelf.</p>
+      <p>Two rules bent. "No Rage" held for five days and fell on December 18, when Berserk turned out to be too good to leave on the shelf. "No Int" gave way a day later, by just enough Intelligence to hold a pair of daggers.</p>
 
       <h2>How the loop worked</h2>
       <ol>
@@ -206,7 +207,8 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
         <li><strong>Leech stops being healing.</strong> Sable Edge's Feasting Blade cannot be switched off. It turns leech into Blood Tithe, and 8,200 Tithe buys ten seconds of Blood Harvest. Healing had to move to the flask, 10% recoup and Time of Need.</li>
         <li><strong>Bleed follows the biggest hit.</strong> Thirty percent of the hit per second, one bleed per target, and Sable Edge runs it twice as fast. Attack speed does nothing for it; a higher maximum hit does everything.</li>
         <li><strong>Rage pays rent.</strong> 44 maximum Rage with Berserk is 67% more Attack damage, at a cost of about 4.4% of Life per second while it is full.</li>
-        <li><strong>Blood Ground is automatic.</strong> Sevira's Devotion eats 25% of current Life and leaves a pool. Coagulation makes it bigger and Sanguinic Corruption makes it spread Blood Fever.</li>
+        <li><strong>Blood Ground arrives with the bats.</strong> Sevira's Devotion eats 25% of current Life and leaves a pool. It now rides on Batwing Brume, so the teleport, the storm and the pool land together. Coagulation makes the pool bigger and Sanguinic Corruption makes it spread Blood Fever.</li>
+        <li><strong>Blood Sacrifice buys a guarantee.</strong> Life paid up front for Blood Sacrament: hits always bleed, and anything standing close picks up Corrupted Blood.</li>
       </ul>
       <p class="note">On the board, the ribbon widths show what feeds what. They are a schematic of the flow, not measured damage.</p>
 
@@ -216,38 +218,52 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
       <h2>What it cost</h2>
       <div class="tbl">
         <table>
-          <thead><tr><th>Worn kit at market floor</th><th>Divine</th><th>Chaos</th></tr></thead>
+          <thead><tr><th>Sword-set kit at market floor</th><th>Divine</th><th>Chaos</th></tr></thead>
           <tbody>
             <tr><td>9 uniques</td><td>10.2</td><td>195</td></tr>
-            <tr><td>3 lineage supports</td><td>6.6</td><td>127</td></tr>
-            <tr><td>3 soul cores, 4 runes</td><td>0.9</td><td>18</td></tr>
-            <tr class="tot"><td>Kit</td><td>17.7</td><td>340</td></tr>
+            <tr><td>2 lineage supports</td><td>6.3</td><td>121</td></tr>
+            <tr><td>2 soul cores, 4 runes</td><td>0.6</td><td>11</td></tr>
+            <tr class="tot"><td>Kit</td><td>17.1</td><td>328</td></tr>
             <tr class="hot"><td>Plus Silas' Hunger at that day's price</td><td>99.2</td><td>1,906</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="note">Cheapest listings of any roll on 19 December 2026, at 19.2 chaos per Divine, from <a href="https://outof.games/realms/poe2/economy/" target="_blank" rel="noopener">outof.games</a>. The two rare pieces are not priced, and league prices move by the hour.</p>
+      <p class="note">Cheapest listings of any roll on 19 December 2026, at 19.2 chaos per Divine, from <a href="https://outof.games/realms/poe2/economy/" target="_blank" rel="noopener">outof.games</a>. The two rare pieces, the daggers, the spear, the shield and their runes are not priced, and league prices move by the hour.</p>
 
-      <h2>Weak spots, and what is next</h2>
+      <h2>Three weapons, one knight</h2>
+      <p>The first version of this page listed two weak spots and a plan to build a second character to cover them. Soot skipped the second character. A Master at Arms gets three weapon sets, each with its own free mastery, so the fixes went onto the same knight in one evening.</p>
+      <p>The yardstick is <strong>Time Dad</strong>, Soot's name for the Trial of Chaos boss. His hits, and the stretches where he cannot be hit back, were the two weak spots on the first version of this page.</p>
+      <div class="tbl">
+        <table class="sets">
+          <thead><tr><th>Set</th><th>Weapons and mastery</th><th>What it answers</th></tr></thead>
+          <tbody>
+            <tr><td>I</td><td><strong>Sable Edge</strong><br>Conviction</td><td>The kill set. Bloodied Blade into Perforate, same two buttons as day one.</td></tr>
+            <tr><td>II</td><td><strong>Viper's Pledge and Belmund's Bane</strong><br>Malice</td><td><strong>Invulnerable phases and escapes.</strong> Shroud drops him into Stealth and leaves Shades that take the aggro. Batwing Brume is a bat teleport with a storm, a blood pool and twisters behind it.</td></tr>
+            <tr><td>III</td><td><strong>Saitha's Spear and Doomgate</strong><br>Consideration</td><td><strong>Big hits and bad floors.</strong> About 67% Block, and every block spreads fear and culls. Thrown spears explode on Frenzy Charges and leech 8% back as Life.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The dagger set is where the vampire came out. Stealth, a swarm of bats, Corrupted Blood on every ambush, a ritual that trades Life for guaranteed bleeds, and decoys that explode when they die. One thing was left on the shelf on purpose: <strong>Darkness</strong>. It shares a single bar with Rage, and Rage is worth 67% more damage.</p>
       <div class="pair">
-        <div class="wk"><h3>Weak spots</h3>
-          <p><strong>Big telegraphed hits.</strong> All healing is over time. Nothing is instant.</p>
-          <p><strong>Invulnerable boss phases.</strong> With no target, Rage and Blood Harvest lapse while Berserk keeps draining.</p>
-          <p><strong>Fire resistance</strong> sat at 61% on the day this was written.</p>
+        <div class="wk"><h3>Still open</h3>
+          <p><strong>Swapping costs attributes.</strong> Sable Edge carries 26 Strength and Dexterity. Off the sword, Berserk and Combat Frenzy may switch off until more points go into the tree.</p>
+          <p><strong>Untested on the man himself.</strong> All of this is theory until Time Dad has had his say.</p>
         </div>
-        <div class="nx"><h3>What is next</h3>
-          <p><strong>A second Master at Arms</strong> from the other end of the armoury: ranged with a bow, or stealth with daggers.</p>
-          <p><strong>For Sootsknecht:</strong> the open jewel socket, Hard to Kill, Rivers of Blood.</p>
+        <div class="nx"><h3>What changed that day</h3>
+          <p><strong>Fire resistance</strong> went from 61% to capped with one rune swap.</p>
+          <p><strong>Cut:</strong> Rending Dash and Sand Scour. The bats and the Shroud do both jobs.</p>
         </div>
       </div>
 
       <h2>Where the AI was wrong</h2>
-      <p>Twenty course corrections in six days. These four changed the build.</p>
+      <p>Twenty-eight course corrections in six days. These changed the build.</p>
       <ul class="led">
         <li><s>"Leave Feasting Blade toggled off."</s><span>It comes with the sword and cannot be toggled. The whole sustain plan was redone.</span></li>
         <li><s>"Sevira's Devotion does not make Blood Ground."</s><span>The tooltip says it leaves a four second pool. A passive route opened up.</span></li>
-        <li><s>"Boss dips are Sevira's draining you."</s><span>The character sheet said resistances were 30, 32 and 42.</span></li>
-        <li><s>"Socket Bloodlust."</s><span>No such gem in the game. Bloodthirst is the real one.</span></li>
+        <li><s>"Duplicity fires on its own."</s><span>It is an active, channelled bait. The dagger plan was redrawn around Shroud.</span></li>
+        <li><s>"Add Darkness to the Rage build."</s><span>They share one bar. Stealth stayed; Darkness went.</span></li>
+        <li><s>"Blood Price is what needs 103 Strength."</s><span>The requirement curve points at Berserk, which is why it may drop on a weapon swap.</span></li>
+        <li><s>"Time Dad means big telegraphed hits."</s><span>A guess. He is the Trial of Chaos boss.</span></li>
       </ul>
       <p>The lesson for anyone trying this: send screenshots, and do not let the confident answer win an argument with the tooltip.</p>
 
@@ -256,7 +272,7 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
     <aside>
       <figure>
         <img src="img/sootsknecht-knight.webp" alt="Sootsknecht in game: wine-dark plate armour, a crested war helm with a snarling mask and glowing red eyes, and a blood-red greatsword" width="900" height="1218" decoding="async">
-        <figcaption><b>Level 79</b>In-game screenshot by Soot</figcaption>
+        <figcaption><b>Level 80</b>In-game screenshot by Soot</figcaption>
       </figure>
     </aside>
   </div>
