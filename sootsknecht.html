@@ -136,6 +136,13 @@ table.sets td{white-space:normal;text-align:left;vertical-align:top}table.sets t
 .beats li b{font:900 11px/1 Cinzel,serif;color:#1b1404;background:#d2a84c;padding:3px 5px;letter-spacing:.05em}
 .beats li.g{border-color:#8a6a25;color:#f0d79a}.beats li.l{border-color:#a8431a;color:#ffb27a}
 .tnote{font-size:14.5px;color:var(--ash);font-style:italic;margin:0;padding:8px 14px 12px}
+details.play{margin:8px 14px 2px;border:1px solid #5a0d14;background:#14090d}
+details.play summary{cursor:pointer;padding:9px 12px;font:400 11px/1 'Share Tech Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:#d2a84c}
+details.play summary:hover{color:var(--bone)}
+details.play .tbl{margin:0;border:0;border-top:1px solid #5a0d14}
+table.play{min-width:0;font-size:15px}table.play td{white-space:normal;text-align:left;vertical-align:top}table.play th{text-align:left}
+table.play td:first-child{font:400 11px/1.5 'Share Tech Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--bone);width:26%}
+table.play b{color:#f0d79a}
 .boardh{border-top:0;padding-top:0;margin:clamp(30px,4vw,46px) 0 0}
 .strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 16px}
 .strip figure{border:2px solid #5a0d14;background:#0a0608}
@@ -183,14 +190,15 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
       <div class="marquee"><span class="dot"></span>Now showing<b>The Boss Fight</b><i>22 seconds · loops</i></div>
       <figure class="screen">
         <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="img/sootsknecht-engage-poster.webp?v=3">
-          <img src="img/sootsknecht-engage.webp?v=3" alt="Pixel-art animation of the full boss fight. A small red knight with daggers stands in a dark hall as a tall hooded boss with an hourglass on its chest winds up a slam. The knight bursts into a swarm of red bats, the slam misses, and the bats reform near the boss under a storm of bats, red rain and twisters. He steps back into Stealth, leaving a purple Shade, then dashes out with a red greatsword: the ambush lands, the Shade repeats it, and a blood pool spreads. One wide cut breaks armour, then three thrusts while bleed numbers tick and a Rage bar fills. His Life runs low, so he drinks a red flask and then a gold one. The floor turns to lava and the boss becomes immune. The knight vanishes again, leaving a Shade that draws the boss's fire and then explodes. From the safe edge he raises a tower shield, blocks bolts that leave the boss in fear, and throws spears that explode and heal him. When the lava drains he returns as bats, dashes in for a new pool and finishes the boss with the sword." width="1120" height="600" fetchpriority="high" decoding="async">
+          <source media="(prefers-reduced-motion: reduce)" srcset="img/sootsknecht-engage-poster.webp?v=4">
+          <img src="img/sootsknecht-engage.webp?v=4" alt="Pixel-art animation of the full boss fight. A small red knight with daggers stands in a dark hall as a tall hooded boss with an hourglass on its chest winds up a slam. The knight bursts into a swarm of red bats, the slam misses, and the bats reform near the boss under a storm of bats, red rain and twisters. He steps back into Stealth, leaving a purple Shade, then dashes out with a red greatsword: the ambush lands, the Shade repeats it, and a blood pool spreads. One wide cut breaks armour, then three thrusts while bleed numbers tick and a Rage bar fills. His Life runs low, so he drinks a red flask and then a gold one. The floor turns to lava and the boss becomes immune. The knight vanishes again, leaving a Shade that draws the boss's fire and then explodes. From the safe edge he raises a tower shield, blocks bolts that leave the boss in fear, and throws spears that explode and heal him. When the lava drains he returns as bats, dashes in for a new pool and finishes the boss with the sword. A strip along the bottom names the unique items, runes and supports in play at each moment." width="1120" height="650" fetchpriority="high" decoding="async">
         </picture>
       </figure>
       <ol class="beats">
         <li><b>II</b>Bats in</li><li><b>II</b>Shroud</li><li><b>I</b>Rending Dash: ambush + pool</li><li><b>I</b>Blade, Perforate</li><li class="g">Two flasks</li><li class="l">Lava</li><li><b>II</b>Shroud + Shade</li><li><b>III</b>Shield + spears</li><li><b>II</b>Bats back</li><li><b>I</b>Dash, dead things</li>
       </ol>
-      <p class="tnote">Pixel theatre, drawn for this page. Numbers are for show. <a href="img/sootsknecht-engage.gif" download>Grab the GIF</a> for your own chat.</p>
+      <details class="play"><summary>Gear in play, phase by phase</summary><div class="tbl"><table class="play"><thead><tr><th>Phase</th><th>In play</th></tr></thead><tbody><tr><td>Bats in</td><td><b>Belmund's Bane</b> grants Batwing Brume; Cooldown Recovery II, Growing Storm and the lineage support <b>Lundara's Gale</b> ride on it</td></tr><tr><td>Shroud</td><td>Resilient Shades II and Beguiling Shades; Volatile Shades makes the decoy pop</td></tr><tr><td>Rending Dash</td><td><b>Sable Edge</b>, the lineage support <b>Sevira's Devotion</b> for the pool, Heavy Swing; Coagulation on the tree makes the pool bigger</td></tr><tr><td>Bloodied Blade</td><td>Lineage support <b>Uruk's Smelting</b>; <b>Blood Price</b> turns Life costs into added Physical</td></tr><tr><td>Perforate</td><td>Lineage support <b>Silas' Hunger</b>, <b>Reins of the Lord</b>, the Soul Breath jewel (Rage on melee hit)</td></tr><tr><td>Flasks</td><td>Life flask, <b>Cradle of Blood</b>, and Estazunti's Soul Core of Convalescence in the helm for recoup</td></tr><tr><td>Lava</td><td><b>Duskblight</b> with Citaqualotl's Thesis (Life for Guard on a dodge roll); a Perfect Desert Rune in the chest caps Fire</td></tr><tr><td>Shield and spears</td><td><b>Saitha's Spear</b> with a Perfect Body Rune for leech; <b>Doomgate</b> with a <b>Legacy of Wulfsbane</b> rune for fear on block; Combat Frenzy, Perpetual Charge and Multishot II for exploding throws; <b>Valako's Roar</b> for a Frenzy Charge</td></tr><tr><td>Dead things</td><td>Two <b>Ventor's Gambles</b>, for the loot</td></tr></tbody></table></div></details>
+      <p class="tnote">Pixel theatre, drawn for this page. The strip at the bottom of the screen names what is in play. Numbers are for show. <a href="img/sootsknecht-engage.gif" download>Grab the GIF</a> for your own chat.</p>
     </section>
 
     <div class="counts" aria-label="The build by the numbers">
@@ -238,10 +246,11 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
         <div class="marquee"><span class="dot"></span>Now showing<b>Mapping</b><i>14 seconds · loops</i></div>
         <figure class="screen">
           <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="img/sootsknecht-trash-poster.webp">
-          <img src="img/sootsknecht-trash.webp" alt="Pixel-art animation of clearing packs while mapping. The red knight walks through the hall with his greatsword to a pack of grey and blue skeletons led by a larger gold rare. One wide slash breaks armour, one thrust kills the front skeleton, and its corpse explodes in a chain that pops the rest of the pack. A gold Blood Harvest glow surrounds the knight; one more slash and thrust kill the rare, which drops a beam of loot. He walks on and clears a second pack with the same two buttons, which light up at the bottom of the screen each time." width="1120" height="600" loading="lazy" decoding="async">
+          <source media="(prefers-reduced-motion: reduce)" srcset="img/sootsknecht-trash-poster.webp?v=2">
+          <img src="img/sootsknecht-trash.webp?v=2" alt="Pixel-art animation of clearing packs while mapping. The red knight walks through the hall with his greatsword to a pack of grey and blue skeletons led by a larger gold rare. One wide slash breaks armour, one thrust kills the front skeleton, and its corpse explodes in a chain that pops the rest of the pack. A gold Blood Harvest glow surrounds the knight; one more slash and thrust kill the rare, which drops a beam of loot. He walks on and clears a second pack with the same two buttons, which light up at the bottom of the screen each time. A strip along the bottom names the gear in play." width="1120" height="650" loading="lazy" decoding="async">
         </picture>
         </figure>
+        <details class="play"><summary>Gear in play</summary><div class="tbl"><table class="play"><thead><tr><th>Phase</th><th>In play</th></tr></thead><tbody><tr><td>Walking</td><td><b>Duskblight</b>: 25% movement speed</td></tr><tr><td>Bloodied Blade</td><td><b>Sable Edge</b> and <b>Uruk's Smelting</b></td></tr><tr><td>Perforate</td><td><b>Silas' Hunger</b>; the Conviction mastery makes Physical hits Lucky</td></tr><tr><td>Chain pop</td><td>Herald of Blood with Heft and Magnified Area II</td></tr><tr><td>Blood Harvest</td><td>Sable Edge's Feasting Blade turns leech into the buff; the Soul Breath jewel feeds Rage</td></tr><tr><td>Loot</td><td>Two <b>Ventor's Gambles</b>; Combat Frenzy banks charges from magic and rare kills</td></tr></tbody></table></div></details>
         <p class="tnote">Watch the two key caps at the bottom. <a href="img/sootsknecht-trash.gif" download>Grab the GIF</a>.</p>
       </section>
 
