@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sootsknecht: A Blood Knight Built in Conversation | HIGE.GG</title>
-<meta name="description" content="Six days, level 50 to 80, sixteen Path of Building exports. How Soot built a Path of Exile 2 1.0 Blood Knight with an AI theorycrafter, on one 4K board: the blood economy, three weapon sets, the cost and the mistakes.">
+<meta name="description" content="Six days, level 50 to 80, sixteen Path of Building exports. How Soot built a Path of Exile 2 1.0 Blood Knight with an AI theorycrafter, with animated pixel-art fights and one 4K board: the blood economy, three weapon sets, the cost and the mistakes.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="HIGE">
 <meta name="theme-color" content="#070a0f">
@@ -120,6 +120,30 @@ aside figcaption b{display:block;font:900 18px/1.1 Cinzel,serif;letter-spacing:.
 table.sets td{white-space:normal;text-align:left;vertical-align:top}table.sets td:first-child{font:900 18px/1.3 Cinzel,serif;color:#d2a84c;width:1%}table.sets th{text-align:left}table.sets{min-width:520px}
 .pix{margin:6px 0 22px;border:2px solid #5a0d14;background:#0a0608;box-shadow:0 0 40px rgba(184,35,43,.28)}.pix img{width:100%;image-rendering:pixelated;image-rendering:crisp-edges;image-rendering:pixelated}.pix figcaption{padding:10px 14px 12px}
 .pair .nx{border-top:3px solid var(--frost)}.pair .nx h3{color:#9cc3d6}
+
+.theatre{margin:clamp(22px,3vw,34px) auto 0;max-width:1120px;border:2px solid #5a0d14;background:#0a0608;box-shadow:0 0 0 1px #000,0 0 70px rgba(184,35,43,.38),0 30px 80px rgba(0,0,0,.6)}
+.theatre.sm{margin:6px 0 24px;box-shadow:0 0 40px rgba(184,35,43,.28)}
+.marquee{display:flex;align-items:center;gap:12px;padding:10px 14px;border-bottom:2px solid #5a0d14;background:linear-gradient(180deg,#1a0a0e,#0d0608);font:400 11px/1 'Share Tech Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:var(--ash)}
+.marquee b{font:900 15px/1 Cinzel,serif;letter-spacing:.16em;color:#d2a84c}
+.marquee i{margin-left:auto;font-style:normal;color:var(--steel)}
+.marquee .dot{width:9px;height:9px;border-radius:50%;background:var(--blood-lit);box-shadow:0 0 10px var(--blood-lit);animation:blink 1.6s steps(2) infinite}
+@keyframes blink{50%{opacity:.25}}
+.screen{position:relative;margin:0;line-height:0}
+.screen img{width:100%;image-rendering:pixelated;image-rendering:crisp-edges;image-rendering:pixelated}
+.screen:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(180deg,rgba(0,0,0,0) 0 3px,rgba(0,0,0,.13) 3px 4px),radial-gradient(ellipse at center,transparent 62%,rgba(0,0,0,.42))}
+.beats{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:12px 14px 4px;counter-reset:b}
+.beats li{margin:0;display:flex;align-items:center;gap:7px;border:1px solid #5a0d14;background:#14090d;padding:6px 10px;font:400 11px/1 'Share Tech Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--bone)}
+.beats li b{font:900 11px/1 Cinzel,serif;color:#1b1404;background:#d2a84c;padding:3px 5px;letter-spacing:.05em}
+.beats li.g{border-color:#8a6a25;color:#f0d79a}.beats li.l{border-color:#a8431a;color:#ffb27a}
+.tnote{font-size:14.5px;color:var(--ash);font-style:italic;margin:0;padding:8px 14px 12px}
+.boardh{border-top:0;padding-top:0;margin:clamp(30px,4vw,46px) 0 0}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 16px}
+.strip figure{border:2px solid #5a0d14;background:#0a0608}
+.strip img{width:100%;image-rendering:pixelated}
+.strip figcaption{padding:7px 8px 8px;font:400 11px/1.2 'Share Tech Mono',monospace;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--bone);text-align:center}
+.strip figcaption b{font:900 12px/1 Cinzel,serif;color:#d2a84c;margin-right:6px}
+@media (prefers-reduced-motion:reduce){.marquee .dot{animation:none}}
+@media (max-width:560px){.marquee i{display:none}.marquee{letter-spacing:.14em}.strip{grid-template-columns:1fr}.strip figure{max-width:420px}.beats li{font-size:10px;padding:5px 8px}}
 footer{border-top:1px solid var(--rule);padding:34px 0 46px;text-align:center}
 footer img{width:84px;height:84px;object-fit:contain;margin:0 auto 18px;opacity:.9}
 footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
@@ -151,8 +175,23 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
   <div class="wrap">
     <p class="eye">Path of Exile 2 · 1.0 · Conquerors of Wraeclast</p>
     <h1>Sootsknecht</h1>
-    <p class="stand">A Blood Knight built in conversation. Six days, level 50 to 80, sixteen Path of Building exports, one AI theorycrafter and two AI illustrators. This is the whole character on one screen, including the parts that went wrong and the night he picked up two more weapon sets.</p>
+    <p class="stand">A Blood Knight built in conversation. Six days, level 50 to 80, sixteen Path of Building exports, one AI theorycrafter and two AI illustrators. Below: the boss fight and a mapping run as pixel theatre, the whole character on one 4K board, and the parts that went wrong.</p>
     <p class="meta">By Soot · Duelist, Master at Arms · 19 December 2026 · updated that evening</p>
+
+
+    <section class="theatre" aria-label="The boss fight, animated">
+      <div class="marquee"><span class="dot"></span>Now showing<b>The Boss Fight</b><i>22 seconds · loops</i></div>
+      <figure class="screen">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="img/sootsknecht-engage-poster.webp?v=2">
+          <img src="img/sootsknecht-engage.webp?v=2" alt="Pixel-art animation of the full boss fight. A small red knight with daggers stands in a dark hall as a tall hooded boss with an hourglass on its chest winds up a slam. The knight bursts into a swarm of red bats, the slam misses, and the bats reform beside the boss on a spreading blood pool under a storm of bats and red rain. He swaps to a red greatsword, cuts once for armour broken, then drives three thrusts while bleed numbers tick and a Rage bar fills. His Life runs low, so he drinks a red flask and then a gold one. The floor turns to lava and the boss becomes immune. The knight vanishes into Stealth, leaving a purple Shade that draws the boss's fire and then explodes. From the safe edge he raises a tower shield, blocks bolts that leave the boss in fear, and throws spears that explode and heal him. When the lava drains he returns as bats and finishes the boss with the sword." width="1120" height="600" fetchpriority="high" decoding="async">
+        </picture>
+      </figure>
+      <ol class="beats">
+        <li><b>II</b>Bats in</li><li><b>I</b>Blade, Perforate</li><li class="g">Two flasks</li><li class="l">Lava</li><li><b>II</b>Shroud + Shade</li><li><b>III</b>Shield + spears</li><li><b>II</b>Bats back</li><li><b>I</b>Dead things</li>
+      </ol>
+      <p class="tnote">Pixel theatre, drawn for this page. Numbers are for show. <a href="img/sootsknecht-engage.gif" download>Grab the GIF</a> for your own chat.</p>
+    </section>
 
     <div class="counts" aria-label="The build by the numbers">
       <div><b>3</b><i>Weapon sets, one knight</i></div>
@@ -163,13 +202,14 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
       <div class="gold"><b>17.1 div</b><i>Sword kit at floor, about 328c</i></div>
     </div>
 
+    <h2 class="boardh">The whole build on one board</h2>
     <figure class="board">
       <a href="img/sootsknecht-blood-economy-4k.webp?v=2" target="_blank" rel="noopener" aria-label="Open the full 4K infographic">
         <img src="img/sootsknecht-blood-economy-1920.webp?v=2"
              srcset="img/sootsknecht-blood-economy-960.webp?v=2 960w, img/sootsknecht-blood-economy-1920.webp?v=2 1920w, img/sootsknecht-blood-economy-4k.webp?v=2 3840w"
              sizes="(max-width:1280px) 100vw, 1280px"
              alt="Infographic. A Sankey diagram traces Life from flask and recoup into the Life pool, out through skill costs, Sevira's Devotion, Blood Sacrifice, Berserk and Silas' Hunger, into added Physical damage, Rage, Blood Nova and Blood Ground, through the sword hit, Batwing Brume and Spear Throw, and out as hit damage, bleed, leech, Herald of Blood explosions and Blood Fever. Below it, a timeline shows every gear slot from level 50 to 80, with two swap weapon sets arriving at 79, ending in a portrait of the character. A side panel lists the three weapon sets and what each answers."
-             width="1920" height="1080" fetchpriority="high">
+             width="1920" height="1080" loading="lazy" decoding="async">
       </a>
     </figure>
     <a class="open" href="img/sootsknecht-blood-economy-4k.webp?v=2" target="_blank" rel="noopener">Open the full 4K board</a>
@@ -191,6 +231,19 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
         <li>Sockets are for fun</li>
       </ul>
       <p>Two rules bent. "No Rage" held for five days and fell on December 18, when Berserk turned out to be too good to leave on the shelf. "No Int" gave way a day later, by just enough Intelligence to hold a pair of daggers.</p>
+
+      <h2>Two buttons per pack</h2>
+      <p>"Low fatigue" was the first rule and the one that never bent. Mapping is Bloodied Blade, then Perforate, and Herald of Blood turns the first corpse into the rest of the pack. A rare takes the same two buttons twice.</p>
+      <section class="theatre sm" aria-label="Clearing packs, animated">
+        <div class="marquee"><span class="dot"></span>Now showing<b>Mapping</b><i>14 seconds · loops</i></div>
+        <figure class="screen">
+          <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="img/sootsknecht-trash-poster.webp">
+          <img src="img/sootsknecht-trash.webp" alt="Pixel-art animation of clearing packs while mapping. The red knight walks through the hall with his greatsword to a pack of grey and blue skeletons led by a larger gold rare. One wide slash breaks armour, one thrust kills the front skeleton, and its corpse explodes in a chain that pops the rest of the pack. A gold Blood Harvest glow surrounds the knight; one more slash and thrust kill the rare, which drops a beam of loot. He walks on and clears a second pack with the same two buttons, which light up at the bottom of the screen each time." width="1120" height="600" loading="lazy" decoding="async">
+        </picture>
+        </figure>
+        <p class="tnote">Watch the two key caps at the bottom. <a href="img/sootsknecht-trash.gif" download>Grab the GIF</a>.</p>
+      </section>
 
       <h2>How the loop worked</h2>
       <ol>
@@ -234,6 +287,11 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
       <h2>Three weapons, one knight</h2>
       <p>The first version of this page listed two weak spots and a plan to build a second character to cover them. Soot skipped the second character. A Master at Arms gets three weapon sets, each with its own free mastery, so the fixes went onto the same knight in one evening.</p>
       <p>The yardstick is <strong>Time Dad</strong>, Soot's name for the Trial of Chaos boss. His hits, and the stretches where he cannot be hit back, were the two weak spots on the first version of this page.</p>
+      <div class="strip">
+        <figure><img src="img/sootsknecht-still-set1.webp" alt="Pixel art: the knight drives a red greatsword into the boss while bleed numbers tick" width="672" height="360" loading="lazy" decoding="async"><figcaption><b>I</b> Sable Edge</figcaption></figure>
+        <figure><img src="img/sootsknecht-still-set2.webp" alt="Pixel art: a swarm of red bats crosses the hall as the boss raises an arm" width="672" height="360" loading="lazy" decoding="async"><figcaption><b>II</b> Daggers</figcaption></figure>
+        <figure><img src="img/sootsknecht-still-set3.webp" alt="Pixel art: the knight stands behind a tower shield at the edge of a lava floor as a thrown spear flies at the boss" width="672" height="360" loading="lazy" decoding="async"><figcaption><b>III</b> Spear and shield</figcaption></figure>
+      </div>
       <div class="tbl">
         <table class="sets">
           <thead><tr><th>Set</th><th>Weapons and mastery</th><th>What it answers</th></tr></thead>
@@ -245,21 +303,6 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
         </table>
       </div>
       <p>The dagger set is where the vampire came out. Stealth, a swarm of bats, Corrupted Blood on every ambush, a ritual that trades Life for guaranteed bleeds, and decoys that explode when they die. One thing was left on the shelf on purpose: <strong>Darkness</strong>. It shares a single bar with Rage, and Rage is worth 67% more damage.</p>
-      <figure class="pix">
-        <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="img/sootsknecht-engage-poster.webp?v=2">
-          <img src="img/sootsknecht-engage.webp?v=2" alt="Pixel-art animation of the full boss fight. A small red knight with daggers stands in a dark hall as a tall hooded boss with an hourglass on its chest winds up a slam. The knight bursts into a swarm of red bats, the slam misses, and the bats reform beside the boss on a spreading blood pool under a storm of bats and red rain. He swaps to a red greatsword, cuts once for armour broken, then drives three thrusts while bleed numbers tick and a Rage bar fills. His Life runs low, so he drinks a red flask and then a gold one. The floor turns to lava and the boss becomes immune. The knight vanishes into Stealth, leaving a purple Shade that draws the boss's fire and then explodes. From the safe edge he raises a tower shield, blocks bolts that leave the boss in fear, and throws spears that explode and heal him. When the lava drains he returns as bats and finishes the boss with the sword." width="1120" height="600" loading="lazy" decoding="async">
-        </picture>
-        <figcaption>The boss fight, 22 seconds on a loop. Batwing Brume in, Bloodied Blade and Perforate, both flasks, then the lava phase: Shroud and a Shade for the immune window, shield up and spears from the edge, bats back in to finish. Numbers are for show. <a href="img/sootsknecht-engage.gif" download>Grab the GIF</a>.</figcaption>
-      </figure>
-      <figure class="pix">
-        <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="img/sootsknecht-trash-poster.webp">
-          <img src="img/sootsknecht-trash.webp" alt="Pixel-art animation of clearing packs while mapping. The red knight walks through the hall with his greatsword to a pack of grey and blue skeletons led by a larger gold rare. One wide slash breaks armour, one thrust kills the front skeleton, and its corpse explodes in a chain that pops the rest of the pack. A gold Blood Harvest glow surrounds the knight; one more slash and thrust kill the rare, which drops a beam of loot. He walks on and clears a second pack with the same two buttons, which light up at the bottom of the screen each time." width="1120" height="600" loading="lazy" decoding="async">
-        </picture>
-        <figcaption>Mapping, 14 seconds on a loop: a magic pack with a rare, then a second pack. Bloodied Blade, Perforate, and Herald of Blood does the rest. The two buttons light up as they are pressed. <a href="img/sootsknecht-trash.gif" download>Grab the GIF</a>.</figcaption>
-      </figure>
-
       <div class="pair">
         <div class="wk"><h3>Still open</h3>
           <p><strong>Swapping costs attributes.</strong> Sable Edge carries 26 Strength and Dexterity. Off the sword, Berserk and Combat Frenzy may switch off until more points go into the tree.</p>
