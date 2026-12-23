@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sootsknecht: A Blood Knight Built in Conversation | HIGE.GG</title>
-<meta name="description" content="Six days, level 50 to 80, nineteen Path of Building exports. How Soot built a Path of Exile 2 1.0 Blood Knight with an AI theorycrafter, with animated pixel-art fights and one 4K board: the blood economy, three weapon sets, the cost and the mistakes.">
+<meta name="description" content="Nine days, level 50 to 88, thirty-one Path of Building exports. How Soot built a Path of Exile 2 1.0 Blood Knight with an AI theorycrafter: the level 88 endgame kit, animated pixel-art fights, one 4K board, the mistakes, and a shop that sold a sword for 6 Divines.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="HIGE">
 <meta name="theme-color" content="#070a0f">
@@ -14,23 +14,23 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="HIGE.GG">
 <meta property="og:title" content="Sootsknecht: A Blood Knight Built in Conversation">
-<meta property="og:description" content="A Path of Exile 2 1.0 Master at Arms, theorycrafted over six days with an AI. The whole build on one 4K board.">
+<meta property="og:description" content="A Path of Exile 2 1.0 Master at Arms, theorycrafted with an AI from level 50 to the level 88 endgame. The whole build on one 4K board.">
 <meta property="og:url" content="https://hige.gg/sootsknecht">
 <meta property="og:image" content="https://hige.gg/img/sootsknecht-og.jpg?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Infographic: the Sootsknecht blood economy as a Sankey diagram, with a gear timeline, three weapon sets and a portrait of the character">
+<meta property="og:image:alt" content="Infographic: the Sootsknecht blood economy at level 88 as a Sankey diagram, with a gear timeline, the two-set kit, a shop addendum and a portrait of the character">
 <meta property="article:published_time" content="2026-12-19">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Sootsknecht: A Blood Knight Built in Conversation">
-<meta name="twitter:description" content="A Path of Exile 2 1.0 Master at Arms, theorycrafted over six days with an AI. The whole build on one 4K board.">
+<meta name="twitter:description" content="A Path of Exile 2 1.0 Master at Arms, theorycrafted with an AI from level 50 to the level 88 endgame. The whole build on one 4K board.">
 <meta name="twitter:image" content="https://hige.gg/img/sootsknecht-og.jpg?v=4">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="img/hige-seal.webp" type="image/webp">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"Sootsknecht: A Blood Knight Built in Conversation","description":"How Soot built a Path of Exile 2 1.0 Blood Knight over six days with an AI theorycrafter: the blood economy, three weapon sets, the cost and the mistakes.","image":["https://hige.gg/img/sootsknecht-og.jpg?v=4","https://hige.gg/img/sootsknecht-blood-economy-4k.webp"],"datePublished":"2026-12-19","dateModified":"2026-12-19T20:00:00-05:00","author":{"@type":"Organization","name":"HIGE","url":"https://hige.gg/"},"publisher":{"@type":"Organization","name":"HIGE","logo":{"@type":"ImageObject","url":"https://hige.gg/icon-512.png"}},"mainEntityOfPage":"https://hige.gg/sootsknecht","about":"Path of Exile 2"}
+{"@context":"https://schema.org","@type":"Article","headline":"Sootsknecht: A Blood Knight Built in Conversation","description":"How Soot built a Path of Exile 2 1.0 Blood Knight with an AI theorycrafter: the level 88 endgame kit and boss loop, the blood economy, the mistakes, and an addendum on setting up shop.","image":["https://hige.gg/img/sootsknecht-og.jpg?v=4","https://hige.gg/img/sootsknecht-blood-economy-4k.webp"],"datePublished":"2026-12-19","dateModified":"2026-12-23T01:30:00-05:00","author":{"@type":"Organization","name":"HIGE","url":"https://hige.gg/"},"publisher":{"@type":"Organization","name":"HIGE","logo":{"@type":"ImageObject","url":"https://hige.gg/icon-512.png"}},"mainEntityOfPage":"https://hige.gg/sootsknecht","about":"Path of Exile 2"}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -143,6 +143,7 @@ details.play .tbl{margin:0;border:0;border-top:1px solid #5a0d14}
 table.play{min-width:0;font-size:15px}table.play td{white-space:normal;text-align:left;vertical-align:top}table.play th{text-align:left}
 table.play td:first-child{font:400 11px/1.5 'Share Tech Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--bone);width:26%}
 table.play b{color:#f0d79a}
+table.wr{min-width:0}table.wr td,table.wr th{white-space:normal;text-align:left;vertical-align:top}table.wr td:first-child{width:24%}table.wr tr.hot td{color:#f3c3c4}
 .boardh{border-top:0;padding-top:0;margin:clamp(30px,4vw,46px) 0 0}
 .strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 16px}
 .strip figure{border:2px solid #5a0d14;background:#0a0608}
@@ -243,53 +244,53 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
   <div class="wrap">
     <p class="eye">Path of Exile 2 · 1.0 · Conquerors of Wraeclast · A blood diary</p>
     <h1>Sootsknecht</h1>
-    <p class="stand">A Blood Knight built in conversation, and paid for in his own blood. Six days, level 50 to 80, nineteen Path of Building exports, one AI theorycrafter and two AI illustrators. Below: the boss fight and a mapping run as pixel theatre, the whole character on one 4K board, and the parts that went wrong.</p>
-    <p class="meta">By Soot · Duelist, Master at Arms · 19 December 2026 · updated that evening</p>
+    <p class="stand">A Blood Knight built in conversation, and paid for in his own blood. Nine days, level 50 to 88, thirty-one Path of Building exports, one AI theorycrafter and two AI illustrators. Below: the endgame boss loop and a mapping run as pixel theatre, the whole character on one 4K board, the parts that went wrong, and an addendum on opening a shop.</p>
+    <p class="meta">By Soot · Duelist, Master at Arms · 19 December 2026 · rebuilt for level 88 on 23 December</p>
 
 
     <section class="theatre" aria-label="The boss fight, animated">
-      <div class="marquee"><span class="dot"></span>Now bleeding<b>The Boss Fight</b><i>22 seconds · loops</i></div>
+      <div class="marquee"><span class="dot"></span>Now bleeding<b>The Boss Fight</b><i>23 seconds · loops</i></div>
       <figure class="screen">
         <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="img/sootsknecht-engage-poster.webp?v=5">
-          <img src="img/sootsknecht-engage.webp?v=5" alt="Pixel-art animation of the full boss fight. A small red knight with daggers stands in a dark hall as a tall hooded boss with an hourglass on its chest winds up a slam. The knight bursts into a swarm of red bats, the slam misses, and the bats reform near the boss under a storm of bats, red rain and twisters. He steps back into Stealth, leaving a purple Shade, then dashes out with a red greatsword: the ambush lands, the Shade repeats it, and a blood pool spreads. One wide cut breaks armour, then three thrusts while bleed numbers tick and a Rage bar fills. His Life runs low, so he drinks a red flask and then a gold one. The floor turns to lava and the boss becomes immune. The knight vanishes again, leaving a Shade that draws the boss's fire and then explodes. From the safe edge he raises a tower shield, blocks bolts that leave the boss in fear, and throws spears that explode and heal him. When the lava drains he returns as bats, dashes in for a new pool and finishes the boss with the sword. A strip along the bottom names the unique items, runes and supports in play at each moment." width="1120" height="650" fetchpriority="high" decoding="async">
+          <source media="(prefers-reduced-motion: reduce)" srcset="img/sootsknecht-engage-poster.webp?v=7">
+          <img src="img/sootsknecht-engage.webp?v=7" alt="Pixel-art animation of the level 88 boss fight. A small red knight with a dagger and a tower shield stands in a dark hall as a tall hooded boss with an hourglass on its chest winds up a slam. The knight steps into Stealth and leaves a purple Shade behind; the slam lands on the Shade, which bursts. He dashes out of Stealth with a red greatsword for the ambush, then thrusts: a bleed starts and is marked Aggravated. One wide cut makes six red crystals burst out of the boss. Two more thrusts fill a Rage bar, and a second dash cashes the blood loss; his Life bar runs past full into a gold overflow section. The floor turns to lava and the boss becomes immune. The knight leaves as a swarm of bats, raises the shield at the safe edge and blocks bolts that leave the boss in fear, while his Life drains and a flask tops it up. When the lava drains he steps into Stealth again, dashes back in and finishes the boss with a thrust, a crystal burst and a last thrust. A strip along the bottom names the gear in play at each moment." width="1120" height="650" fetchpriority="high" decoding="async">
         </picture>
       </figure>
       <ol class="beats">
-        <li><b>II</b>Bats in</li><li><b>II</b>Shroud</li><li><b>I</b>Rending Dash: ambush + pool</li><li><b>I</b>Blade, Perforate</li><li class="g">Two flasks</li><li class="l">Lava</li><li><b>II</b>Shroud + Shade</li><li><b>III</b>Shield + spears</li><li><b>II</b>Bats back</li><li><b>I</b>Dash, dead things</li>
+        <li><b>II</b>Shroud + decoy</li><li><b>I</b>Rending Dash: ambush</li><li><b>I</b>Perforate: Aggravated bleed</li><li><b>I</b>Blade: crystals</li><li><b>I</b>Perforate ×2</li><li class="g">Dash: overflow</li><li class="l">Lava</li><li><b>II</b>Bats out</li><li><b>II</b>Shield + flask</li><li><b>I</b>Back in, dead things</li>
       </ol>
-      <details class="play"><summary>Gear in play, phase by phase</summary><div class="tbl"><table class="play"><thead><tr><th>Phase</th><th>In play</th></tr></thead><tbody><tr><td>Bats in</td><td><b>Belmund's Bane</b> grants Batwing Brume; Cooldown Recovery II, Growing Storm and the lineage support <b>Lundara's Gale</b> ride on it</td></tr><tr><td>Shroud</td><td>Resilient Shades II and Beguiling Shades; Volatile Shades makes the decoy pop</td></tr><tr><td>Rending Dash</td><td><b>Sable Edge</b>, the lineage support <b>Sevira's Devotion</b> for the pool, Heavy Swing; Coagulation on the tree makes the pool bigger</td></tr><tr><td>Bloodied Blade</td><td>Lineage support <b>Uruk's Smelting</b>; <b>Blood Price</b> turns Life costs into added Physical</td></tr><tr><td>Perforate</td><td>Lineage support <b>Silas' Hunger</b>, <b>Reins of the Lord</b>, the Soul Breath jewel (Rage on melee hit)</td></tr><tr><td>Flasks</td><td>Life flask, <b>Cradle of Blood</b>, and Estazunti's Soul Core of Convalescence in the helm for recoup</td></tr><tr><td>Lava</td><td><b>Duskblight</b> with Citaqualotl's Thesis (Life for Guard on a dodge roll); a Perfect Desert Rune in the chest caps Fire</td></tr><tr><td>Shield and spears</td><td><b>Saitha's Spear</b> with a Perfect Body Rune for leech; <b>Doomgate</b> with a <b>Legacy of Wulfsbane</b> rune for fear on block; Combat Frenzy, Perpetual Charge and Multishot II for exploding throws; <b>Valako's Roar</b> for a Frenzy Charge</td></tr><tr><td>Dead things</td><td>Two <b>Ventor's Gambles</b>, for the loot</td></tr></tbody></table></div></details>
+      <details class="play"><summary>Gear in play, phase by phase</summary><div class="tbl"><table class="play"><thead><tr><th>Phase</th><th>In play</th></tr></thead><tbody><tr><td>Shroud</td><td><b>Belmund's Bane</b> and <b>Doomgate</b> on set II; Resilient Shades II and Beguiling Shades keep the decoy alive just long enough</td></tr><tr><td>Rending Dash</td><td>Haemocrystals, Heavy Swing, Life Leech III, Second Wind III and the lineage support <b>Amanamu's Tithe</b></td></tr><tr><td>Perforate</td><td><b>Sable Edge</b> with a Soul Core of Opiloti; lineage support <b>Silas' Hunger</b>; <b>Vaal Artefacts</b> for the Aggravate</td></tr><tr><td>Bloodied Blade</td><td>Haemocrystals and the lineage support <b>Uruk's Smelting</b>; Pin, Sitting Duck and Breaking Pin</td></tr><tr><td>Rage</td><td>Berserk, and <b>Reins of the Lord</b> anointed with Bestial Rage</td></tr><tr><td>Overflow</td><td>Blood of the Arena leech and the fourth ascendancy choice, <b>Abundance</b></td></tr><tr><td>Lava</td><td>Batwing Brume from <b>Belmund's Bane</b> to leave; Raise Shield on <b>Doomgate</b>; the Life flask and Hard to Kill's regeneration while there is nothing to leech</td></tr><tr><td>Dead things</td><td><b>Ryslatha's Coil</b> and the Conviction mastery (Lucky Physical hits); two <b>Ventor's Gambles</b> for the loot</td></tr></tbody></table></div></details>
       <p class="tnote">Pixel theatre, drawn for this page. The strip at the bottom of the screen names what is in play. Numbers are for show. <a href="img/sootsknecht-engage.gif" download>Grab the GIF</a> for your own chat.</p>
     </section>
 
     <div class="counts" aria-label="The build by the numbers">
-      <div><b>3</b><i>Weapon sets, one knight</i></div>
-      <div><b>50 → 80</b><i>Character level</i></div>
-      <div><b>19</b><i>PoB exports decoded</i></div>
-      <div><b>200+</b><i>Questions asked</i></div>
-      <div><b>30</b><i>Course corrections</i></div>
-      <div class="gold"><b>17.1 div</b><i>Sword kit at floor, about 328c</i></div>
+      <div><b>50 → 88</b><i>Character level</i></div>
+      <div><b>8 / 8</b><i>Ascendancy points</i></div>
+      <div><b>4</b><i>Endgame bosses down</i></div>
+      <div><b>31</b><i>PoB exports decoded</i></div>
+      <div><b>150%</b><i>Life, with overflow</i></div>
+      <div class="gold"><b>6 div</b><i>First shop sale</i></div>
     </div>
 
     <h2 class="boardh">The whole build on one board</h2>
     <figure class="board">
-      <a href="img/sootsknecht-blood-economy-4k.webp?v=4" target="_blank" rel="noopener" aria-label="Open the full 4K infographic">
-        <img src="img/sootsknecht-blood-economy-1920.webp?v=4"
-             srcset="img/sootsknecht-blood-economy-960.webp?v=4 960w, img/sootsknecht-blood-economy-1920.webp?v=4 1920w, img/sootsknecht-blood-economy-4k.webp?v=4 3840w"
+      <a href="img/sootsknecht-blood-economy-4k.webp?v=5" target="_blank" rel="noopener" aria-label="Open the full 4K infographic">
+        <img src="img/sootsknecht-blood-economy-1920.webp?v=5"
+             srcset="img/sootsknecht-blood-economy-960.webp?v=5 960w, img/sootsknecht-blood-economy-1920.webp?v=5 1920w, img/sootsknecht-blood-economy-4k.webp?v=5 3840w"
              sizes="(max-width:1280px) 100vw, 1280px"
-             alt="Infographic. A Sankey diagram traces Life from flask and recoup into the Life pool, out through skill costs, Sevira's Devotion, Blood Sacrifice, Berserk and Silas' Hunger, into added Physical damage, Rage, Blood Nova and Blood Ground, through the sword hit, Batwing Brume and Spear Throw, and out as hit damage, bleed, leech, Herald of Blood explosions and Blood Fever. Below it, a timeline shows every gear slot from level 50 to 80, with two swap weapon sets arriving at 79, ending in a portrait of the character. A side panel lists the three weapon sets and what each answers."
+             alt="Infographic for the level 88 build. A Sankey diagram traces Life from the flask, regeneration and recoup into the Life pool, out through skill costs, Berserk and Silas' Hunger, into Rage, the Bestial Rage anoint, Vaal Artefacts and Reins of the Lord, through Perforate, Bloodied Blade and Rending Dash, and out as an Aggravated bleed, hit damage, Haemocrystals, cashed Blood Loss, Herald of Blood explosions and leech that overflows Life. Below it, a timeline shows every gear slot and house rule from level 50 to 88, ending in a portrait with the character sheet. Side panels list the two weapon sets, the boss loop, and an addendum on the shop: four items, their crafts and what they sold or listed for."
              width="1920" height="1080" loading="lazy" decoding="async">
       </a>
     </figure>
-    <a class="open" href="img/sootsknecht-blood-economy-4k.webp?v=4" target="_blank" rel="noopener">Open the full 4K board</a>
+    <a class="open" href="img/sootsknecht-blood-economy-4k.webp?v=5" target="_blank" rel="noopener">Open the full 4K board</a>
   </div>
 </header>
 
 <section class="kit" aria-labelledby="kit-h">
   <div class="wrap">
     <p class="eye">What makes him a vampire</p>
-    <h2 id="kit-h">Eight ways to spend blood</h2>
-    <ul class="kitg"><li><img src="img/sootsknecht-ico-bat.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Batwing Brume<span>II</span></h3><p>Becomes a swarm of bats and lands under a storm of them.</p></div></li><li><img src="img/sootsknecht-ico-shade.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Shroud<span>II</span></h3><p>Vanishes. A Shade stays behind to be hit in his place, then bursts.</p></div></li><li><img src="img/sootsknecht-ico-pool.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Rending Dash + Sevira's Devotion<span>I</span></h3><p>Spends a quarter of his own blood to flood the floor with it.</p></div></li><li><img src="img/sootsknecht-ico-sword.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Feasting Blade<span>I</span></h3><p>Drinks through the sword. Leech becomes Blood Tithe, then Blood Harvest.</p></div></li><li><img src="img/sootsknecht-ico-drop.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Blood Sacrifice<span>II</span></h3><p>Opens a vein so every hit bleeds and anything close takes Corrupted Blood.</p></div></li><li><img src="img/sootsknecht-ico-chalice.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Cradle of Blood<span>Flask</span></h3><p>A chalice that fills from his own Life costs and pours out Bloodwell.</p></div></li><li><img src="img/sootsknecht-ico-skull.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Herald of Blood<span>Spirit</span></h3><p>The first corpse bursts. Then the rest of the pack does.</p></div></li><li><img src="img/sootsknecht-ico-heart.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Citaqualotl's Thesis<span>Boots</span></h3><p>A tenth of his Life, paid on every dodge roll, for Guard.</p></div></li></ul>
+    <h2 id="kit-h">Eight ways to spend blood, at level 88</h2>
+    <ul class="kitg"><li><img src="img/sootsknecht-ico-shade.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Shroud<span>II</span></h3><p>Vanishes. A Shade stays behind to take the hit in his place.</p></div></li><li><img src="img/sootsknecht-ico-pool.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Rending Dash<span>I</span></h3><p>In from Stealth as an ambush. The second dash cashes the boss's Blood Loss and heals him.</p></div></li><li><img src="img/sootsknecht-ico-sword.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Perforate<span>I</span></h3><p>The bleed. Sable Edge runs it at double speed, and Vaal Artefacts can Aggravate it on any hit.</p></div></li><li><img src="img/sootsknecht-ico-drop.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Haemocrystals<span>I</span></h3><p>Bloodied Blade on a bleeding boss bursts shards out of it, each one a slice of the bleed still to come.</p></div></li><li><img src="img/sootsknecht-ico-chalice.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Abundance<span>Ascendancy</span></h3><p>Life does not stop at full. The globe has read about one and a half times the pool.</p></div></li><li><img src="img/sootsknecht-ico-heart.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Bestial Rage<span>Anoint</span></h3><p>Rage on every melee hit, and more Physical damage for every ten Rage held.</p></div></li><li><img src="img/sootsknecht-ico-skull.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Herald of Blood<span>Spirit</span></h3><p>The first corpse bursts. Then the rest of the pack does.</p></div></li><li><img src="img/sootsknecht-ico-bat.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Batwing Brume<span>II</span></h3><p>Becomes a swarm of bats. These days it is the way out, not the way in.</p></div></li></ul>
     <blockquote class="pull">He has no mana. Every swing is paid in Life, and the trick is getting it back out of someone else.</blockquote>
   </div>
 </section>
@@ -306,9 +307,10 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
         <li>Big Life, big Armour</li>
         <li>No elemental</li>
         <li>Duskblight and Herald of Blood stay</li>
+        <li>No mana</li>
         <li>Sockets are for fun</li>
       </ul>
-      <p>Two rules bent. "No Rage" held for five days and fell on December 18, when Berserk turned out to be too good to leave on the shelf. "No Int" gave way a day later, by just enough Intelligence to hold a pair of daggers.</p>
+      <p>Two rules bent. "No Rage" held for five days and fell on December 18, when Berserk turned out to be too good to leave on the shelf. "No Int" gave way a day later, by just enough Intelligence to hold a pair of daggers. A third thing bent the other way: three weapon sets went in on December 19 and one came back out, because the spear set was a button too many.</p>
 
       <h2>Two buttons per pack</h2>
       <p>"Low fatigue" was the first rule and the one that never bent. Mapping is Bloodied Blade, then Perforate, and Herald of Blood turns the first corpse into the rest of the pack. A rare takes the same two buttons twice.</p>
@@ -316,11 +318,11 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
         <div class="marquee"><span class="dot"></span>Now feeding<b>Mapping</b><i>14 seconds · loops</i></div>
         <figure class="screen">
           <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="img/sootsknecht-trash-poster.webp?v=3">
-          <img src="img/sootsknecht-trash.webp?v=3" alt="Pixel-art animation of clearing packs while mapping. The red knight walks through the hall with his greatsword to a pack of grey and blue skeletons led by a larger gold rare. One wide slash breaks armour, one thrust kills the front skeleton, and its corpse explodes in a chain that pops the rest of the pack. A gold Blood Harvest glow surrounds the knight; one more slash and thrust kill the rare, which drops a beam of loot. He walks on and clears a second pack with the same two buttons, which light up at the bottom of the screen each time. A strip along the bottom names the gear in play." width="1120" height="650" loading="lazy" decoding="async">
+          <source media="(prefers-reduced-motion: reduce)" srcset="img/sootsknecht-trash-poster.webp?v=4">
+          <img src="img/sootsknecht-trash.webp?v=4" alt="Pixel-art animation of clearing packs while mapping. The red knight walks through the hall with his greatsword to a pack of grey and blue skeletons led by a larger gold rare. One wide slash breaks armour, one thrust kills the front skeleton, and its corpse explodes in a chain that pops the rest of the pack. His Life bar runs past full into a gold overflow section and a gold Blood Harvest glow surrounds him; one more slash and thrust kill the rare, which drops a beam of loot. He walks on and clears a second pack with the same two buttons, which light up at the bottom of the screen each time. A strip along the bottom names the gear in play." width="1120" height="650" loading="lazy" decoding="async">
         </picture>
         </figure>
-        <details class="play"><summary>Gear in play</summary><div class="tbl"><table class="play"><thead><tr><th>Phase</th><th>In play</th></tr></thead><tbody><tr><td>Walking</td><td><b>Duskblight</b>: 25% movement speed</td></tr><tr><td>Bloodied Blade</td><td><b>Sable Edge</b> and <b>Uruk's Smelting</b></td></tr><tr><td>Perforate</td><td><b>Silas' Hunger</b>; the Conviction mastery makes Physical hits Lucky</td></tr><tr><td>Chain pop</td><td>Herald of Blood with Heft and Magnified Area II</td></tr><tr><td>Blood Harvest</td><td>Sable Edge's Feasting Blade turns leech into the buff; the Soul Breath jewel feeds Rage</td></tr><tr><td>Loot</td><td>Two <b>Ventor's Gambles</b>; Combat Frenzy banks charges from magic and rare kills</td></tr></tbody></table></div></details>
+        <details class="play"><summary>Gear in play</summary><div class="tbl"><table class="play"><thead><tr><th>Phase</th><th>In play</th></tr></thead><tbody><tr><td>Walking</td><td><b>Duskblight</b> with Farrul's Rune of the Chase</td></tr><tr><td>Bloodied Blade</td><td><b>Sable Edge</b> and <b>Uruk's Smelting</b></td></tr><tr><td>Perforate</td><td><b>Silas' Hunger</b>; the Conviction mastery makes Physical hits Lucky</td></tr><tr><td>Chain pop</td><td>Herald of Blood with Heft and Magnified Area II</td></tr><tr><td>Overflow</td><td><b>Abundance</b> lets Life run past full; the Bestial Rage anoint feeds Rage on every hit</td></tr><tr><td>Loot</td><td>Two <b>Ventor's Gambles</b>; Combat Frenzy, now carrying Precision I, banks charges</td></tr></tbody></table></div></details>
         <p class="tnote">Watch the two key caps at the bottom. <a href="img/sootsknecht-trash.gif" download>Grab the GIF</a>.</p>
       </section>
 
@@ -328,27 +330,27 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
       <ol>
         <li><strong>Soot sends the truth.</strong> A Path of Building export, a character sheet, an Alt-held tooltip. When the game and a guide disagree, the game wins.</li>
         <li><strong>Claude cracks the export.</strong> <code>base64url → zlib → XML</code>, then every item line, gem link and passive node gets compared with the last one.</li>
-        <li><strong>Claude walks the tree.</strong> A breadth-first search over the passive tree data gives the point cost to any notable. Blood of Rage was 3 points away. Thrill of the Hunt was 13, so it became an anoint target instead.</li>
+        <li><strong>Claude walks the tree.</strong> A breadth-first search over the passive tree data gives the point cost to any notable. At level 88 the nearest jewel socket was 2 points away, so it became the plan for 89 and 90. Lasting Trauma was 6, out of reach by the level 90 finish line, so it was cut.</li>
         <li><strong>Live 1.0 check, ranked table out.</strong> Patch-current sources, priority order, and a plain note on anything not verified.</li>
         <li><strong>Soot tests it and pushes back.</strong> The correction goes into the project notes and the loop runs again.</li>
       </ol>
 
       <h2>The blood economy</h2>
-      <p>The build runs on Blood Magic, so there is no mana. Every attack is paid in Life, and the trick is making each drop do three jobs on the way out.</p>
+      <p>The build runs on Blood Magic, so there is no mana. Every attack is paid in Life, and the trick is getting more back than was spent.</p>
       <ul>
-        <li><strong>Life spent becomes damage.</strong> Blood Price and Karui Artefacts turn 35% of every Life cost into added Physical. The same spending charges Cradle of Blood.</li>
-        <li><strong>Leech stops being healing.</strong> Sable Edge's Feasting Blade cannot be switched off. It turns leech into Blood Tithe, and 8,200 Tithe buys ten seconds of Blood Harvest. Healing had to move to the flask, 10% recoup and Time of Need.</li>
-        <li><strong>Bleed follows the biggest hit.</strong> Thirty percent of the hit per second, one bleed per target, and Sable Edge runs it twice as fast. Attack speed does nothing for it; a higher maximum hit does everything.</li>
-        <li><strong>Rage pays rent.</strong> 44 maximum Rage with Berserk is 67% more Attack damage, at a cost of about 4.4% of Life per second while it is full.</li>
-        <li><strong>Blood Ground comes off the ambush.</strong> Sevira's Devotion rides on Rending Dash. Out of Shroud's Stealth the dash lands as an Ambush, a Shade repeats it, and 25% of current Life becomes a pool. Coagulation makes the pool bigger and Sanguinic Corruption makes it spread Blood Fever.</li>
-        <li><strong>Blood Sacrifice buys a guarantee.</strong> Life paid up front for Blood Sacrament: hits always bleed, and anything standing close picks up Corrupted Blood.</li>
+        <li><strong>Life stopped stopping at full.</strong> The fourth ascendancy choice was Abundance: Life leech can overflow maximum Life. In game the globe has read 3,687 on a 2,460 pool. Sable Edge's Feasting Blade still banks leech as Blood Tithe and pays it out as Blood Harvest, 14.85 seconds at a time. Regeneration (48 a second with Hard to Kill), 12% recoup and the flask cover the moments when there is nothing to hit.</li>
+        <li><strong>The bleed is short and savage.</strong> Sable Edge makes bleeding deal its damage twice as fast, so a Perforate bleed is over in 3.76 seconds. That is why the Aggravation notable never fired: it needs a bleed older than four.</li>
+        <li><strong>Vaal Artefacts does the Aggravating.</strong> A 10% chance on every attack hit, and an Aggravated bleed deals 100% more. Soot's verdict after the swap from Karui: "night and day".</li>
+        <li><strong>Haemocrystals cash the bleed early.</strong> Bloodied Blade on a bleeding boss fires crystals, six when the bleed is Aggravated, each worth a slice of the bleed still to run. It only works in that order: Perforate first, then the Blade.</li>
+        <li><strong>Rending Dash cashes the rest.</strong> The first dash is the ambush out of Shroud. The second takes a chunk of the Blood Loss off the boss at once and heals the knight.</li>
+        <li><strong>Rage pays rent.</strong> Three Rage per melee hit, 44 at the cap, Berserk on top, and the Bestial Rage anoint turns every ten Rage into more Physical damage.</li>
       </ul>
       <p class="note">On the board, the ribbon widths show what feeds what. They are a schematic of the flow, not measured damage.</p>
 
       <h2>Three models, three jobs</h2>
       <p><strong>Claude</strong> did the theorycraft: decoding exports, the maths, the notes, and writing every art prompt from the real gear. Those prompts were written for <strong>ChatGPT</strong> (the comic pages and character portraits) and <strong>Gemini</strong> (the faction painting and the launch-day wallpaper). Answers from elsewhere came back into the loop as second opinions and were checked against the tooltip before anything changed.</p>
 
-      <h2>What it cost</h2>
+      <h2>What it cost on day six</h2>
       <div class="tbl">
         <table>
           <thead><tr><th>Sword-set kit at market floor</th><th>Divine</th><th>Chaos</th></tr></thead>
@@ -361,40 +363,80 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
           </tbody>
         </table>
       </div>
-      <p class="note">Cheapest listings of any roll on 19 December 2026, at 19.2 chaos per Divine, from <a href="https://outof.games/realms/poe2/economy/" target="_blank" rel="noopener">outof.games</a>. The two rare pieces, the daggers, the spear, the shield and their runes are not priced, and league prices move by the hour.</p>
+      <p class="note">Cheapest listings of any roll on 19 December 2026, at 19.2 chaos per Divine, from <a href="https://outof.games/realms/poe2/economy/" target="_blank" rel="noopener">outof.games</a>. The two rare pieces, the daggers, the spear, the shield and their runes are not priced, and league prices move by the hour. This is the December 19 kit; Cradle of Blood has since left it.</p>
 
-      <h2>Three weapons, one knight</h2>
-      <p>The first version of this page listed two weak spots and a plan to build a second character to cover them. Soot skipped the second character. A Master at Arms gets three weapon sets, each with its own free mastery, so the fixes went onto the same knight in one evening.</p>
-      <p>The yardstick is <strong>Time Dad</strong>, Soot's name for the Trial of Chaos boss. His hits, and the stretches where he cannot be hit back, were the two weak spots on the first version of this page.</p>
-      <div class="strip">
-        <figure><img src="img/sootsknecht-still-set1.webp?v=2" alt="Pixel art: the knight drives a red greatsword into the boss while bleed numbers tick" width="672" height="360" loading="lazy" decoding="async"><figcaption><b>I</b> Sable Edge</figcaption></figure>
-        <figure><img src="img/sootsknecht-still-set2.webp?v=2" alt="Pixel art: a swarm of red bats crosses the hall as the boss raises an arm" width="672" height="360" loading="lazy" decoding="async"><figcaption><b>II</b> Daggers</figcaption></figure>
-        <figure><img src="img/sootsknecht-still-set3.webp?v=2" alt="Pixel art: the knight stands behind a tower shield at the edge of a lava floor as a thrown spear flies at the boss" width="672" height="360" loading="lazy" decoding="async"><figcaption><b>III</b> Spear and shield</figcaption></figure>
-      </div>
+      <h2>Level 88: the endgame kit</h2>
+      <p>By December 22 the knight had all eight ascendancy points and had put down the Arbiter of Ash, the Trialmaster, the Arbiter of Divinity and Yama the White. This is what he carries now.</p>
       <div class="tbl">
-        <table class="sets">
-          <thead><tr><th>Set</th><th>Weapons and mastery</th><th>What it answers</th></tr></thead>
+        <table class="wr">
+          <thead><tr><th>Character sheet, level 88</th><th></th></tr></thead>
           <tbody>
-            <tr><td>I</td><td><strong>Sable Edge</strong><br>Conviction</td><td>The kill set. Rending Dash out of Stealth for the ambush and the pool, then Bloodied Blade into Perforate, same two buttons as day one.</td></tr>
-            <tr><td>II</td><td><strong>Viper's Pledge and Belmund's Bane</strong><br>Malice</td><td><strong>Invulnerable phases and escapes.</strong> Shroud drops him into Stealth and leaves Shades that take the aggro. Batwing Brume is a bat teleport with a storm and twisters behind it.</td></tr>
-            <tr><td>III</td><td><strong>Saitha's Spear and Doomgate</strong><br>Consideration</td><td><strong>Big hits and bad floors.</strong> About 67% Block, and every block spreads fear and culls. Thrown spears explode on Frenzy Charges and leech 8% back as Life.</td></tr>
+            <tr><td>Life</td><td>2,473, about 3,700 with overflow</td></tr>
+            <tr><td>Armour</td><td>11,740 at rest; 21,632 buffed mid-fight (86% against physical hits)</td></tr>
+            <tr><td>Armour against other hits</td><td>56% of elemental, 60% of chaos, mid-fight</td></tr>
+            <tr><td>Fire, Cold, Lightning</td><td>75% each</td></tr>
+            <tr><td>Chaos resistance</td><td>36%</td></tr>
+            <tr><td>Life regeneration</td><td>48 per second</td></tr>
+            <tr><td>Maximum Rage</td><td>44</td></tr>
+            <tr><td>Ascendancy</td><td>Blood of the Arena, Manifold Master, Vaal Artefacts, Abundance</td></tr>
+            <tr><td>Anoint</td><td>Bestial Rage, on Reins of the Lord</td></tr>
           </tbody>
         </table>
       </div>
-      <p>The dagger set is where the vampire came out. Stealth, a swarm of bats, Corrupted Blood on every ambush, a ritual that trades Life for guaranteed bleeds, and decoys that explode when they die. One thing was left on the shelf on purpose: <strong>Darkness</strong>. It shares a single bar with Rage, and Rage is worth 67% more damage.</p>
+      <div class="tbl">
+        <table class="wr">
+          <thead><tr><th>Tooltips, buffed mid-fight</th><th>Average hit</th><th>Also</th></tr></thead>
+          <tbody>
+            <tr><td>Perforate</td><td>7,587</td><td>14,415 DPS; bleed estimate 22,399 to 73,028 a second for 3.76 s</td></tr>
+            <tr><td>Bloodied Blade</td><td>12,619</td><td>11,357 DPS</td></tr>
+            <tr><td>Rending Dash</td><td>17,195</td><td>14.14% Life leech; two charges</td></tr>
+            <tr><td>Shroud</td><td>9,679 (the Shade's burst)</td><td>Two charges, up to three Shades</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Screenshots from Soot on 23 December, with 44 of 44 Rage and every buff running. Mana reads 0 of 0.</p>
+      <h3>The boss loop</h3>
+      <ol>
+        <li><strong>Shroud</strong> (T). Stealth, and a decoy for the opening slam. Two charges.</li>
+        <li><strong>Rending Dash</strong> (middle mouse). The ambush.</li>
+        <li><strong>Perforate</strong> (left click). The bleed goes on.</li>
+        <li><strong>Bloodied Blade</strong> (right click). Crystals.</li>
+        <li><strong>Perforate</strong> again, until Rage is full.</li>
+        <li><strong>Rending Dash</strong> again. Blood Loss cashed, Life over the top.</li>
+      </ol>
+      <p>When the floor turns bad or the boss goes immune: <strong>Batwing Brume</strong> (Q) to leave, Raise Shield (W), flask if needed, and back in through Shroud.</p>
+
+      <h2>Three weapons became two</h2>
+      <p>The December 19 version of this page had three weapon sets, one for each way <strong>Time Dad</strong> (Soot's name for the Trial of Chaos boss) could kill him. Two survived contact with the game.</p>
+      <div class="strip">
+        <figure><img src="img/sootsknecht-still-set1.webp?v=3" alt="Pixel art: the knight swings a red greatsword through the boss as six red crystals burst out of it" width="672" height="360" loading="lazy" decoding="async"><figcaption><b>I</b> Sable Edge</figcaption></figure>
+        <figure><img src="img/sootsknecht-still-set2.webp?v=3" alt="Pixel art: a purple Shade stands under the boss's raised arm while the knight slips away in Stealth" width="672" height="360" loading="lazy" decoding="async"><figcaption><b>II</b> Shroud</figcaption></figure>
+        <figure><img src="img/sootsknecht-still-set3.webp?v=3" alt="Pixel art: the knight stands behind a tower shield at the edge of a lava floor, blocking, with the word FEAR beside the boss" width="672" height="360" loading="lazy" decoding="async"><figcaption><b>II</b> Shield up</figcaption></figure>
+      </div>
+      <div class="tbl">
+        <table class="sets">
+          <thead><tr><th>Set</th><th>Weapons and mastery</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td>I</td><td><strong>Sable Edge</strong><br>Conviction</td><td>The kill set. Perforate, Bloodied Blade with Haemocrystals, Rending Dash. Trash is still two buttons.</td></tr>
+            <tr><td>II</td><td><strong>Belmund's Bane and Doomgate</strong><br>Consideration</td><td><strong>The way out.</strong> Shroud for Stealth and a decoy, Batwing Brume as a bat teleport, Raise Shield for bad floors.</td></tr>
+            <tr><td>Spirit</td><td><strong>181</strong></td><td>Berserk, Herald of Blood, Attrition, Time of Need, and Combat Frenzy carrying Vitality and Precision.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>What went: the spear set ("too many buttons"), Viper's Pledge, Blood Sacrifice, Sevira's Devotion and the whole Blood Ground cluster ("isn't worth the HP dip"), Lundara's Gale ("eye cancer"), and a Cyclone test that felt great on packs and was vetoed anyway: "done a million spin to win games".</p>
       <div class="pair">
         <div class="wk"><h3>Still open</h3>
-          <p><strong>Swapping costs attributes.</strong> Sable Edge carries 26 Strength and Dexterity. Off the sword, Berserk, Combat Frenzy and Time of Need may switch off until more points go into the tree.</p>
-          <p><strong>Untested on the man himself.</strong> All of this is theory until Time Dad has had his say.</p>
+          <p><strong>Chaos resistance is 36%.</strong> The lowest number on the sheet.</p>
+          <p><strong>Two levels to go.</strong> 89 is a second Bleeding Speed node; 90 is a jewel socket. The build stops at 90 by design.</p>
         </div>
-        <div class="nx"><h3>What changed that day</h3>
-          <p><strong>Fire resistance</strong> went from 61% to capped with one rune swap.</p>
-          <p><strong>Cut:</strong> Sand Scour. Rending Dash was cut too, and was back within the hour.</p>
+        <div class="nx"><h3>What changed since day six</h3>
+          <p><strong>Karui to Vaal Artefacts.</strong> The single biggest damage change of the week.</p>
+          <p><strong>Fourth ascendancy.</strong> A level 75 Trial of Chaos key, then the Trialmaster, then Abundance.</p>
         </div>
       </div>
 
       <h2>Where the AI was wrong</h2>
-      <p>Thirty course corrections in six days. These changed the build.</p>
+      <p>These changed the build. The first eight are from the first six days; the rest are from the road to 88.</p>
       <ul class="led">
         <li><s>"Leave Feasting Blade toggled off."</s><span>It comes with the sword and cannot be toggled. The whole sustain plan was redone.</span></li>
         <li><s>"Sevira's Devotion does not make Blood Ground."</s><span>The tooltip says it leaves a four second pool. A passive route opened up.</span></li>
@@ -404,15 +446,47 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
         <li><s>"Time Dad means big telegraphed hits."</s><span>A guess. He is the Trial of Chaos boss.</span></li>
         <li><s>"Glassblower's Baubles will quality your charms."</s><span>They will not. Charms take no quality.</span></li>
         <li><s>"Put Sevira's Devotion on Batwing Brume."</s><span>The storm does not count as a hit, so no pool. It went back on Rending Dash.</span></li>
+        <li><s>"The Aggravation notable will fire on older bleeds."</s><span>The bleed never lives four seconds. Soot confirmed it had never fired; Vaal Artefacts replaced it.</span></li>
+        <li><s>"Take the Rage guard for the fourth ascendancy."</s><span>The guides said Abundance and so did the test: 3,687 Life on a 2,460 pool.</span></li>
+        <li><s>"Backup Plan is a dead notable."</s><span>With Iron Reflexes both of its lines end up as Armour. It stayed.</span></li>
+        <li><s>"Take Vial of Tainted Blood at 90."</s><span>"No such thing." It was in the planner's data and not in the game. A jewel socket instead.</span></li>
+        <li><s>"Voracious is the anoint."</s><span>"How is Bestial Rage not competitive?" The numbers were run again and Bestial Rage won.</span></li>
+        <li><s>"Clarity for the spare Spirit."</s><span>The knight has no mana. Precision went in.</span></li>
       </ul>
       <p>The lesson for anyone trying this: send screenshots, and do not let the confident answer win an argument with the tooltip.</p>
+
+      <h2 id="shop">Addendum: setting up shop</h2>
+      <p>On December 22 the stash tab was full, so the same loop got pointed at loot: about 110 items pasted in, each one given a verdict. It started badly and that turned out to be the useful part.</p>
+      <p>The first plan sorted items by how good their modifiers looked. A jacket got two Exalted Orbs and half a Divine of reforging marks on that basis. Then Soot ran it through a price overlay: 1,394 matching listings, floor price one Chaos Orb. Four of the next five "Divine" calls failed the same check. A +3 minion amulet, a +3 cold wand and a +4 melee talisman were all worth a few Chaos.</p>
+      <p>So the process was rebuilt around the search instead of the guess.</p>
+      <ol>
+        <li><strong>Paste the item</strong> with Ctrl+Alt+C, which copies every modifier with its tier and whether it is a prefix or a suffix.</li>
+        <li><strong>Search two or three modifiers</strong> in the overlay and read the match count and how long the cheapest listings have sat. Shops are instant buyout now, so a listing that is a day old is a price a day of buyers passed on.</li>
+        <li><strong>Under 50 matches with a floor in Divines</strong> is a craft target. Anything else is listed at the floor or sold to the vendor.</li>
+        <li><strong>Fill the open slots with plain Exalts.</strong> If one side is full, the orb has to land on the other.</li>
+        <li><strong>Reforge one dead modifier</strong> with a league mark, and only if the mark costs less than a fifth of the floor.</li>
+        <li><strong>Search again, then list.</strong></li>
+      </ol>
+      <div class="tbl">
+        <table class="wr">
+          <thead><tr><th>Item</th><th>What went in</th><th>Result</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Loath Gutter</strong>, Khanda</td><td>A two-hand sword with +3 melee skills; one essence, two Exalts, two runes</td><td>Sold, 6 Divines</td></tr>
+            <tr><td><strong>Cataclysm Fist</strong>, gloves</td><td>+2 melee skills; two Exalts, two marks. One mark rolled lightning resistance</td><td>Floor went from 1 to 5 Divines; listed at 5</td></tr>
+            <tr><td><strong>Domination Span</strong>, boots</td><td>30% movement speed; the Exalt landed 159 Life, a mark turned stun threshold into cold resistance</td><td>Relisted from 6 Chaos to 2 Divines</td></tr>
+            <tr class="hot"><td><strong>Victory Guardian</strong>, jacket</td><td>Two Exalts and half a Divine of marks, before any search</td><td>1 Chaos</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The reason the sword and the gloves were worth anything showed up when the ladder was checked afterwards. Eviscerate Master at Arms was about 19% of all characters on December 21, it holds a two-handed sword in each hand, and its damage scales with skill levels. Soot had been selling to the most common build in the league without knowing it, which happens to be his own class.</p>
+      <p class="note">Prices are asks from one evening, 22 December 2026, at about 305 Exalted or 27.5 Chaos to the Divine. Only the Khanda is a completed sale. Ladder share from poe.ninja as reported by <a href="https://conquestcapped.com/guides/path-of-exile-2/meta-builds/" target="_blank" rel="noopener">ConquestCapped</a>.</p>
 
     </div>
 
     <aside>
       <figure>
         <img src="img/sootsknecht-knight.webp" alt="Sootsknecht in game: wine-dark plate armour, a crested war helm with a snarling mask and glowing red eyes, and a blood-red greatsword" width="900" height="1218" decoding="async">
-        <figcaption><b>Level 80</b>In-game screenshot by Soot</figcaption>
+        <figcaption><b>Sootsknecht</b>In-game screenshot by Soot</figcaption>
       </figure>
     </aside>
   </div>
