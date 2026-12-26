@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chasing Co-Op in Path of Exile 2 | HIGE.GG</title>
+<meta name="description" content="The HIGE crew file for PoE2 1.0 endgame: a vampire tank, a dual two-hander Eviscerate duelist, a goblin trapper, a paladin-brained Master at Arms, a Knight with a squire and a dual-mace Titan. Dossiers, the co-op loot math, and the plan for session one.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="HIGE">
+<meta name="theme-color" content="#0a0406">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://hige.gg/coop">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="HIGE.GG">
+<meta property="og:title" content="Chasing Co-Op in Path of Exile 2">
+<meta property="og:description" content="Six HIGE builds, one party, no taunt button. The crew dossiers, the co-op loot math and the plan for session one.">
+<meta property="og:url" content="https://hige.gg/coop">
+<meta property="og:image" content="https://hige.gg/img/coop-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chasing Co-Op in Path of Exile 2: Soot's vampire knight with a tower shield, Tat's hooded goblin trapper, and Kody's duelist standing in red chunks">
+<meta property="article:published_time" content="2026-12-26">
+<meta property="article:modified_time" content="2026-12-26">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chasing Co-Op in Path of Exile 2">
+<meta name="twitter:description" content="Six HIGE builds, one party, no taunt button. The crew dossiers, the co-op loot math and the plan for session one.">
+<meta name="twitter:image" content="https://hige.gg/img/coop-og.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="img/hige-seal.webp" type="image/webp">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Chasing Co-Op in Path of Exile 2","description":"The HIGE crew file for PoE2 1.0 endgame: a vampire tank, a dual two-hander Eviscerate duelist, a goblin trapper, a paladin-brained Master at Arms, a Knight with a squire and a dual-mace Titan. Dossiers, the co-op loot math, and the plan for session one.","image":["https://hige.gg/img/coop-og.jpg"],"datePublished":"2026-12-26","dateModified":"2026-12-26T12:30:00-05:00","author":{"@type":"Organization","name":"HIGE","url":"https://hige.gg/"},"publisher":{"@type":"Organization","name":"HIGE","logo":{"@type":"ImageObject","url":"https://hige.gg/icon-512.png"}},"mainEntityOfPage":"https://hige.gg/coop","about":"Path of Exile 2"}
+</script>
+<link rel="preload" as="font" type="font/woff2" href="fonts/cinzel-decorative-latin-900-normal.woff2" crossorigin>
+<link rel="preload" as="image" href="img/sootsknecht-shield-hero.webp">
+<script>document.documentElement.className='js'</script>
+<style>@font-face{font-family:"Cinzel";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/cinzel-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Cinzel";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/cinzel-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Cinzel";font-style:normal;font-weight:900;font-display:swap;src:url(fonts/cinzel-latin-900-normal.woff2) format("woff2")}
+@font-face{font-family:"Cinzel Decorative";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/cinzel-decorative-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Cinzel Decorative";font-style:normal;font-weight:900;font-display:swap;src:url(fonts/cinzel-decorative-latin-900-normal.woff2) format("woff2")}
+@font-face{font-family:"Spectral";font-style:normal;font-weight:300;font-display:swap;src:url(fonts/spectral-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:"Spectral";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/spectral-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Spectral";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/spectral-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Spectral";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/spectral-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"Share Tech Mono";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/share-tech-mono-latin-400-normal.woff2) format("woff2")}
+
+
+:root{
+  --void:#08090b; --pitch:#0d0f12; --slab:#14171c; --slab2:#1b2027;
+  --iron:#272d36; --steel:#49525f; --ash:#8b8778; --bone:#ece5d5; --parch:#c9c2b0;
+  --ember:#e0912b; --ember-lit:#ffb648; --blood:#b8232b; --blood-lit:#e64a3c;
+  --plague:#94a63f; --frost:#6f9ab0; --rule:rgba(236,229,213,.13);
+  --pad:clamp(16px,4vw,26px); --maxw:1280px; --read:74ch;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:
+  radial-gradient(1200px 600px at 10% -10%,rgba(184,35,43,.22),transparent 60%),
+  linear-gradient(180deg,#0b0c0f,var(--void));
+  background-attachment:fixed;color:var(--parch);font:400 18px/1.62 Spectral,Georgia,serif}
+a{color:var(--ember-lit);text-underline-offset:3px}
+a:hover{color:var(--bone)}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:var(--maxw);margin:0 auto;padding-inline:var(--pad)}
+.nav{position:sticky;top:0;z-index:20;background:rgba(8,9,11,.82);backdrop-filter:blur(16px) saturate(1.25);border-bottom:1px solid var(--rule)}
+.nav-in{display:flex;align-items:center;gap:14px;height:62px;max-width:var(--maxw);margin:0 auto;padding-inline:var(--pad)}
+.nav-in>a:first-child{display:flex;align-items:center;gap:10px;text-decoration:none}
+.crest{width:34px;height:34px;object-fit:contain;filter:drop-shadow(0 0 10px rgba(224,145,43,.35))}
+.wm{font-family:'Cinzel Decorative',serif;font-size:19px;font-weight:900;color:var(--bone);letter-spacing:.18em}
+.nav-in nav{margin-left:auto;display:flex;gap:18px}
+.nav-in nav a{font:400 11px/1 'Share Tech Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--ash);text-decoration:none}
+.nav-in nav a:hover{color:var(--bone)}
+.live-btn{display:inline-flex;align-items:center;padding:10px 16px;background:var(--blood);color:#fff!important;font:700 11px/1 'Share Tech Mono',monospace;letter-spacing:.18em;text-transform:uppercase;text-decoration:none}
+.live-btn:hover{background:var(--blood-lit)}
+.eye{font:400 11px/1 'Share Tech Mono',monospace;letter-spacing:.34em;text-transform:uppercase;color:var(--ember);margin:0 0 14px}
+header.top{padding:clamp(34px,6vw,70px) 0 clamp(18px,3vw,30px)}
+h1{font:900 clamp(34px,6.2vw,76px)/1.02 'Cinzel Decorative',Cinzel,serif;letter-spacing:.02em;margin:0 0 16px;
+  background:linear-gradient(180deg,#f6efe0 20%,#d2a84c 72%,#8a6a25);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stand{font-size:clamp(18px,2.2vw,23px);line-height:1.45;color:var(--bone);max-width:62ch;margin:0}
+.meta{font:400 11px/1.6 'Share Tech Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--steel);margin-top:18px}
+.counts{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:clamp(20px,3vw,30px) 0 0}
+.counts div{background:linear-gradient(180deg,var(--slab2),var(--slab));border:1px solid var(--iron);border-top:3px solid var(--blood);padding:14px 10px 12px;text-align:center}
+.counts div.gold{border-top-color:var(--ember)}
+.counts b{display:block;font:900 clamp(22px,3vw,34px)/1 Cinzel,serif;color:var(--bone)}
+.counts .gold b{color:var(--ember-lit)}
+.counts i{display:block;font:400 10px/1.3 'Share Tech Mono',monospace;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--ash);margin-top:8px}
+figure{margin:0}
+.board{margin:clamp(22px,3vw,34px) 0 10px;border:1px solid var(--iron);background:var(--pitch);box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.board a{display:block}
+.board img{width:100%}
+figcaption{font-size:14.5px;color:var(--ash);padding:10px 2px 0;font-style:italic}
+.open{display:inline-flex;margin-top:12px;padding:12px 18px;border:1px solid var(--iron);background:linear-gradient(160deg,rgba(27,32,39,.9),rgba(13,15,18,.9));
+  font:700 11.5px/1 'Share Tech Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--bone);text-decoration:none}
+.open:hover{border-color:var(--ember);color:var(--ember-lit)}
+article{padding:clamp(26px,4vw,48px) 0 clamp(40px,6vw,80px)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:clamp(24px,4vw,56px);align-items:start}
+.prose{max-width:var(--read)}
+h2{font:900 clamp(22px,2.8vw,32px)/1.15 Cinzel,serif;letter-spacing:.06em;color:var(--bone);margin:clamp(34px,4vw,52px) 0 12px;padding-top:18px;border-top:1px solid var(--rule)}
+.prose>h2:first-child{margin-top:0;border-top:0;padding-top:0}
+p{margin:0 0 16px}
+strong,b{color:var(--bone);font-weight:600}
+ul,ol{margin:0 0 18px;padding-left:22px}
+li{margin:0 0 8px}
+code{font:400 .86em/1.4 'Share Tech Mono',ui-monospace,monospace;background:#0b0c0f;border:1px solid #3a2326;color:#ffb9a8;padding:2px 7px;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+.chips li{margin:0;border:1px solid var(--ember);background:rgba(224,145,43,.08);border-radius:40px;padding:6px 14px;font:600 13px/1.2 Cinzel,serif;letter-spacing:.06em;color:var(--bone)}
+.tbl{overflow-x:auto;margin:0 0 10px;border:1px solid var(--iron)}
+table{border-collapse:collapse;width:100%;font-size:16px;min-width:420px}
+th,td{padding:9px 14px;border-bottom:1px solid var(--iron);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+th{font:400 10.5px/1 'Share Tech Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--ash);background:var(--slab)}
+tr.tot td{color:var(--ember-lit);font-weight:600;border-top:2px solid var(--ember)}
+tr.hot td{color:#f08a3c}
+tr:last-child td{border-bottom:0}
+.note{font-size:15px;color:var(--ash);font-style:italic}
+.led{list-style:none;padding:0}
+.led li{padding:10px 0;border-bottom:1px solid var(--rule)}
+.led s{display:block;color:#f3c3c4;text-decoration-color:rgba(230,74,60,.8)}
+.led span{color:#a9c98a}
+aside{position:sticky;top:84px}
+aside figure{border:2px solid #d2a84c;background:var(--pitch);box-shadow:0 0 50px rgba(184,35,43,.3)}
+aside figcaption{padding:10px 12px 12px;text-align:center;font-style:normal}
+aside figcaption b{display:block;font:900 18px/1.1 Cinzel,serif;letter-spacing:.2em;color:#d2a84c}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 18px}
+.pair>div{border:1px solid var(--iron);background:var(--slab);padding:14px 16px}
+.pair h3{font:900 14px/1.2 Cinzel,serif;letter-spacing:.18em;margin:0 0 8px}
+.pair p{font-size:16px;margin:0 0 8px}
+.pair .wk{border-top:3px solid var(--blood-lit)}.pair .wk h3{color:var(--blood-lit)}
+table.sets td{white-space:normal;text-align:left;vertical-align:top}table.sets td:first-child{font:900 18px/1.3 Cinzel,serif;color:#d2a84c;width:1%}table.sets th{text-align:left}table.sets{min-width:520px}
+.pix{margin:6px 0 22px;border:2px solid #5a0d14;background:#0a0608;box-shadow:0 0 40px rgba(184,35,43,.28)}.pix img{width:100%;image-rendering:pixelated;image-rendering:crisp-edges;image-rendering:pixelated}.pix figcaption{padding:10px 14px 12px}
+.pair .nx{border-top:3px solid var(--frost)}.pair .nx h3{color:#9cc3d6}
+
+.theatre{margin:clamp(22px,3vw,34px) auto 0;max-width:1120px;border:2px solid #5a0d14;background:#0a0608;box-shadow:0 0 0 1px #000,0 0 70px rgba(184,35,43,.38),0 30px 80px rgba(0,0,0,.6)}
+.theatre.sm{margin:6px 0 24px;box-shadow:0 0 40px rgba(184,35,43,.28)}
+.marquee{display:flex;align-items:center;gap:12px;padding:10px 14px;border-bottom:2px solid #5a0d14;background:linear-gradient(180deg,#1a0a0e,#0d0608);font:400 11px/1 'Share Tech Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:var(--ash)}
+.marquee b{font:900 15px/1 Cinzel,serif;letter-spacing:.16em;color:#d2a84c}
+.marquee i{margin-left:auto;font-style:normal;color:var(--steel)}
+.marquee .dot{width:9px;height:9px;border-radius:50%;background:var(--blood-lit);box-shadow:0 0 10px var(--blood-lit);animation:blink 1.6s steps(2) infinite}
+@keyframes blink{50%{opacity:.25}}
+.screen{position:relative;margin:0;line-height:0}
+.screen img{width:100%;image-rendering:pixelated;image-rendering:crisp-edges;image-rendering:pixelated}
+.screen:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(180deg,rgba(0,0,0,0) 0 3px,rgba(0,0,0,.13) 3px 4px),radial-gradient(ellipse at center,transparent 62%,rgba(0,0,0,.42))}
+.beats{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:12px 14px 4px;counter-reset:b}
+.beats li{margin:0;display:flex;align-items:center;gap:7px;border:1px solid #5a0d14;background:#14090d;padding:6px 10px;font:400 11px/1 'Share Tech Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--bone)}
+.beats li b{font:900 11px/1 Cinzel,serif;color:#1b1404;background:#d2a84c;padding:3px 5px;letter-spacing:.05em}
+.beats li.g{border-color:#8a6a25;color:#f0d79a}.beats li.l{border-color:#a8431a;color:#ffb27a}
+.tnote{font-size:14.5px;color:var(--ash);font-style:italic;margin:0;padding:8px 14px 12px}
+details.play{margin:8px 14px 2px;border:1px solid #5a0d14;background:#14090d}
+details.play summary{cursor:pointer;padding:9px 12px;font:400 11px/1 'Share Tech Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:#d2a84c}
+details.play summary:hover{color:var(--bone)}
+details.play .tbl{margin:0;border:0;border-top:1px solid #5a0d14}
+table.play{min-width:0;font-size:15px}table.play td{white-space:normal;text-align:left;vertical-align:top}table.play th{text-align:left}
+table.play td:first-child{font:400 11px/1.5 'Share Tech Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--bone);width:26%}
+table.play b{color:#f0d79a}
+table.wr{min-width:0}table.wr td,table.wr th{white-space:normal;text-align:left;vertical-align:top}table.wr td:first-child{width:24%}table.wr tr.hot td{color:#f3c3c4}
+.boardh{border-top:0;padding-top:0;margin:clamp(30px,4vw,46px) 0 0}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 16px}
+.strip figure{border:2px solid #5a0d14;background:#0a0608}
+.strip img{width:100%;image-rendering:pixelated}
+.strip figcaption{padding:7px 8px 8px;font:400 11px/1.2 'Share Tech Mono',monospace;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--bone);text-align:center}
+.strip figcaption b{font:900 12px/1 Cinzel,serif;color:#d2a84c;margin-right:6px}
+@media (prefers-reduced-motion:reduce){.marquee .dot{animation:none}}
+@media (max-width:560px){.marquee i{display:none}.marquee{letter-spacing:.14em}.strip{grid-template-columns:1fr}.strip figure{max-width:420px}.beats li{font-size:10px;padding:5px 8px}}
+
+/* ---- blood pass ---- */
+::selection{background:#8e1c22;color:#fff}
+html{scrollbar-color:#8e1c22 #0a0608}
+body{background:
+  radial-gradient(900px 520px at 50% -6%,rgba(196,30,40,.34),transparent 62%),
+  radial-gradient(700px 500px at 100% 38%,rgba(120,10,20,.20),transparent 60%),
+  radial-gradient(700px 500px at 0% 72%,rgba(120,10,20,.18),transparent 60%),
+  linear-gradient(180deg,#0c0508,#060304 60%,#0a0406);background-attachment:fixed}
+.nav{border-bottom:1px solid #5a0d14;background:rgba(10,4,6,.86)}
+.drips{position:relative;height:0;z-index:5;pointer-events:none}
+.drips svg{position:absolute;left:0;top:0;width:100%;height:70px;fill:#7d0f18;filter:drop-shadow(0 2px 0 #3c060b) drop-shadow(0 0 14px rgba(196,30,40,.45))}
+.drips i{position:absolute;top:30px;width:5px;height:9px;background:#c41e28;border-radius:50% 50% 55% 55%/35% 35% 65% 65%;opacity:0;animation:drop 5.5s cubic-bezier(.55,0,.9,.4) infinite}
+@keyframes drop{0%{transform:translateY(0);opacity:0}8%{opacity:.95}70%{opacity:.9}100%{transform:translateY(74vh);opacity:0}}
+header.top{padding-top:clamp(64px,9vw,104px)}
+.eye{color:#e0323a}
+h1{filter:drop-shadow(0 5px 0 #3c060b) drop-shadow(0 0 34px rgba(196,30,40,.55))}
+.stand::first-letter{font:900 2.9em/.8 'Cinzel Decorative',Cinzel,serif;color:#c41e28;float:left;padding:6px 10px 0 0;text-shadow:0 3px 0 #3c060b}
+h2{border-top:0;padding-top:30px;position:relative}
+h2:before{content:"";position:absolute;left:0;right:0;top:0;height:16px;background:
+  radial-gradient(circle at 6px 0,#7d0f18 6px,transparent 6.5px) 0 0/46px 16px repeat-x,
+  radial-gradient(ellipse at 29px 0,#7d0f18 3px 9px,transparent 9.5px) 0 0/46px 16px repeat-x,
+  linear-gradient(#7d0f18,#7d0f18) 0 0/100% 3px no-repeat;opacity:.9}
+.prose>h2:first-child{padding-top:30px}.prose>h2:first-child:before{display:block}
+h2.boardh{padding-top:30px}
+.counts div{position:relative;overflow:hidden;border-top-color:#c41e28;background:linear-gradient(180deg,#1a0a0e,#0d0608)}
+.counts div:after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(180deg,rgba(196,30,40,0),rgba(196,30,40,.30));border-top:1px solid rgba(224,50,58,.45);pointer-events:none}
+.counts div.gold:after{background:linear-gradient(180deg,rgba(210,168,76,0),rgba(210,168,76,.22));border-top-color:rgba(210,168,76,.45)}
+.counts b,.counts i{position:relative;z-index:1}
+.chips li{border-color:#8e1c22;background:rgba(196,30,40,.10);padding-left:30px;position:relative}
+.chips li:before{content:"";position:absolute;left:12px;top:50%;width:9px;height:9px;margin-top:-6px;background:#c41e28;border-radius:0 60% 60% 60%;transform:rotate(45deg)}
+ol>li::marker{color:#e0323a;font-family:Cinzel,serif;font-weight:900}
+.prose ul:not(.chips):not(.led){list-style:none;padding-left:0}
+.prose ul:not(.chips):not(.led)>li{position:relative;padding-left:24px}
+.prose ul:not(.chips):not(.led)>li:before{content:"";position:absolute;left:4px;top:.62em;width:8px;height:8px;background:#c41e28;border-radius:0 60% 60% 60%;transform:rotate(45deg);box-shadow:0 0 8px rgba(196,30,40,.6)}
+.tbl{border-color:#5a0d14}th{background:#1a0a0e}th,td{border-bottom-color:#3c060b}
+.board{border-color:#5a0d14;box-shadow:0 0 70px rgba(184,35,43,.32),0 30px 80px rgba(0,0,0,.6)}
+.open{border-color:#8e1c22;background:linear-gradient(160deg,#3c060b,#14090d)}
+.led li{border-bottom-color:#3c060b}
+.pair>div{background:linear-gradient(180deg,#1a0a0e,#0d0608);border-color:#5a0d14}
+.pair .nx{border-top-color:#d2a84c}.pair .nx h3{color:#d2a84c}
+aside figure{box-shadow:0 0 70px rgba(196,30,40,.45)}
+.kit{padding:clamp(34px,5vw,64px) 0 clamp(10px,2vw,20px);margin-top:clamp(30px,4vw,52px);border-top:1px solid #5a0d14;border-bottom:1px solid #5a0d14;background:
+  radial-gradient(800px 300px at 50% 0,rgba(196,30,40,.22),transparent 70%),linear-gradient(180deg,#12070a,#0a0406)}
+.kit h2{margin-top:0;padding-top:0}.kit h2:before{display:none}
+.kitg{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kitg li{margin:0;display:flex;gap:12px;align-items:flex-start;border:1px solid #5a0d14;border-top:3px solid #c41e28;background:linear-gradient(180deg,#1a0a0e,#0d0608);padding:14px 14px 12px;position:relative}
+.kitg li:after{content:"";position:absolute;left:18px;bottom:-9px;width:6px;height:9px;background:#7d0f18;border-radius:0 0 50% 50%}
+.kitg li:nth-child(3n):after{left:62%;height:14px;bottom:-14px}.kitg li:nth-child(4n+1):after{left:38%;height:6px;bottom:-6px}
+.kitg img{width:48px;height:48px;image-rendering:pixelated;flex:none}
+.kitg h3{font:900 13.5px/1.25 Cinzel,serif;letter-spacing:.08em;color:var(--bone);margin:0 0 4px}
+.kitg h3 span{display:inline-block;margin-left:8px;font:400 9.5px/1 'Share Tech Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#1b1404;background:#d2a84c;padding:3px 5px;vertical-align:2px}
+.kitg p{font-size:15px;line-height:1.38;margin:0;color:var(--parch)}
+.pull{margin:clamp(26px,4vw,44px) auto clamp(20px,3vw,34px);max-width:30ch;text-align:center;font:italic 400 clamp(20px,2.6vw,28px)/1.35 Spectral,Georgia,serif;color:var(--bone);border:0;padding:0;position:relative}
+.pull:before,.pull:after{content:"";display:block;width:74px;height:3px;margin:0 auto 16px;background:#7d0f18;box-shadow:0 0 12px rgba(196,30,40,.6)}
+.pull:after{margin:16px auto 0}
+footer{border-top-color:#5a0d14}
+@media (max-width:980px){.kitg{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.kitg{grid-template-columns:1fr}.drips svg{height:46px}.drips i{top:18px}}
+@media (prefers-reduced-motion:reduce){.drips i{display:none}}
+footer{border-top:1px solid var(--rule);padding:34px 0 46px;text-align:center}
+footer img{width:84px;height:84px;object-fit:contain;margin:0 auto 18px;opacity:.9}
+footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
+.mono{font-family:'Share Tech Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;font-size:10px;color:var(--steel)}
+@media (max-width:980px){.cols{grid-template-columns:minmax(0,1fr)}aside{position:static;max-width:420px}.counts{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){body{font-size:17px}table.sets{min-width:0;font-size:14.5px;table-layout:fixed}table.sets th{white-space:normal;letter-spacing:.1em}table.sets th:first-child,table.sets td:first-child{width:52px;overflow-wrap:normal;white-space:nowrap}table.sets th:nth-child(2),table.sets td:nth-child(2){width:36%}table.sets td{overflow-wrap:anywhere}code{white-space:normal}table{min-width:360px;font-size:15px}th,td{padding:8px 10px}.nav-in nav{display:none}.live-btn{margin-left:auto}.pair{grid-template-columns:1fr}.counts{grid-template-columns:repeat(2,1fr)}}
+.now{margin:clamp(20px,3vw,30px) 0 0;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(14px,2.4vw,28px);align-items:stretch}
+.now figure{border:2px solid #d2a84c;background:#0a0608;box-shadow:0 0 70px rgba(196,30,40,.45)}
+.now figure img{width:100%;height:100%;object-fit:cover;display:block}
+.now .card{display:flex;flex-direction:column;justify-content:center;border:1px solid #5a0d14;border-top:3px solid #c41e28;background:linear-gradient(180deg,#1a0a0e,#0d0608);padding:clamp(16px,2.4vw,26px)}
+.now .card h2:before{display:none}
+.now .card h2{border:0;padding:0;margin:0 0 6px;font:900 clamp(22px,2.6vw,30px)/1.1 Cinzel,serif;color:var(--bone)}
+.now .card .eye{margin:0 0 10px}
+.now .card p{font-size:17px;line-height:1.5;margin:0 0 12px}
+.now dl{display:grid;grid-template-columns:auto 1fr auto;gap:12px 14px;margin:18px 0 0;padding-top:18px;border-top:1px solid #3c060b;font-size:16px}
+.now dt{color:var(--ash);font:400 11px/1.9 'Share Tech Mono',monospace;letter-spacing:.14em;text-transform:uppercase}
+.now dd{margin:0;color:var(--ash);text-align:right}
+.now dd.to{color:var(--bone);font:900 18px/1.3 Cinzel,serif;text-align:right}
+.now dd.to em{font-style:normal;color:#d2a84c}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 16px}
+.ba figure{border:2px solid #5a0d14;background:#0a0608}
+.ba img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;display:block}
+.ba figcaption,.shot figcaption{padding:7px 8px 8px;font:400 11px/1.3 'Share Tech Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--bone);text-align:center}
+.ba figcaption b,.shot figcaption b{font:900 12px/1 Cinzel,serif;color:#d2a84c;margin-right:6px}
+.shot{border:2px solid #5a0d14;background:#0a0608;margin:0 0 16px}
+.shot img{width:100%;display:block}
+.tl{list-style:none;padding:0;margin:0 0 18px;border-left:2px solid #7d0f18}
+.tl li{position:relative;padding:0 0 12px 20px;margin:0}
+.tl li:before{content:"";position:absolute;left:-7px;top:.5em;width:10px;height:10px;background:#c41e28;border-radius:0 60% 60% 60%;transform:rotate(45deg);box-shadow:0 0 8px rgba(196,30,40,.6)}
+.tl b{font:900 13px/1.2 Cinzel,serif;letter-spacing:.12em;color:#d2a84c;margin-right:8px}
+.arch{font:400 11px/1.4 'Share Tech Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--ash);margin:clamp(26px,4vw,40px) 0 8px}
+@media (max-width:820px){.now{grid-template-columns:1fr}}
+@media (max-width:560px){.ba{grid-template-columns:1fr 1fr}}
+
+
+/* ===== 26 Dec redesign: editorial layer ===== */
+:root{--gild:#d2a84c;--gild-lit:#f0d79a;--wine:#7d0f18;--gore:#c41e28;--ink:#0a0406}
+.hero{position:relative;min-height:min(100svh,1040px);display:grid;align-items:end;overflow:hidden;border-bottom:1px solid #5a0d14;background:#060304}
+.hero-img{position:absolute;top:0;bottom:0;right:0;width:min(64%,1180px);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 42%),linear-gradient(180deg,#000 62%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 42%),linear-gradient(180deg,#000 62%,transparent 100%);mask-composite:intersect}
+.hero-img img{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover;object-position:58% 18%;will-change:transform}
+.hero-txt{position:relative;z-index:2;width:100%;padding-top:clamp(120px,18vw,220px);padding-bottom:clamp(34px,6vw,80px)}
+.kick{font:italic 400 clamp(16px,1.5vw,20px)/1.3 Spectral,Georgia,serif;color:var(--gild-lit);margin:0 0 6px}
+h1.mega{font:900 clamp(60px,15vw,210px)/.86 'Cinzel Decorative',Cinzel,serif;letter-spacing:-.012em;margin:0 0 clamp(18px,2.6vw,34px) -.04em;background:linear-gradient(180deg,#fbf4e4 12%,#d2a84c 64%,#7a5a1c);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 0 #3c060b) drop-shadow(0 0 44px rgba(196,30,40,.6))}
+.deck{font:400 clamp(19px,2vw,26px)/1.42 Spectral,Georgia,serif;color:var(--bone);max-width:34em;margin:0 0 18px}
+.by{font:italic 400 15px/1.5 Spectral,Georgia,serif;color:var(--ash);margin:0}
+.scrollcue{position:absolute;right:var(--pad);bottom:22px;z-index:2;font:italic 400 14px/1 Spectral,serif;color:var(--ash)}
+
+.chap{padding:clamp(72px,10vw,150px) 0 0}
+.chead{margin:0 0 clamp(24px,3.6vw,48px)}
+.chead .num{display:block;font:900 clamp(15px,1.5vw,20px)/1 'Cinzel Decorative',serif;letter-spacing:.34em;color:var(--gild);margin:0 0 14px}
+h2.chh{font:900 clamp(36px,6.6vw,104px)/.96 Cinzel,serif;letter-spacing:-.008em;color:var(--bone);margin:0;padding:0;border:0;max-width:15ch;text-wrap:balance}
+h2.chh:before{display:none}
+.lede{font:italic 400 clamp(20px,2.3vw,29px)/1.36 Spectral,Georgia,serif;color:var(--parch);max-width:36em;margin:clamp(16px,2vw,26px) 0 0}
+.chap .prose{max-width:68ch;font-size:19px}
+.chap .prose>h2:first-child,.chap .prose h2{font-size:clamp(22px,2.4vw,30px)}
+
+.tonight .tw{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.tonight figure{border:2px solid var(--gild);box-shadow:0 0 90px rgba(196,30,40,.4);background:#0a0608;overflow:hidden}
+.tonight figure img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.tonight figcaption{padding:10px 14px 12px;font:italic 400 15px/1.3 Spectral,serif;color:var(--ash);text-align:left}
+.said{margin:0 0 clamp(22px,3vw,40px);padding:0;border:0}
+.said p{font:400 clamp(26px,3.5vw,50px)/1.12 Cinzel,serif;font-weight:600;color:var(--bone);margin:0 0 12px;text-wrap:balance}
+.said footer{border:0;padding:0;text-align:left;font:italic 400 16px/1.3 Spectral,serif;color:var(--ash)}
+.ledger{margin:0;display:grid;grid-template-columns:1fr auto auto;column-gap:clamp(14px,2.4vw,30px);align-items:baseline;border-top:1px solid #5a0d14}
+.ledger>div{display:contents}
+.ledger dt,.ledger dd{margin:0;padding:clamp(8px,1.1vw,14px) 0;border-bottom:1px solid #3c060b}
+.ledger dt{font:400 clamp(16px,1.5vw,20px)/1.2 Spectral,serif;color:var(--parch)}
+.ledger .was{font:400 clamp(15px,1.4vw,19px)/1 Spectral,serif;color:var(--ash);text-align:right;font-variant-numeric:tabular-nums}
+.ledger .is{font:900 clamp(30px,4.4vw,64px)/1 Cinzel,serif;color:var(--gild-lit);text-align:right;font-variant-numeric:tabular-nums;min-width:4.2ch}
+.ledger-note{font:italic 400 15px/1.4 Spectral,serif;color:var(--ash);margin:12px 0 0}
+
+.band{position:relative;height:clamp(250px,34vw,580px);overflow:hidden;margin-top:clamp(72px,10vw,150px);border-top:1px solid #5a0d14;border-bottom:1px solid #5a0d14;background:#060304}
+.band+.band{margin-top:0;border-top:0}
+.band img{position:absolute;left:0;top:-10%;width:100%;height:120%;object-fit:cover;will-change:transform}
+.band.r img{object-position:0 50%}.band.l img{object-position:100% 50%}
+.band:after{content:"";position:absolute;inset:0;pointer-events:none}
+.band.r:after{background:linear-gradient(270deg,rgba(6,3,4,.82) 0,rgba(6,3,4,.35) 38%,transparent 62%)}
+.band.l:after{background:linear-gradient(90deg,rgba(6,3,4,.86) 0,rgba(6,3,4,.4) 40%,transparent 66%)}
+.band .cap{position:absolute;z-index:2;bottom:clamp(18px,4vw,60px);max-width:min(92%,46ch)}
+.band.r .cap{right:var(--pad);text-align:right}.band.l .cap{left:var(--pad)}
+.shout{font:900 clamp(36px,7.4vw,128px)/.88 'Cinzel Decorative',Cinzel,serif;letter-spacing:-.01em;color:var(--bone);margin:0 0 10px;padding:0;border:0;text-shadow:0 5px 0 #3c060b,0 0 50px rgba(196,30,40,.7)}
+h2.shout:before{display:none}
+.band .cap p{font:400 clamp(16px,1.7vw,22px)/1.38 Spectral,serif;color:var(--bone);margin:0;text-shadow:0 2px 10px #000}
+
+.skwrap{overflow-x:auto;margin:0 calc(var(--pad)*-1);padding:0 var(--pad) 6px;scrollbar-color:#8e1c22 #0a0608}
+.sk{display:block;width:100%;min-width:940px;height:auto}
+.sk text{font-family:Spectral,Georgia,serif;fill:var(--parch)}
+.sk .sk-date{font:900 19px Cinzel,serif;fill:var(--bone);letter-spacing:.04em}
+.sk .sk-lvl{font:italic 400 15px Spectral,serif;fill:var(--ash)}
+.sk .sk-core{font:900 22px Cinzel,serif;fill:#fff3df;letter-spacing:.03em}
+.sk .sk-in{font:400 14.5px Spectral,serif;fill:#f6e9d6}
+.sk .sk-ind{font:600 15px Spectral,serif;fill:#1b1404}
+.sk .sk-lab{font:400 14.5px Spectral,serif;fill:var(--parch)}
+.sk .sk-why{font:italic 400 14.5px Spectral,serif;fill:var(--ash)}
+.sk .sk-num{font:900 19px Cinzel,serif;fill:var(--gild-lit)}
+.sk .sk-axis{font:900 15px Cinzel,serif;fill:var(--gild);letter-spacing:.2em}
+.sk .sk-gain{font:italic 400 14.5px Spectral,serif;fill:var(--parch)}
+.sknote{font:italic 400 15px/1.45 Spectral,serif;color:var(--ash);max-width:70ch;margin:14px 0 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(24px,5vw,72px);align-items:start;margin-top:clamp(30px,4vw,56px)}
+.two aside{position:sticky;top:84px}
+
+.kit{margin-top:clamp(72px,10vw,150px)}
+.kit .chead{margin-bottom:10px}
+
+.nextg{list-style:none;margin:0;padding:0;border-top:1px solid #5a0d14;counter-reset:n}
+.nextg li{display:grid;grid-template-columns:clamp(46px,6vw,92px) minmax(0,1fr) auto;gap:clamp(12px,2vw,28px);align-items:baseline;margin:0;padding:clamp(14px,1.8vw,22px) 0;border-bottom:1px solid #3c060b;counter-increment:n}
+.nextg li:before{content:counter(n,upper-roman);font:900 clamp(22px,3vw,40px)/1 'Cinzel Decorative',serif;color:var(--gore)}
+.nextg b{display:block;font:900 clamp(20px,2.3vw,30px)/1.15 Cinzel,serif;color:var(--bone)}
+.nextg span{display:block;font-size:17px;color:var(--parch);margin-top:4px;max-width:58ch}
+.nextg i{font:italic 400 16px/1 Spectral,serif;color:var(--gild-lit);white-space:nowrap}
+
+.archive{margin-top:clamp(80px,11vw,160px);padding:clamp(50px,7vw,100px) 0 clamp(30px,5vw,60px);border-top:1px solid #5a0d14;background:linear-gradient(180deg,#0d0507,#060304)}
+.archive .theatre{margin-left:0}
+.archive h3.sub{font:900 clamp(20px,2.2vw,28px)/1.2 Cinzel,serif;color:var(--bone);margin:clamp(40px,5vw,64px) 0 0}
+details.vault{margin:clamp(26px,3vw,40px) 0 0;border-top:1px solid #5a0d14;border-bottom:1px solid #5a0d14}
+details.vault+details.vault{margin-top:0;border-top:0}
+details.vault>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:clamp(16px,2vw,24px) 0;font:900 clamp(20px,2.4vw,32px)/1.15 Cinzel,serif;color:var(--bone)}
+details.vault>summary::-webkit-details-marker{display:none}
+details.vault>summary:after{content:"Open";font:italic 400 16px/1 Spectral,serif;color:var(--gild-lit);flex:none}
+details.vault[open]>summary:after{content:"Close"}
+details.vault>summary:hover{color:var(--gild-lit)}
+details.vault>summary:focus-visible,a:focus-visible{outline:2px solid var(--gild-lit);outline-offset:4px}
+details.vault .prose{max-width:68ch;padding:0 0 clamp(26px,3vw,40px)}
+footer{margin-top:0}
+@media (max-width:900px){
+  .hero-img{width:100%;opacity:.5;-webkit-mask-image:linear-gradient(180deg,#000 40%,transparent 96%);mask-image:linear-gradient(180deg,#000 40%,transparent 96%);-webkit-mask-composite:initial;mask-composite:initial}
+  .hero-img img{object-position:62% 12%}
+  .tonight .tw,.two{grid-template-columns:minmax(0,1fr)}
+  .two aside{position:static;max-width:420px}
+  .band{height:clamp(240px,58vw,420px)}
+  .band.r:after,.band.l:after{background:linear-gradient(180deg,transparent 30%,rgba(6,3,4,.88) 92%)}
+  .nextg li{grid-template-columns:44px minmax(0,1fr)}.nextg i{grid-column:2}
+}
+@media (prefers-reduced-motion:reduce){.hero-img img,.band img{transform:none!important}}
+
+/* ===== pass 3: real fonts, overflow guards, blood and power ===== */
+html,body{overflow-x:clip}
+h1.mega{font-size:clamp(38px,10.2vw,196px);line-height:.9;max-width:100%;overflow-wrap:anywhere}
+.alias{font:900 clamp(15px,1.9vw,30px)/1.15 Cinzel,serif;letter-spacing:.12em;color:var(--gild-lit);margin:0 0 14px}
+h2.chh{font-size:clamp(30px,5.4vw,88px);max-width:100%;overflow-wrap:anywhere}
+.shout{font-size:clamp(30px,6.4vw,118px);overflow-wrap:anywhere}
+.band .cap{max-width:92%}
+.band .cap p{max-width:44ch}.band.r .cap p{margin-left:auto}
+.ledger .is{font-size:clamp(26px,3.6vw,56px);min-width:0}
+.ledger{grid-template-columns:minmax(0,1fr) auto auto}
+#gore{position:fixed;left:0;top:0;height:4px;width:100%;transform:scaleX(0);transform-origin:0 0;background:linear-gradient(90deg,#7d0f18,#e0323a);z-index:40;box-shadow:0 0 14px rgba(224,50,58,.8);pointer-events:none}
+.hero-img img{animation:breathe 14s ease-in-out infinite alternate}
+@keyframes breathe{from{filter:saturate(1) brightness(.96)}to{filter:saturate(1.25) brightness(1.08)}}
+.motes{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.motes i{position:absolute;bottom:-10px;width:4px;height:4px;border-radius:50%;background:#e0323a;box-shadow:0 0 8px #e0323a;opacity:0;animation:rise linear infinite}
+@keyframes rise{0%{transform:translate3d(0,0,0);opacity:0}12%{opacity:.9}100%{transform:translate3d(40px,-105vh,0);opacity:0}}
+.vc{margin:clamp(30px,5vw,70px) auto 0;max-width:22em;text-align:center;border:0;padding:0}
+.vc p{font:italic 400 clamp(22px,3vw,40px)/1.22 Spectral,Georgia,serif;color:var(--bone);margin:0 0 10px;text-wrap:balance}
+.vc p:before{content:"";display:block;width:60px;height:3px;background:var(--gore);margin:0 auto 18px;box-shadow:0 0 12px rgba(196,30,40,.7)}
+.vc footer{border:0;padding:0;margin:0;font:900 13px/1 Cinzel,serif;letter-spacing:.3em;color:var(--gild);text-align:center}
+.power{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:center}
+.globe{position:relative;max-width:440px;margin:0 auto;width:100%}
+.globe svg{display:block;width:100%;height:auto;overflow:visible}
+.globe .wave{animation:wave 3.2s linear infinite}
+@keyframes wave{to{transform:translateX(-120px)}}
+.globe .halo{transform-origin:150px 150px;animation:halo 2.6s ease-in-out infinite}
+@keyframes halo{50%{opacity:.35;transform:scale(1.04)}}
+.globe figcaption{text-align:center;font:italic 400 16px/1.35 Spectral,serif;color:var(--ash);padding-top:12px}
+.armr{margin:clamp(22px,3vw,36px) 0 0;border:2px solid var(--gild);background:#0a0608;box-shadow:0 0 60px rgba(196,30,40,.35)}
+.armr img{width:100%}
+.armr figcaption{padding:10px 14px 12px;font:400 16px/1.35 Spectral,serif;color:var(--parch);font-style:normal}
+.armr figcaption b{font:900 clamp(18px,2vw,26px)/1.1 Cinzel,serif;color:var(--gild-lit);display:block;margin-bottom:2px}
+.js .band .shout{transform:scale(1.5);opacity:0;transition:transform .5s cubic-bezier(.2,1.4,.3,1),opacity .25s}
+.js .band.in .shout{transform:none;opacity:1}
+.band.r .shout{transform-origin:100% 100%}.band.l .shout{transform-origin:0 100%}
+.targets{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,24px)}
+.tgt{position:relative;border:2px solid #5a0d14;background:#0a0608;overflow:hidden;min-height:clamp(200px,24vw,340px);display:flex;flex-direction:column;justify-content:flex-end}
+.tgt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:grayscale(.5) contrast(1.1)}
+.tgt:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(6,3,4,.95))}
+.tgt>div{position:relative;z-index:2;padding:clamp(14px,2vw,24px)}
+.tgt h3{font:900 clamp(20px,2.6vw,38px)/1.05 Cinzel,serif;color:var(--bone);margin:0 0 6px;overflow-wrap:anywhere}
+.tgt p{margin:0;font-size:17px;line-height:1.4;color:var(--parch)}
+.tgt .stamp{position:absolute;z-index:3;top:clamp(12px,2vw,22px);right:clamp(12px,2vw,22px);font:900 clamp(18px,2.6vw,36px)/1 'Cinzel Decorative',serif;letter-spacing:.08em;padding:8px 14px;border:3px solid;transform:rotate(7deg)}
+.tgt.down .stamp{color:#e0323a;border-color:#e0323a;background:rgba(6,3,4,.6)}
+.js .tgt.down .stamp{transform:rotate(7deg) scale(2.4);opacity:0;transition:transform .35s cubic-bezier(.3,1.5,.4,1),opacity .2s}
+.js .tgt.down.in .stamp{transform:rotate(7deg);opacity:1}
+.tgt.next{border-color:var(--gild);background:radial-gradient(ellipse at 50% 30%,#3c060b,#060304 70%)}
+.tgt.next .stamp{color:var(--gild-lit);border-color:var(--gild)}
+.tgt.next .q{position:absolute;inset:0;display:grid;place-items:center;font:900 clamp(120px,20vw,300px)/1 'Cinzel Decorative',serif;color:#5a0d14;z-index:1;animation:halo 3s ease-in-out infinite}
+.mlog{list-style:none;margin:clamp(20px,3vw,34px) 0 0;padding:0;border-top:1px solid #5a0d14}
+.mlog li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;margin:0;padding:12px 0;border-bottom:1px solid #3c060b;font-size:18px}
+.mlog li b{font:900 13px/1.7 Cinzel,serif;letter-spacing:.14em;color:#e0323a;white-space:nowrap}
+.mlog li.todo b{color:var(--gild-lit)}
+.rota{list-style:none;margin:clamp(20px,3vw,34px) 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.rota li{margin:0;border:1px solid #5a0d14;border-top:3px solid var(--gore);background:linear-gradient(180deg,#1a0a0e,#0d0608);padding:12px}
+.rota kbd{display:inline-block;font:900 12px/1 Cinzel,serif;letter-spacing:.08em;color:#1b1404;background:var(--gild);padding:4px 7px}
+.rota b{display:block;font:900 clamp(15px,1.4vw,19px)/1.15 Cinzel,serif;color:var(--bone);margin:8px 0 4px;overflow-wrap:anywhere}
+.rota span{display:block;font-size:15px;line-height:1.35;color:var(--parch)}
+.links td:first-child{font:900 15px/1.3 Cinzel,serif;color:var(--bone);white-space:nowrap}
+.short{max-width:66ch;font-size:19px}
+.short p{margin:0 0 14px}
+.soon{margin:clamp(24px,3vw,40px) 0 0;border:2px solid var(--gild);background:radial-gradient(ellipse at 20% 0,#3c060b,#0a0406 70%);padding:clamp(18px,3vw,36px);display:grid;gap:8px}
+.soon b{font:900 clamp(22px,3.4vw,48px)/1.05 'Cinzel Decorative',Cinzel,serif;color:var(--gild-lit);overflow-wrap:anywhere}
+.soon span{font-size:18px;color:var(--parch);max-width:60ch}
+.fine{font:italic 400 14px/1.5 Spectral,serif;color:var(--ash);max-width:76ch;margin:18px 0 0}
+@media (max-width:900px){.power,.targets{grid-template-columns:minmax(0,1fr)}.rota{grid-template-columns:repeat(2,minmax(0,1fr))}.globe{max-width:300px}}
+@media (prefers-reduced-motion:reduce){.hero-img img,.globe .wave,.globe .halo,.motes i,.tgt.next .q{animation:none}.motes{display:none}}
+.tonight figure.globe{border:0;box-shadow:none;background:none;overflow:visible}
+.tonight figure.armr{max-width:1035px;margin-left:auto;margin-right:auto}
+.tonight figure.armr img{aspect-ratio:auto;object-fit:contain;height:auto}
+.tgt img{filter:contrast(1.15) brightness(1.25)}
+
+/* ===== coop layer ===== */
+.hero-img.trio{display:grid;grid-template-columns:1.25fr .8fr 1fr;gap:3px;width:min(66%,1240px)}
+.hero-img.trio>div{position:relative;overflow:hidden;background:#060304}
+.hero-img.trio>div:nth-child(2) img{object-position:50% 14%}
+.hero-img.trio>div:nth-child(3) img{object-position:40% 30%}
+h1.mega.co{font-size:clamp(38px,8.6vw,150px);overflow-wrap:normal}
+.draft{display:inline-block;margin:0 0 14px;font:400 11px/1 'Share Tech Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:#1b1404;background:var(--gild);padding:6px 9px}
+.counts.co{grid-template-columns:repeat(5,1fr);margin-top:clamp(26px,4vw,48px)}
+.dos{position:relative;padding:0;display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:0;margin:0 0 clamp(26px,4vw,56px);border:2px solid #5a0d14;background:linear-gradient(180deg,#14080b,#0a0406);box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.dos.flip{grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr)}
+.dos.flip .dpic{order:2;border-right:0;border-left:2px solid #5a0d14}
+.dos.lead{border-color:var(--gild);box-shadow:0 0 90px rgba(196,30,40,.35),0 30px 80px rgba(0,0,0,.55)}
+.dpic{position:relative;min-height:clamp(320px,40vw,620px);overflow:hidden;border-right:2px solid #5a0d14;background:#060304}
+.dpic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 16%}
+.dpic:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(6,3,4,.9));pointer-events:none}
+.dpic figcaption{position:absolute;z-index:2;left:14px;right:14px;bottom:10px;padding:0;font:italic 400 14.5px/1.35 Spectral,serif;color:var(--parch)}
+.dpic.sig{display:grid;place-items:center;background:radial-gradient(ellipse at 50% 34%,#3c060b,#060304 72%)}
+.dpic.sig .q{font:900 clamp(120px,15vw,220px)/1 'Cinzel Decorative',serif;color:#5a0d14;animation:halo 3s ease-in-out infinite;user-select:none}
+.dpic.sig:after{display:none}
+.dbody{padding:clamp(18px,3vw,40px);min-width:0}
+.dtag{font:400 11px/1.5 'Share Tech Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:#e0323a;margin:0 0 10px}
+.dos h3{font:900 clamp(34px,5.2vw,84px)/.92 'Cinzel Decorative',Cinzel,serif;color:var(--bone);margin:0 0 8px;overflow-wrap:anywhere;text-shadow:0 4px 0 #3c060b}
+.dcls{font:900 clamp(14px,1.5vw,20px)/1.25 Cinzel,serif;letter-spacing:.1em;color:var(--gild-lit);margin:0 0 14px}
+.dline{font-size:clamp(18px,1.7vw,22px);line-height:1.42;color:var(--bone);margin:0 0 16px;max-width:46ch}
+.dstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px;margin:0 0 16px}
+.dstats div{border:1px solid #5a0d14;border-top:3px solid var(--gore);background:linear-gradient(180deg,#1a0a0e,#0d0608);padding:10px 10px 9px}
+.dstats b{display:block;font:900 clamp(20px,2.2vw,30px)/1 Cinzel,serif;color:var(--gild-lit);font-variant-numeric:tabular-nums}
+.dstats i{display:block;font:400 10px/1.3 'Share Tech Mono',monospace;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--ash);margin-top:6px}
+.dstats div.unk{border-top-color:var(--steel)}.dstats div.unk b{color:var(--steel)}
+.dl2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,26px)}
+.dl2 h4{font:400 11px/1 'Share Tech Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--gild);margin:0 0 8px}
+.dl2 ul{list-style:none;margin:0;padding:0}
+.dl2 li{position:relative;padding-left:20px;margin:0 0 6px;font-size:16.5px;line-height:1.38}
+.dl2 li:before{content:"";position:absolute;left:2px;top:.55em;width:8px;height:8px;background:#c41e28;border-radius:0 60% 60% 60%;transform:rotate(45deg)}
+.dl2 .need li:before{background:none;border:1px solid var(--steel);border-radius:0;transform:none;top:.45em}
+.dl2 .need li{color:var(--ash)}
+.stampd{position:absolute;z-index:3;top:clamp(10px,1.6vw,20px);right:clamp(10px,1.6vw,20px);font:900 clamp(12px,1.3vw,17px)/1 'Cinzel Decorative',serif;letter-spacing:.1em;padding:7px 10px;border:2px solid;transform:rotate(5deg);background:rgba(6,3,4,.72)}
+.stampd.ok{color:#a9c98a;border-color:#a9c98a}.stampd.part{color:var(--gild-lit);border-color:var(--gild)}.stampd.pend{color:#e0323a;border-color:#e0323a}
+.dos.flip .stampd{right:auto;left:clamp(10px,1.6vw,20px);transform:rotate(-5deg)}
+.dmore{display:inline-flex;margin-top:16px;padding:11px 16px;border:1px solid #8e1c22;background:linear-gradient(160deg,#3c060b,#14090d);font:700 11.5px/1 'Share Tech Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--bone);text-decoration:none}
+.dmore:hover{border-color:var(--gild);color:var(--gild-lit)}
+.js .dos{opacity:0;transform:translateY(34px);transition:opacity .6s,transform .6s cubic-bezier(.2,.9,.3,1)}
+.js .dos.in{opacity:1;transform:none}
+.js .dos .stampd{opacity:0;transition:opacity .2s .35s}
+.js .dos.in .stampd{opacity:1}
+.bench{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0;padding:0;list-style:none}
+.bench li{margin:0;border:1px dashed var(--steel);padding:14px 16px;background:rgba(20,9,13,.6)}
+.bench b{display:block;font:900 clamp(20px,2.4vw,30px)/1.1 Cinzel,serif;color:var(--bone)}
+.bench span{font-size:16px;color:var(--ash)}
+.dos .tshot{margin:16px 0 0;border:2px solid #5a0d14;background:#0a0608;max-width:340px}
+.dos .tshot img{width:100%}
+.dos .tshot figcaption{padding:7px 10px 9px;font:italic 400 14.5px/1.35 Spectral,serif;color:var(--ash)}
+.form{margin:clamp(22px,3vw,40px) 0 0;border:2px solid #5a0d14;background:radial-gradient(ellipse at 50% 12%,#2a070c,#0a0406 70%);box-shadow:0 0 70px rgba(184,35,43,.3)}
+.form svg{display:block;width:100%;height:auto}
+.form text{font-family:Cinzel,serif;fill:var(--bone)}
+.form .fl{font:900 17px Cinzel,serif;letter-spacing:.06em}
+.form .fs{font:400 12.5px 'Share Tech Mono',monospace;letter-spacing:.12em;fill:var(--ash);text-transform:uppercase}
+.form .bg{transform-origin:450px 128px;animation:halo 3.2s ease-in-out infinite}
+.form .trap{animation:blink 1.2s steps(2) infinite}
+.form .aggro{stroke-dasharray:7 7;animation:dash 1.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-28}}
+.form figcaption{padding:10px 14px 12px}
+.big3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.6vw,20px);margin:0 0 clamp(22px,3vw,36px)}
+.big3 div{border:1px solid #5a0d14;border-top:3px solid var(--gore);background:linear-gradient(180deg,#1a0a0e,#0d0608);padding:clamp(14px,2.2vw,28px)}
+.big3 b{display:block;font:900 clamp(40px,6.4vw,96px)/.95 Cinzel,serif;color:var(--gild-lit)}
+.big3 h3{font:900 clamp(15px,1.5vw,20px)/1.2 Cinzel,serif;letter-spacing:.06em;color:var(--bone);margin:10px 0 6px}
+.big3 p{font-size:16.5px;line-height:1.4;margin:0;color:var(--parch)}
+table.src{min-width:0}table.src td,table.src th{white-space:normal;text-align:left;vertical-align:top}
+table.src td:last-child{font:400 11px/1.6 'Share Tech Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--ash);width:30%}
+table.src tr.unk td:last-child{color:#e0323a}
+.unv{list-style:none;margin:clamp(18px,2.4vw,30px) 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.unv li{margin:0;border:1px dashed #8e1c22;padding:12px 14px;font-size:17px;line-height:1.4;background:rgba(60,6,11,.25)}
+.unv b{display:block;font:400 10.5px/1 'Share Tech Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:#e0323a;margin-bottom:6px}
+.soon ul{margin:8px 0 0;padding-left:20px;font-size:17.5px;color:var(--parch)}
+.soon ul li{margin:0 0 5px}
+@media (max-width:900px){
+  .hero-img.trio{width:100%}
+  .dos,.dos.flip{grid-template-columns:minmax(0,1fr)}
+  .dos .dpic,.dos.flip .dpic{order:0;border:0;border-bottom:2px solid #5a0d14;min-height:clamp(300px,90vw,520px)}
+  .dos .dpic.sig{min-height:200px}
+  .dos.flip .stampd{left:auto;right:10px;transform:rotate(5deg)}
+  .big3,.bench,.unv{grid-template-columns:minmax(0,1fr)}
+  .counts.co{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:560px){.dl2{grid-template-columns:minmax(0,1fr)}.form .fs{font-size:15px}.form .fl{font-size:21px}}
+@media (prefers-reduced-motion:reduce){.dpic.sig .q,.form .bg,.form .trap,.form .aggro{animation:none}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-in">
+    <a href="/" aria-label="HIGE home">
+      <img class="crest" src="img/hige-seal-168.webp" alt="HIGE crest" width="320" height="320">
+      <span class="wm">HIGE</span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="/#launches">Launch Week</a>
+      <a href="/#board">The Board</a>
+      <a href="/#streams">Streams</a>
+      <a href="/#roster">Roster</a>
+    </nav>
+    <a class="live-btn" href="watch.html">Watch</a>
+  </div>
+</header>
+
+<div id="gore" aria-hidden="true"></div>
+<main>
+<div class="drips" aria-hidden="true"><svg viewBox="0 0 1200 70" preserveAspectRatio="none"><path d="M0 0H1200V10C1180 10 1176 34 1166 34S1154 12 1140 12 1126 22 1112 22 1100 10 1080 10 1066 52 1054 52 1044 14 1024 14 1010 26 996 26 984 10 960 10 948 40 938 40 928 12 904 12 890 20 874 20 862 10 838 10 826 62 814 62 804 14 780 14 766 28 752 28 740 10 716 10 704 36 694 36 684 12 660 12 646 22 632 22 620 10 596 10 584 48 572 48 562 14 538 14 524 24 510 24 498 10 474 10 462 58 450 58 440 12 416 12 402 30 388 30 376 10 352 10 340 38 330 38 320 14 296 14 282 22 268 22 256 10 232 10 220 54 208 54 198 12 174 12 160 26 146 26 134 10 110 10 98 42 88 42 78 14 54 14 40 22 26 22 14 10 0 10Z"/></svg><i style="left:8.2%"></i><i style="left:31.1%;animation-delay:2.1s"></i><i style="left:59.9%;animation-delay:.9s"></i><i style="left:81.6%;animation-delay:3.4s"></i></div>
+<header class="hero">
+  <div class="hero-img trio" aria-hidden="true">
+    <div><img data-plx="0.14" src="img/sootsknecht-shield-hero.webp" alt="" width="1400" height="1342" fetchpriority="high" decoding="async"></div>
+    <div><img data-plx="0.10" src="img/coop-tat-portrait.webp" alt="" width="628" height="1391" decoding="async"></div>
+    <div><img data-plx="0.14" src="img/coop-kody-chunks.webp" alt="" width="1360" height="963" decoding="async"></div>
+  </div>
+  <div class="motes" aria-hidden="true"><i style="left:6%;animation-duration:9s"></i><i style="left:19%;animation-duration:13s;animation-delay:2s"></i><i style="left:33%;animation-duration:11s;animation-delay:5s"></i><i style="left:47%;animation-duration:15s;animation-delay:1s"></i><i style="left:61%;animation-duration:10s;animation-delay:6s"></i><i style="left:74%;animation-duration:14s;animation-delay:3s"></i><i style="left:88%;animation-duration:12s;animation-delay:7s"></i></div>
+  <div class="hero-txt wrap">
+    <p class="draft">Draft v1 · More to come</p>
+    <p class="kick">PoE2 1.0, Conquerors of Wraeclast. The HIGE crew file.</p>
+    <h1 class="mega co">Chasing <span style="white-space:nowrap">Co&#8209;Op</span></h1>
+    <p class="alias">in Path of Exile 2</p>
+    <p class="deck">Most of HIGE solo farms. On Christmas Day Soot rebuilt his Blood Knight into a tank just to stand in front of them. Six builds, one party, no taunt button. Does a tank even matter in PoE2? Time to find out.</p>
+    <p class="by">By Soot. Posted 26 Dec 2026. Session one has not happened yet.</p>
+  </div>
+</header>
+
+<section class="chap" aria-labelledby="c1">
+  <div class="wrap">
+    <header class="chead"><span class="num" aria-hidden="true">I</span><h2 class="chh" id="c1">Solo farmers and a vampire with a door on his arm</h2></header>
+    <div class="short">
+      <p>PoE2 endgame is a solo sport for most of this crew. Kody is 96+, has cleared everything, and farms alone. Tat deletes bosses alone. Everyone prints currency in their own maps.</p>
+      <p>Then Soot spent Christmas Day turning Sootsknecht into a sword-and-board tank: 3,118 Life, 36% Block, 12,996 Armour, built to plant in front of the guys who do the real damage.</p>
+      <p>This page is the crew file. Who is playing what, what each build brings to a party, the loot math, and the plan for session one. Sheets, PoBs and the death count land here as they come in.</p>
+    </div>
+    <div class="counts co">
+      <div class="gold"><b>6</b><i>Builds on file</i></div>
+      <div><b>3</b><i>Master at Arms</i></div>
+      <div><b>+11%</b><i>Loot per extra player</i></div>
+      <div><b>61%</b><i>Soot's item rarity</i></div>
+      <div><b>0</b><i>Group sessions so far</i></div>
+    </div>
+  </div>
+</section>
+
+<section class="chap" aria-labelledby="c2">
+  <div class="wrap">
+    <header class="chead"><span class="num" aria-hidden="true">II</span><h2 class="chh" id="c2">The crew</h2>
+      <p class="lede">One file per player. Only what is confirmed. A question mark means we have not seen the sheet yet.</p></header>
+    
+    <article class="dos lead" id="soot">
+      <span class="stampd ok">On file</span>
+      <figure class="dpic"><img src="img/sootsknecht-shield-hero.webp" alt="Sootsknecht in game: a pale vampire knight in a wine-red wyrm-skull helm, blood-red sword in one hand, a candle-lit tower shield as tall as he is in the other" width="1400" height="1342" loading="lazy" decoding="async" style="object-position:60% 14%"><figcaption>Sootsknecht, level 91. The door is the shield.</figcaption></figure>
+      <div class="dbody">
+        <p class="dtag">File 01 · HIGEsoot · The tank</p>
+        <h3>Soot</h3>
+        <p class="dcls">Sootsknecht · Duelist · Master at Arms</p>
+        <p class="dline">Soot von Carstein. 1H Sable Edge, tower shield, bleed, zero mana. Facetanks juiced T15s. Respecced on Christmas Day to stand in front of everyone else on this page.</p>
+        <div class="dstats"><div><b>91</b><i>Level</i></div><div><b>3,118</b><i>Life</i></div><div><b>36%</b><i>Block</i></div><div><b>12,996</b><i>Armour</i></div><div><b>75 x3</b><i>Ele res</i></div><div><b>57</b><i>Chaos res</i></div><div><b>+16%</b><i>Move speed</i></div></div>
+        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>Stands still in front. Does not dodge roll.</li><li>Blood Ground under everything, off the Bat Idol.</li><li>Pin and armour break on whatever he is hitting.</li><li>A cull through Amanamu's Tithe. He confirmed it works in co-op.</li><li>Shield Walls that body-block. Shield Charge blows them up.</li><li>Not top deeps. That is what Kody and Tat are for.</li></ul></div></div>
+        <a class="dmore" href="sootsknecht.html">Full build file: Sootsknecht</a>
+      </div>
+    </article>
+    <article class="dos flip" id="kody">
+      <span class="stampd part">Partial</span>
+      <figure class="dpic"><img src="img/coop-kody-chunks.webp" alt="Kody's duelist in game: green and gold armour with a horned crest helm, standing on cobblestones in a wide heap of red, crystalline chunks and blood" width="1360" height="963" loading="lazy" decoding="async" style="object-position:40% 30%"><figcaption>Kody, mid-farm. Everything red used to be a pack.</figcaption></figure>
+      <div class="dbody">
+        <p class="dtag">File 02 · KodyCQ · The deeps</p>
+        <h3>Kody</h3>
+        <p class="dcls">Duelist · Master at Arms</p>
+        <p class="dline">Giant's Blood, a two-hand sword in each hand, max-offense Eviscerate. Bleeds it, then turns it into CHUNKS. All content done. He is just farming now.</p>
+        <div class="dstats"><div><b>96+</b><i>Level</i></div><div><b>All done</b><i>Content</i></div><div class="unk"><b>?</b><i>Life</i></div><div class="unk"><b>?</b><i>What kills him</i></div></div>
+        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>The damage. Maps stop existing.</li><li>The meta build: Eviscerate was 19% of the softcore trade ladder on 21 Dec.</li><li>Furthest along in the crew: 96+ and nothing left to clear.</li></ul></div><div class="need"><h4>Still need</h4><ul><li>PoB export</li><li>Character sheet</li><li>What kills them</li><li>A screenshot</li></ul></div></div>
+        
+      </div>
+    </article>
+    <article class="dos " id="tat">
+      <span class="stampd part">Partial</span>
+      <figure class="dpic"><img src="img/coop-tat-portrait.webp" alt="Tat's goblin in game: green skin and gold spectacles under a grey hood, a black feathered mantle over dark robes trimmed in silver, gold gauntlets, and a tall staff burning with pale fire" width="628" height="1391" loading="lazy" decoding="async" style="object-position:50% 8%"><figcaption>Tatimus. Goblin, spectacles, feather mantle, bad intentions.</figcaption></figure>
+      <div class="dbody">
+        <p class="dtag">File 03 · higetat · The boss deleter</p>
+        <h3>Tat</h3>
+        <p class="dcls">Tatimus · Infiltrator</p>
+        <p class="dline">Goblin trapper. Physical traps. Lays the floor, the boss walks onto it, the boss is gone. Ahead of Soot on the atlas.</p>
+        <div class="dstats"><div><b>Bosses</b><i>Role</i></div><div><b>Ahead</b><i>Atlas</i></div><div class="unk"><b>?</b><i>Level</i></div><div class="unk"><b>?</b><i>What kills him</i></div></div>
+        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>Endgame boss deletes.</li><li>Damage that is already on the ground before the fight starts.</li><li>Traps were falling on the ladder (Infiltrator 9%, 21 Dec). The bosses have not noticed.</li></ul></div><div class="need"><h4>Still need</h4><ul><li>PoB export</li><li>Character sheet</li><li>What kills them</li><li>A screenshot</li></ul></div></div>
+        <figure class="tshot"><img src="img/coop-tat-throne.webp" alt="Tat's goblin in a marble hall, hooded and smoking with pale fire, standing over the gold and green scaled body of a very large, very dead serpent" width="1160" height="1387" loading="lazy" decoding="async"><figcaption>Tatimus again. The big scaly thing on the floor lost.</figcaption></figure>
+      </div>
+    </article>
+    <article class="dos flip" id="quijibo">
+      <span class="stampd pend">Intel pending</span>
+      <div class="dpic sig" role="img" aria-label="No portrait on file yet"><span class="q" aria-hidden="true">Q</span></div>
+      <div class="dbody">
+        <p class="dtag">File 04 · HIGEQuijibo · The paladin</p>
+        <h3>Quijibo</h3>
+        <p class="dcls">Duelist · Master at Arms</p>
+        <p class="dline">A man at arms going full martial paladin. Third Master at Arms in the crew, and the one that plays like he took an oath. Coming up through the atlas now.</p>
+        <div class="dstats"><div><b>Coming up</b><i>State</i></div><div class="unk"><b>?</b><i>Level</i></div><div class="unk"><b>?</b><i>Life</i></div></div>
+        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>A second body on the front line, maybe. Sheet decides.</li><li>Paladin energy. Every party needs one guy who believes.</li></ul></div><div class="need"><h4>Still need</h4><ul><li>PoB export</li><li>Character sheet</li><li>What kills them</li><li>A screenshot</li><li>Level</li></ul></div></div>
+        
+      </div>
+    </article>
+    <article class="dos " id="grim">
+      <span class="stampd pend">Intel pending</span>
+      <div class="dpic sig" role="img" aria-label="No portrait on file yet"><span class="q" aria-hidden="true">G</span></div>
+      <div class="dbody">
+        <p class="dtag">File 05 · grimwolf36 · The knight</p>
+        <h3>Grim</h3>
+        <p class="dcls">Knight, with a squire</p>
+        <p class="dline">A KNIGHT with a dutiful squire. Two bodies for the price of one party slot. Knight was 4% of the ladder on 21 Dec, split between Eviscerate and Squire.</p>
+        <div class="dstats"><div><b>+1 squire</b><i>Party size</i></div><div class="unk"><b>?</b><i>Level</i></div><div class="unk"><b>?</b><i>Life</i></div></div>
+        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>The squire. More things between the boss and Tat.</li><li>The only actual knight on a page full of guys calling themselves knights.</li></ul></div><div class="need"><h4>Still need</h4><ul><li>PoB export</li><li>Character sheet</li><li>What kills them</li><li>A screenshot</li><li>Level</li></ul></div></div>
+        
+      </div>
+    </article>
+    <article class="dos flip" id="capin">
+      <span class="stampd pend">Intel pending</span>
+      <div class="dpic sig" role="img" aria-label="No portrait on file yet"><span class="q" aria-hidden="true">C</span></div>
+      <div class="dbody">
+        <p class="dtag">File 06 · higecapin · The maces</p>
+        <h3>CapinCrunch</h3>
+        <p class="dcls">Titan</p>
+        <p class="dline">Dual-wielding maces on a Titan. Newest file in the drawer. If it works the way two maces should work, things get flat.</p>
+        <div class="dstats"><div><b>2 maces</b><i>Weapons</i></div><div class="unk"><b>?</b><i>Level</i></div><div class="unk"><b>?</b><i>Life</i></div></div>
+        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>Slams, presumably. Soot's Shield Walls shatter to Slams. Worth a test.</li></ul></div><div class="need"><h4>Still need</h4><ul><li>PoB export</li><li>Character sheet</li><li>What kills them</li><li>A screenshot</li><li>Level</li></ul></div></div>
+        
+      </div>
+    </article>
+    <h3 class="arch">On the bench: they play PoE2, builds not on file yet</h3>
+    <ul class="bench">
+      <li><b>Higgins</b><span>Build unknown. In or out?</span></li>
+      <li><b>Talz</b><span>Build unknown. In or out?</span></li>
+      <li><b>Guac</b><span>Build unknown. In or out?</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band l" aria-labelledby="b1">
+  <img data-plx="0.22" src="img/coop-kody-chunks.webp" alt="Kody's duelist standing in a field of red crystalline chunks and blood on cobblestones" width="1360" height="963" loading="lazy" decoding="async" style="object-position:50% 40%">
+  <div class="cap"><h2 class="shout" id="b1">Chunks</h2><p>What a pack looks like after Kody. Now add five more players to the screen.</p></div>
+</section>
+
+<section class="chap" aria-labelledby="c3">
+  <div class="wrap">
+    <header class="chead"><span class="num" aria-hidden="true">III</span><h2 class="chh" id="c3">The comp, on paper</h2>
+      <p class="lede">One guy in front, two proven damage builds, three slots we have not figured out.</p></header>
+    <div class="tbl"><table class="src">
+      <thead><tr><th>Slot</th><th>Who</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td><b>Front line</b>: eat the hits, debuff, cull</td><td>Soot</td><td>Ready</td></tr>
+        <tr><td><b>Map damage</b>: packs stop existing</td><td>Kody</td><td>Ready, 96+</td></tr>
+        <tr><td><b>Boss damage</b>: traps down before the pull</td><td>Tat</td><td>Ready</td></tr>
+        <tr class="unk"><td><b>Second front or off-damage</b></td><td>Quijibo, Grim and squire, CapinCrunch</td><td>Needs sheets</td></tr>
+      </tbody>
+    </table></div>
+    
+<figure class="form">
+  <svg viewBox="0 0 900 560" role="img" aria-label="Formation sketch: the boss at the top standing in Blood Ground, Soot directly in front of it behind a Shield Wall, Kody on the left flank, Tat at the back with traps laid under the boss, and Quijibo, Grim with his squire, and CapinCrunch in slots still to be decided">
+    <ellipse class="bg" cx="450" cy="128" rx="150" ry="62" fill="#7d0f18" opacity=".55"/>
+    <circle cx="450" cy="108" r="50" fill="#14090d" stroke="#e0323a" stroke-width="4"/>
+    <text class="fl" x="450" y="114" text-anchor="middle" style="fill:#e0323a">BOSS</text>
+    <g class="trap" fill="#d2a84c"><path d="M388 150l9 9-9 9-9-9z"/><path d="M450 172l9 9-9 9-9-9z"/><path d="M512 150l9 9-9 9-9-9z"/></g>
+    <path d="M340 228Q450 196 560 228" fill="none" stroke="#d2a84c" stroke-width="7" stroke-linecap="round"/>
+    <text class="fs" x="574" y="222">Shield Wall</text>
+    <path class="aggro" d="M450 160V236" stroke="#e0323a" stroke-width="3" fill="none"/>
+    <path d="M450 244c-26 0-34 8-34 8v30c0 22 34 38 34 38s34-16 34-38v-30s-8-8-34-8z" fill="#3c060b" stroke="#d2a84c" stroke-width="4"/>
+    <text class="fl" x="450" y="350" text-anchor="middle">SOOT</text><text class="fs" x="450" y="370" text-anchor="middle">Front. Does not move.</text>
+    <circle cx="196" cy="230" r="30" fill="#14090d" stroke="#c41e28" stroke-width="4"/><path d="M180 246l32-32M212 246l-32-32" stroke="#ece5d5" stroke-width="4" stroke-linecap="round"/>
+    <text class="fl" x="196" y="290" text-anchor="middle">KODY</text><text class="fs" x="196" y="310" text-anchor="middle">Flank. Chunks.</text>
+    <circle cx="450" cy="452" r="30" fill="#14090d" stroke="#94a63f" stroke-width="4"/><path d="M450 436l14 16-14 16-14-16z" fill="#d2a84c"/>
+    <text class="fl" x="450" y="512" text-anchor="middle">TAT</text><text class="fs" x="450" y="532" text-anchor="middle">Back. Traps under the boss.</text>
+    <g fill="none" stroke="#49525f" stroke-width="3" stroke-dasharray="6 6"><circle cx="716" cy="230" r="30"/><circle cx="196" cy="430" r="30"/><circle cx="254" cy="448" r="14"/><circle cx="704" cy="430" r="30"/></g>
+    <g style="fill:#8b8778"><text class="fl" x="716" y="238" text-anchor="middle" style="fill:#8b8778">?</text><text class="fl" x="196" y="438" text-anchor="middle" style="fill:#8b8778">?</text><text class="fl" x="704" y="438" text-anchor="middle" style="fill:#8b8778">?</text></g>
+    <text class="fl" x="716" y="290" text-anchor="middle">QUIJIBO</text><text class="fs" x="716" y="310" text-anchor="middle">Slot TBD</text>
+    <text class="fl" x="206" y="496" text-anchor="middle">GRIM + SQUIRE</text><text class="fs" x="206" y="516" text-anchor="middle">Slot TBD</text>
+    <text class="fl" x="704" y="496" text-anchor="middle">CAPINCRUNCH</text><text class="fs" x="704" y="516" text-anchor="middle">Slot TBD</text>
+  </svg>
+  <figcaption>The comp on paper. Dashed circles are guesses until the sheets come in. The dashed red line is the whole question: there is no taunt on Soot's bar.</figcaption>
+</figure>
+  </div>
+</section>
+
+<section class="chap" aria-labelledby="c4">
+  <div class="wrap">
+    <header class="chead"><span class="num" aria-hidden="true">IV</span><h2 class="chh" id="c4">Does co-op pay?</h2>
+      <p class="lede">More loot on the floor, fatter mobs, and one rule that decides who should get the kill.</p></header>
+    <div class="big3">
+      <div><b>+11%</b><h3>Loot per extra player</h3><p>About 11% more displayed loot for each body you add to the map.</p></div>
+      <div><b>+50%</b><h3>Mob Life per player</h3><p>Normal monsters. Uniques and bosses take +100% per player, so fights run long.</p></div>
+      <div><b>1</b><h3>Rarity that counts</h3><p>Only the killer's item rarity applies to the drop. Last hits are a loot decision.</p></div>
+    </div>
+    <div class="short">
+      <p><b>The profit plan, v0.</b> Whoever has the most rarity takes the last hit. Soot runs 61% and carries a cull that works in co-op, so the tank might also be the loot goblin. The actual goblin is on traps.</p>
+      <p>Longer boss fights are the tank's whole pitch: if bosses have party-scaled Life, somebody has to stand there for all of it. Whether Block and recoup hold that long is test number two.</p>
+    </div>
+    <div class="tbl" style="margin-top:22px"><table class="src">
+      <thead><tr><th>Fact</th><th>Where it stands</th></tr></thead>
+      <tbody>
+        <tr><td>Each extra player adds about 11% displayed loot</td><td>Researched 24 Dec</td></tr>
+        <tr><td>Monster Life: +50% per player on normal monsters, +100% on uniques</td><td>Researched 24 Dec</td></tr>
+        <tr><td>Only the killer's item rarity counts</td><td>Researched 24 Dec</td></tr>
+        <tr><td>Amanamu's Tithe cull works in a party</td><td>Soot confirmed in game</td></tr>
+        <tr class="unk"><td>Everything in the dashed boxes below</td><td>Untested</td></tr>
+      </tbody>
+    </table></div>
+    <ul class="unv">
+      <li><b>Untested</b>Does Blood Fever work on pinnacle bosses?</li>
+      <li><b>Untested</b>Does Soot's Blood Ground buff everyone else's hits, or just his?</li>
+      <li><b>Untested</b>Does the tank actually hold a boss's attention with no taunt?</li>
+      <li><b>Untested</b>Do Block and recoup hold up when the boss has party-scaled Life?</li>
+    </ul>
+  </div>
+</section>
+
+<section class="chap" aria-labelledby="c5">
+  <div class="wrap">
+    <header class="chead"><span class="num" aria-hidden="true">V</span><h2 class="chh" id="c5">Session one</h2>
+      <p class="lede">Five things to do the first night. Then we write down what actually happened, deaths included.</p></header>
+    <ol class="nextg">
+      <li><div><b>One juiced T15 as a group</b><span>Note who dies, to what, and whether Soot standing in front changed anything.</span></div><i>Map</i></li>
+      <li><div><b>Same boss tier, twice</b><span>Once with Soot on Conviction, once on Consideration for the 50% Block cap. Compare how it felt, not just the kill time.</span></div><i>Boss</i></li>
+      <li><div><b>Pick the last-hitter</b><span>Rarity only counts for the killer. Decide who that is before the loot drops, not after.</span></div><i>Loot</i></li>
+      <li><div><b>Screenshot and PoB from everyone</b><span>That is what fills in the question marks above.</span></div><i>Intel</i></li>
+      <li><div><b>One-line verdict from each player</b><span>In their words. Goes straight on the page.</span></div><i>Quotes</i></li>
+    </ol>
+  </div>
+</section>
+
+<section class="chap" aria-labelledby="c6">
+  <div class="wrap">
+    <header class="chead"><span class="num" aria-hidden="true">VI</span><h2 class="chh" id="c6">The hunt for Silas</h2>
+      <p class="lede">The reason a vampire lord wants a party in the first place.</p></header>
+    <div class="targets">
+      <div class="tgt down"><img src="img/sootsknecht-target-sevira.webp" alt="Concept art of Sevira: a pale, hooded vampire with a horned iron crown, blood down her chin and throat, and vast red bat wings" width="680" height="238" loading="lazy" decoding="async">
+        <span class="stamp">Dead</span><div><h3>Sevira</h3><p>League boss. All Physical, two phases, flees at 15%. Soot killed her solo on the shield build.</p></div></div>
+      <div class="tgt next"><span class="q" aria-hidden="true">?</span><span class="stamp">Next</span><div><h3>Silas</h3><p>Her master. Nobody has found where he is. Open target for the whole crew.</p></div></div>
+    </div>
+    <ul class="mlog">
+      <li><b>DONE</b><span>Sevira down. Three castles, three Signets, the Sanguar Sanctuary.</span></li>
+      <li class="todo"><b>OPEN</b><span>The Faction War: 100+ castles after Sevira, going by one guide. Group content if we want it.</span></li>
+      <li class="todo"><b>OPEN</b><span>Pinnacle bosses as a party.</span></li>
+      <li class="todo"><b>OPEN</b><span>Find Silas.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="chap" aria-labelledby="c7">
+  <div class="wrap">
+    <header class="chead"><span class="num" aria-hidden="true">VII</span><h2 class="chh" id="c7">More to come</h2></header>
+    <div class="soon"><b>This is v1. The fight has not started.</b><span>Landing on this page as the crew plays:</span>
+      <ul>
+        <li>Session one, told straight: what happened, who died, to what.</li>
+        <li>Full sheets and PoBs for Kody, Tat, Quijibo, Grim and CapinCrunch.</li>
+        <li>Portraits for the three empty frames.</li>
+        <li>The whole party in one pixel-art fight, and a 4K party board for Discord.</li>
+        <li>The honest answer: does a tank matter in PoE2?</li>
+        <li>The loot ledger, and who got to be last-hitter.</li>
+      </ul>
+    </div>
+    <blockquote class="vc"><p>"A lord does not farm alone. He holds the door and lets his court feed."</p><footer>Soot von Carstein</footer></blockquote>
+    <p class="fine">Soot von Carstein is Soot's RP for this character. The von Carstein name belongs to Games Workshop's Warhammer; the lines on this page are ours, not quotes. Path of Exile 2 and the Sevira concept art belong to Grinding Gear Games. Ladder shares are softcore trade, 21 Dec 2026. Co-op numbers were researched 24 and 25 Dec and get re-checked in game.</p>
+  </div>
+</section>
+</main>
+
+<footer style="margin-top:clamp(60px,8vw,120px)">
+  <div class="wrap">
+    <img src="img/hige-seal-168.webp" alt="HIGE crest" width="320" height="320" loading="lazy">
+    <p class="mono">Guild tag &lt;Hige&gt; · Est. 1995</p>
+    <p>© 2026 HIGE.GG · Sharing 30+ years of fun gaming with the world</p>
+    <p class="mono">Path of Exile 2 © Grinding Gear Games · Screenshots are our own</p>
+    <p class="mono">Party of six. Zero taunts. Good luck, everybody.</p>
+    <p class="mono"><a href="/">Home</a> · <a href="sootsknecht.html">Sootsknecht</a> · <a href="watch.html">Multi-Stream</a> · <a href="archive/2026-09.html">Archive</a></p>
+  </div>
+</footer>
+<script>
+(function(){try{
+  var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(rm||!('IntersectionObserver' in window)){document.documentElement.className='';return;}
+  var pl=[].slice.call(document.querySelectorAll('[data-plx]')),gore=document.getElementById('gore'),queued=false;
+  function upd(){queued=false;var vh=window.innerHeight,dh=document.documentElement.scrollHeight-vh;
+    if(gore)gore.style.transform='scaleX('+(dh>0?Math.min(1,window.pageYOffset/dh):0).toFixed(4)+')';
+    for(var i=0;i<pl.length;i++){var el=pl[i],r=el.parentNode.getBoundingClientRect();if(r.bottom<-300||r.top>vh+300)continue;var c=(r.top+r.height/2-vh/2)/vh;el.style.transform='translate3d(0,'+(-c*parseFloat(el.getAttribute('data-plx'))*r.height*.5).toFixed(1)+'px,0)';}}
+  window.addEventListener('scroll',function(){if(!queued){queued=true;requestAnimationFrame(upd);}},{passive:true});
+  window.addEventListener('resize',upd);upd();
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);e.target.classList.add('in');});},{threshold:.12});
+  [].forEach.call(document.querySelectorAll('.band,.tgt.down,.dos'),function(n){io.observe(n);});
+}catch(e){document.documentElement.className='';}})();
+</script>
+
+</body>
+</html>
