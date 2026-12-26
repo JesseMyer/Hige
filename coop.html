@@ -16,7 +16,7 @@
 <meta property="og:title" content="Chasing Co-Op in Path of Exile 2">
 <meta property="og:description" content="Eight HIGE exiles, six party slots. The crew dossiers, the co-op loot math, the synergy lab and the quest board.">
 <meta property="og:url" content="https://hige.gg/coop">
-<meta property="og:image" content="https://hige.gg/img/coop-og.jpg?v=4">
+<meta property="og:image" content="https://hige.gg/img/coop-og.jpg?v=5">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Chasing Co-Op in Path of Exile 2, over Path of Exile 2 art of three travellers on a rampart above a fog-bound city">
@@ -25,12 +25,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Chasing Co-Op in Path of Exile 2">
 <meta name="twitter:description" content="Eight HIGE exiles, six party slots. The crew dossiers, the co-op loot math, the synergy lab and the quest board.">
-<meta name="twitter:image" content="https://hige.gg/img/coop-og.jpg?v=4">
+<meta name="twitter:image" content="https://hige.gg/img/coop-og.jpg?v=5">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="img/hige-seal.webp" type="image/webp">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"Chasing Co-Op in Path of Exile 2","description":"The HIGE crew file for PoE2 1.0 endgame: eight exiles, one six-slot party. A samurai, a goblin trapper, a viking Titan, a hedge knight and squire, a paladin, a vampire, a witch and a djinn sorc. Dossiers, the co-op loot math, a synergy lab and the quest board.","image":["https://hige.gg/img/coop-og.jpg?v=4"],"datePublished":"2026-12-26","dateModified":"2026-12-26T12:30:00-05:00","author":{"@type":"Organization","name":"HIGE","url":"https://hige.gg/"},"publisher":{"@type":"Organization","name":"HIGE","logo":{"@type":"ImageObject","url":"https://hige.gg/icon-512.png"}},"mainEntityOfPage":"https://hige.gg/coop","about":"Path of Exile 2"}
+{"@context":"https://schema.org","@type":"Article","headline":"Chasing Co-Op in Path of Exile 2","description":"The HIGE crew file for PoE2 1.0 endgame: eight exiles, one six-slot party. A samurai, a goblin trapper, a viking Titan, a hedge knight and squire, a paladin, a vampire, a witch and a djinn sorc. Dossiers, the co-op loot math, a synergy lab and the quest board.","image":["https://hige.gg/img/coop-og.jpg?v=5"],"datePublished":"2026-12-26","dateModified":"2026-12-26T12:30:00-05:00","author":{"@type":"Organization","name":"HIGE","url":"https://hige.gg/"},"publisher":{"@type":"Organization","name":"HIGE","logo":{"@type":"ImageObject","url":"https://hige.gg/icon-512.png"}},"mainEntityOfPage":"https://hige.gg/coop","about":"Path of Exile 2"}
 </script>
 <link rel="preload" as="font" type="font/woff2" href="fonts/cinzel-decorative-latin-900-normal.woff2" crossorigin>
 <link rel="preload" as="image" href="img/coop-art-town5.webp">
@@ -732,6 +732,74 @@ html{scrollbar-color:#8a6a25 #07090c}
 .wq footer:last-child{margin-bottom:0}
 @media (max-width:900px){.form{overflow-x:auto}.form svg{min-width:660px}.ros b{font-size:clamp(14px,4.1vw,24px)}.ros{grid-template-columns:repeat(2,minmax(0,1fr))}.cmp{grid-template-columns:minmax(0,1fr)}.mnav{top:62px}.co .dos h3{white-space:normal}}
 @media (prefers-reduced-motion:reduce){.hero-art img{transform:none!important}.stk .bar{width:var(--w);transition:none}}
+/* ===== v5: fewer headers, infographics, venn ===== */
+.co .chead .num{display:none}
+.co .chead{margin-bottom:clamp(18px,2.6vw,34px)}
+.co h2.chh{font-size:clamp(30px,4.6vw,72px)}
+.co .hero{min-height:min(78svh,820px)}
+.co .hero-txt{padding-top:clamp(90px,12vw,160px)}
+.hmeta{font:400 11px/1.6 'Share Tech Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--ash);margin:0}
+.co .band{height:clamp(150px,20vw,320px)}
+.co .band:after{background:linear-gradient(180deg,#07090c 0,transparent 30%,transparent 70%,#07090c 100%)!important}
+.fig{margin:clamp(26px,4vw,56px) 0 0;border:1px solid #2a3340;background:radial-gradient(ellipse at 50% 0,#151c24,#090c10 75%);padding:clamp(12px,2vw,26px)}
+.fig>h3{font:900 clamp(20px,2.6vw,36px)/1.1 Cinzel,serif;color:var(--bone);margin:0 0 4px}
+.fig>h3 em{font:400 10.5px/1 'Share Tech Mono',monospace;font-style:normal;letter-spacing:.18em;text-transform:uppercase;color:#07090c;background:var(--ember);padding:4px 6px;margin-left:10px;vertical-align:middle}
+.fig>p.s{font-size:16.5px;color:var(--ash);margin:0 0 10px;max-width:80ch}
+.venn svg{display:block;width:100%;height:auto}
+.venn text{font-family:Cinzel,serif;fill:var(--bone)}
+.venn .ring{mix-blend-mode:screen}
+.venn .zl{font:900 22px Cinzel,serif;letter-spacing:.14em}
+.venn .zn{font:400 12.5px 'Share Tech Mono',monospace;letter-spacing:.1em;fill:#c9c2b0;text-transform:uppercase}
+.venn .bn{font:900 15px Cinzel,serif;fill:#07090c;pointer-events:none}
+.venn a .bb{transition:transform .25s;transform-box:fill-box;transform-origin:50% 50%}
+.venn a:hover .bb{transform:scale(1.12)}
+.venn .fl{animation:vfl 6s ease-in-out infinite alternate}.venn .fl.b{animation-duration:7.5s;animation-direction:alternate-reverse}
+@keyframes vfl{from{transform:translateY(-5px)}to{transform:translateY(5px)}}
+.chain{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin:12px 0 18px}
+.chain div{flex:1 1 150px;border:1px solid #2a3340;border-top:3px solid #3fc1b0;background:#0c1015;padding:10px 12px}
+.chain b{display:block;font:900 clamp(22px,2.6vw,34px)/1 Cinzel,serif;color:var(--gild-lit)}
+.chain span{display:block;margin-top:6px;font:400 10.5px/1.35 'Share Tech Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--ash)}
+.chain div.eq2{border-top-color:var(--gild);background:linear-gradient(180deg,#2a2212,#12100a)}.chain div.eq2 b{font-size:clamp(30px,3.8vw,50px);color:#fff3c4}
+.rng{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:8px 18px;align-items:center}
+.rng .k{font-size:16.5px;line-height:1.25;color:var(--bone)}.rng .k small{display:block;font:400 10.5px/1.4 'Share Tech Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--ash)}
+.rng .t{position:relative;height:34px;background:repeating-linear-gradient(90deg,#141a21 0 calc(20% - 1px),#2a3340 calc(20% - 1px) 20%)}
+.rng .t i{position:absolute;top:9px;height:16px;background:linear-gradient(90deg,#3fc1b0,#f0d79a);opacity:.85}
+.rng .t b{position:absolute;top:2px;width:30px;height:30px;margin-left:-15px;border-radius:50%;background:#fff3c4;border:3px solid #07090c;box-shadow:0 0 14px rgba(240,215,154,.8)}
+.rng .t em{position:absolute;top:-17px;font:900 14px/1 Cinzel,serif;font-style:normal;color:var(--gild-lit);transform:translateX(-50%);white-space:nowrap}
+.rng .t.sv i{background:linear-gradient(90deg,#6f9ab0,#a9c98a)}
+.rng .ax{grid-column:2;display:flex;justify-content:space-between;font:400 10px/1 'Share Tech Mono',monospace;letter-spacing:.1em;color:var(--ash)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 0}
+.facts div{border-left:3px solid var(--gild);background:#0c1015;padding:10px 14px;font-size:16px;line-height:1.35}
+.facts b{display:block;font:900 clamp(22px,2.6vw,34px)/1.05 Cinzel,serif;color:var(--gild-lit);margin-bottom:4px}
+.seesaw svg{display:block;width:100%;height:auto}.seesaw text{font-family:'Share Tech Mono',monospace;fill:#8b8778;font-size:13px}
+.seesaw .v{font:900 17px Cinzel,serif;fill:#ece5d5}.seesaw .sq{font:900 13px Cinzel,serif;fill:#07090c;letter-spacing:.14em}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:clamp(16px,2.4vw,28px) 0 0;padding:0;list-style:none}
+.tiles li{margin:0;border:1px solid #2a3340;background:linear-gradient(180deg,#141a21,#0c1015);padding:14px 14px 12px;text-align:left}
+.tiles svg{width:38px;height:38px;display:block;margin-bottom:8px;stroke:#a9c98a;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.tiles b{display:block;font:900 clamp(15px,1.5vw,19px)/1.15 Cinzel,serif;color:var(--bone)}
+.tiles span{display:block;margin-top:4px;font-size:15px;line-height:1.3;color:var(--ash)}
+.tiles.warn svg{stroke:var(--ember)}.tiles.warn li{border-top:2px solid var(--ember)}
+.tl10{display:flex;gap:0;margin:clamp(16px,2.4vw,28px) 0 0;padding:14px 0 4px;overflow-x:auto;list-style:none;border-top:2px solid #3fc1b0;scrollbar-width:thin}
+.tl10 li{flex:1 0 150px;margin:0;padding:10px 14px 8px 0;position:relative;font-size:15px;line-height:1.3;color:var(--parch)}
+.tl10 li:before{content:"";position:absolute;left:0;top:-21px;width:12px;height:12px;border-radius:50%;background:#3fc1b0;box-shadow:0 0 10px #3fc1b0}
+.tl10 b{display:block;font:400 11px/1 'Share Tech Mono',monospace;letter-spacing:.16em;color:#3fc1b0;margin-bottom:5px}
+.lbl{font:400 11px/1 'Share Tech Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:var(--gild);margin:clamp(22px,3vw,38px) 0 0}
+.bwall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0 0;padding:0;list-style:none}
+.bwall li{position:relative;margin:0;border:1px solid #3a2a12;background:radial-gradient(ellipse at 50% 0,#2a1a12,#0d0a07 80%);padding:14px 12px 12px;text-align:center;overflow:hidden}
+.bwall svg{width:44px;height:44px;margin:0 auto 6px;display:block;fill:none;stroke:#e0912b;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.bwall b{display:block;font:900 clamp(14px,1.5vw,19px)/1.1 Cinzel,serif;color:var(--bone)}
+.bwall span{display:block;margin-top:4px;font:400 10px/1.3 'Share Tech Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#b9a57e}
+.bwall i{display:inline-block;margin-top:8px;font:400 9.5px/1 'Share Tech Mono',monospace;font-style:normal;letter-spacing:.14em;text-transform:uppercase;padding:4px 6px;border:1px solid #5b4320;color:#b9a57e}
+.bwall i.s{border-color:#a9c98a;color:#a9c98a}
+.bwall li.fin{border-color:#e0323a}.bwall li.fin svg{stroke:#e0323a}
+.egg{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 clamp(20px,3vw,36px);padding:0;list-style:none}
+.egg li{margin:0;border:1px solid #5b4320;background:rgba(42,32,20,.5);padding:8px 12px;font-size:15.5px}.egg b{color:var(--gild-lit)}
+.keyn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.keyn div{border:1px solid #1f4a44;background:rgba(0,0,0,.45);padding:12px 14px}
+.keyn b{display:block;font:900 clamp(24px,3vw,40px)/1 Cinzel,serif;color:#ffd166}.keyn b small{font-size:.5em;color:#ff8a7a;margin-left:8px}
+.keyn span{display:block;margin-top:6px;font:400 11px/1.4 'Share Tech Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#8fbdb5}
+@media (max-width:900px){.tiles,.bwall{grid-template-columns:repeat(2,minmax(0,1fr))}.facts{grid-template-columns:minmax(0,1fr)}.rng{grid-template-columns:minmax(0,1fr)}.rng .ax{grid-column:1}.rng .t{margin-top:16px}.venn{overflow-x:auto}.venn svg{min-width:600px}.venn figcaption:before{content:'Swipe sideways for the full diagram. ';color:var(--gild-lit)}.seesaw{overflow-x:auto}.seesaw svg{min-width:620px}}
+@media (prefers-reduced-motion:reduce){.venn .fl{animation:none}}
 </style>
 </head>
 <body class="co">
@@ -753,158 +821,277 @@ html{scrollbar-color:#8a6a25 #07090c}
 </header>
 
 <nav class="mnav" aria-label="On this page"><div>
-  <a href="#c1">The party</a><a href="#c4">Why co-op</a><a href="#c5">Synergy lab</a><a href="#c6">Quest board</a><a href="#c2">Dossiers</a><a href="#c7">Session one</a><a href="#c8">Next</a>
+  <a href="#c1">The party</a><a href="#c4">Why co-op</a><a href="#c6">Quests and bosses</a><a href="#c2">Dossiers</a><a href="#c7">Session one</a><a href="#c5">The model</a><a href="#c8">Next</a>
 </div></nav>
 <div id="gore" aria-hidden="true"></div>
 <main>
 <header class="hero">
   <div class="hero-art" aria-hidden="true"><img data-plx="0.12" src="img/coop-art-town5.webp" alt="" width="1920" height="1080" fetchpriority="high" decoding="async"></div>
-  <div class="motes" aria-hidden="true"><i style="left:6%;animation-duration:9s"></i><i style="left:19%;animation-duration:13s;animation-delay:2s"></i><i style="left:33%;animation-duration:11s;animation-delay:5s"></i><i style="left:47%;animation-duration:15s;animation-delay:1s"></i><i style="left:61%;animation-duration:10s;animation-delay:6s"></i><i style="left:74%;animation-duration:14s;animation-delay:3s"></i><i style="left:88%;animation-duration:12s;animation-delay:7s"></i></div>
   <div class="hero-txt wrap">
-    <p class="draft">Draft v4 · More to come</p>
-    <p class="kick">PoE2 1.0, Conquerors of Wraeclast. The HIGE crew file.</p>
     <h1 class="mega co">Chasing <span style="white-space:nowrap">Co&#8209;Op</span></h1>
-    <p class="alias">in Path of Exile 2</p>
-    <p class="deck">Eight exiles who all solo farm. Six party slots. A samurai, a goblin, a viking, a hedge knight, a paladin, a vampire, a witch and a djinn caller walk into a dungeon. The quest: win the war, find Silas, get phat loots.</p>
-    <p class="by">A HIGE crew file. Posted 26 Dec 2026. Session one has not happened yet.</p>
+    <p class="deck">Eight HIGE exiles in Path of Exile 2, running squads of three or four. One quest: win the war, find Silas, get phat loots.</p>
+    <p class="hmeta">HIGE crew file · v5 · 26 Dec 2026 · session one pending</p>
   </div>
 </header>
 
 <section class="chap" aria-labelledby="c1">
   <div class="wrap">
-    <header class="chead"><span class="num" aria-hidden="true">I</span><h2 class="chh" id="c1">The party</h2>
-      <p class="lede">Eight builds that work alone. The short version is here; every exile gets a full file further down.</p></header>
-    <ul class="ros"><li><a href="#capin" style="--c:#7fb8d4"><img src="img/coop-capin.webp" alt="" loading="lazy" decoding="async" style="object-position:52% 30%"><div><b>CapinCrunch</b><i>Titan · The Viking</i><span>Big mace. Slams and stuns.</span></div></a></li><li><a href="#grim" style="--c:#6f9ab0"><img src="img/coop-art-plaza.webp" alt="" loading="lazy" decoding="async" style="object-position:58% 40%"><div><b>Grim</b><i>Knight · The Hedge Knight</i><span>Second front line, plus a squire.</span></div></a></li><li><a href="#guac" style="--c:#3fc1b0"><img src="img/coop-art-dread.webp" alt="" loading="lazy" decoding="async" style="object-position:60% 40%"><div><b>Guac</b><i>Sorceress · The Djinn Caller</i><span>Three djinn do the work.</span></div></a></li><li><a href="#kody" style="--c:#d7263d"><img src="img/coop-kody-chunks.webp" alt="" loading="lazy" decoding="async" style="object-position:40% 30%"><div><b>Kody</b><i>Master at Arms · The Samurai</i><span>Meta Eviscerate. Map deleter.</span></div></a></li><li><a href="#quijibo" style="--c:#e9c46a"><img src="img/coop-quij.webp" alt="" loading="lazy" decoding="async" style="object-position:72% 30%"><div><b>Quijibo</b><i>Master at Arms · The Paladin</i><span>Two blades, homebrew, faith.</span></div></a></li><li><a href="#soot" style="--c:#c41e28"><img src="img/sootsknecht-shield-hero-700.webp" alt="" loading="lazy" decoding="async" style="object-position:60% 14%"><div><b>Soot</b><i>Master at Arms · The Vampire</i><span>Shield wall. Armour break and pin.</span></div></a></li><li><a href="#talz" style="--c:#a06cd5"><img src="img/coop-art-deshar.webp" alt="" loading="lazy" decoding="async" style="object-position:50% 20%"><div><b>Talz</b><i>Witch · Unascended</i><span>Level 90 on raw base class.</span></div></a></li><li><a href="#tat" style="--c:#94a63f"><img src="img/coop-tat-portrait.webp" alt="" loading="lazy" decoding="async" style="object-position:50% 10%"><div><b>Tat</b><i>Infiltrator · The Goblin</i><span>Meta traps. Boss deleter.</span></div></a></li></ul>
-    <div class="cmp">
-      <div>
-        <h3>Why this comp gets exponential</h3>
-        <p>Solo, every build has to bring its own damage, its own control and its own survival. In a party each build only has to be great at one thing, and the layers <b>multiply</b> instead of adding.</p>
-        <p>A frozen boss takes full damage from six people. Armour break makes every physical hit bigger. A front line keeps the back line casting. Stack four layers at +30% each and the party is not 120% stronger. It is 1.3 x 1.3 x 1.3 x 1.3 = <b>2.86x</b>.</p>
-        <p>Each new layer multiplies everything under it. That is the whole case for building a comp instead of six soloists, and <a href="#c5">the lab</a> has the math.</p>
-      </div>
-      <div class="stk" role="img" aria-label="Stacked multipliers: control 1.3x, plus debuffs 1.69x, plus a front line 2.2x, plus carry and buffs 2.86x. Break-even for a six-stack is 2.32x on maps and 3.97x on bosses.">
-        <div class="row"><div class="lb"><span>Control: Tat freezes, Capin stuns</span><b>1.30x</b></div><div class="bar" style="--w:31%"></div></div>
-        <div class="row"><div class="lb"><span>+ Debuffs: Soot breaks armour and pins</span><b>1.69x</b></div><div class="bar" style="--w:40.2%"></div></div>
-        <div class="row"><div class="lb"><span>+ Front line: Grim, squire, Soot, Capin</span><b>2.20x</b></div><div class="bar" style="--w:52.3%"></div></div>
-        <div class="row"><div class="lb"><span>+ Carry and buffs: Kody, Quijibo, djinn, Talz</span><b>2.86x</b></div><div class="bar" style="--w:68%"></div></div>
-        <div class="mk" style="left:calc(18px + (100% - 36px)*.552)"><span>Maps 2.32x</span></div>
-        <div class="mk b" style="left:calc(18px + (100% - 36px)*.945)"><span>Bosses 3.97x</span></div>
-      </div>
-    </div>
-    <p class="note" style="margin-top:14px">The +30% per layer is an illustration, not a measurement. Dashed lines are what a six-stack needs to beat solo loot per head. Bosses need about +41% per layer.</p>
-    <h3 class="arch" style="margin-top:clamp(30px,4vw,50px)">Formation: three rows, six slots, two on rotation</h3>
-    
-<figure class="form">
-  <svg viewBox="0 0 900 600" role="img" aria-label="Formation sketch in three rows under a boss: front line Grim with his squire, Soot and CapinCrunch; melee damage Kody and Quijibo; back line Tat, Guac with three djinn, and Talz. Six fight, two rotate.">
-    <ellipse class="bg" cx="450" cy="100" rx="150" ry="52" fill="#7d0f18" opacity=".55"/>
-    <circle cx="450" cy="84" r="46" fill="#14090d" stroke="#e0323a" stroke-width="4"/>
-    <text class="fl" x="450" y="90" text-anchor="middle" style="fill:#e0323a">BOSS</text>
-    <g class="trap" fill="#d2a84c"><path d="M392 124l9 9-9 9-9-9z"/><path d="M450 142l9 9-9 9-9-9z"/><path d="M508 124l9 9-9 9-9-9z"/></g>
-    <path class="aggro" d="M450 134V196" stroke="#e0323a" stroke-width="3" fill="none"/>
-    <text class="fs" x="30" y="232">Front line</text><text class="fs" x="30" y="382">Melee</text><text class="fs" x="30" y="512">Back line</text>
-    <g fill="none" stroke="#49525f" stroke-dasharray="2 10"><path d="M30 290H870M30 430H870"/></g>
-    <circle cx="250" cy="226" r="28" fill="#131c24" stroke="#6f9ab0" stroke-width="4"/><circle cx="296" cy="244" r="12" fill="#131c24" stroke="#d2a84c" stroke-width="3"/>
-    <text class="fl" x="258" y="278" text-anchor="middle">GRIM + SQUIRE</text>
-    <path d="M450 198c-22 0-28 7-28 7v24c0 18 28 32 28 32s28-14 28-32v-24s-6-7-28-7z" fill="#3c060b" stroke="#c41e28" stroke-width="4"/>
-    <text class="fl" x="450" y="282" text-anchor="middle">SOOT</text>
-    <circle cx="650" cy="226" r="28" fill="#14202a" stroke="#7fb8d4" stroke-width="4"/><path d="M650 208v36M638 214h24" stroke="#c9d3da" stroke-width="6" stroke-linecap="round"/>
-    <text class="fl" x="650" y="278" text-anchor="middle">CAPINCRUNCH</text>
-    <circle cx="340" cy="356" r="28" fill="#14090d" stroke="#d7263d" stroke-width="4"/><path d="M326 370l28-28M354 370l-28-28" stroke="#ece5d5" stroke-width="4" stroke-linecap="round"/>
-    <text class="fl" x="340" y="408" text-anchor="middle">KODY</text>
-    <circle cx="560" cy="356" r="28" fill="#1b1608" stroke="#e9c46a" stroke-width="4"/><path d="M560 340v32M549 350h22" stroke="#fff3c4" stroke-width="4" stroke-linecap="round"/>
-    <text class="fl" x="560" y="408" text-anchor="middle">QUIJIBO</text>
-    <circle cx="250" cy="488" r="28" fill="#14090d" stroke="#94a63f" stroke-width="4"/><path d="M250 474l12 14-12 14-12-14z" fill="#d2a84c"/>
-    <text class="fl" x="250" y="540" text-anchor="middle">TAT</text>
-    <circle cx="450" cy="488" r="28" fill="#0c1f1d" stroke="#3fc1b0" stroke-width="4"/><g fill="#e3b341"><circle cx="496" cy="466" r="6"/><circle cx="506" cy="488" r="6"/><circle cx="496" cy="510" r="6"/></g>
-    <text class="fl" x="450" y="540" text-anchor="middle">GUAC</text>
-    <circle cx="650" cy="488" r="28" fill="#14101c" stroke="#a06cd5" stroke-width="4"/><text class="fl" x="650" y="495" text-anchor="middle" style="fill:#e0c3fc">?</text>
-    <text class="fl" x="650" y="540" text-anchor="middle">TALZ</text>
-    <text class="fs" x="450" y="582" text-anchor="middle">Eight exiles. Six slots. Two rotate each run.</text>
+    <header class="chead"><h2 class="chh" id="c1">The party</h2></header>
+    <ul class="ros"><li><a href="#kody" style="--c:#d7263d"><img src="img/coop-kody-chunks.webp" alt="" loading="lazy" decoding="async" style="object-position:40% 30%"><div><b>Kody</b><i>Master at Arms · The Samurai</i><span>Meta Eviscerate. Map deleter.</span></div></a></li><li><a href="#tat" style="--c:#94a63f"><img src="img/coop-tat-portrait.webp" alt="" loading="lazy" decoding="async" style="object-position:50% 10%"><div><b>Tat</b><i>Infiltrator · The Goblin</i><span>Physical traps, up front in stealth.</span></div></a></li><li><a href="#soot" style="--c:#c41e28"><img src="img/sootsknecht-shield-hero-700.webp" alt="" loading="lazy" decoding="async" style="object-position:60% 14%"><div><b>Soot</b><i>Master at Arms · The Vampire</i><span>Shield wall. Armour break and pin.</span></div></a></li><li><a href="#capin" style="--c:#7fb8d4"><img src="img/coop-capin.webp" alt="" loading="lazy" decoding="async" style="object-position:52% 30%"><div><b>CapinCrunch</b><i>Titan · The Viking</i><span>Two maces. Slams and stuns.</span></div></a></li><li><a href="#grim" style="--c:#6f9ab0"><img src="img/coop-art-plaza.webp" alt="" loading="lazy" decoding="async" style="object-position:58% 40%"><div><b>Grim</b><i>Knight · The Hedge Knight</i><span>All in on the squire.</span></div></a></li><li><a href="#guac" style="--c:#3fc1b0"><img src="img/coop-art-dread.webp" alt="" loading="lazy" decoding="async" style="object-position:60% 40%"><div><b>Guac</b><i>Sorceress · The Djinn Caller</i><span>Three djinn do the work.</span></div></a></li><li><a href="#quijibo" style="--c:#e9c46a"><img src="img/coop-quij.webp" alt="" loading="lazy" decoding="async" style="object-position:72% 30%"><div><b>Quijibo</b><i>Master at Arms · The Paladin</i><span>Two blades, homebrew, faith.</span></div></a></li><li><a href="#talz" style="--c:#a06cd5"><img src="img/coop-art-deshar.webp" alt="" loading="lazy" decoding="async" style="object-position:50% 20%"><div><b>Talz</b><i>Witch · Unascended</i><span>Level 90 on raw base class.</span></div></a></li></ul>
+<figure class="fig venn">
+  <h3>How we help each other</h3>
+  <svg viewBox="0 0 1000 740" role="img" aria-label="Venn diagram of the crew across three jobs. Damage only: Kody and Talz. Damage plus front line and support: Quijibo and Guac. Control plus front line: Soot. All three: Tat and CapinCrunch. Front line only: Grim and his squire. Control only: nobody yet.">
+    <g class="ring"><circle cx="360" cy="290" r="250" fill="#d7263d" opacity=".2" stroke="#d7263d" stroke-width="2"/><circle cx="640" cy="290" r="250" fill="#3fc1b0" opacity=".18" stroke="#3fc1b0" stroke-width="2"/><circle cx="500" cy="500" r="235" fill="#6f9ab0" opacity=".2" stroke="#6f9ab0" stroke-width="2"/></g>
+    <text class="zl" x="150" y="70" style="fill:#ff8a7a">DAMAGE</text>
+    <text class="zl" x="850" y="70" text-anchor="end" style="fill:#6fd3c1">CONTROL + DEBUFF</text>
+    <text class="zl" x="500" y="726" text-anchor="middle" style="fill:#9cc3d6">FRONT LINE + SUPPORT</text>
+    <text class="zn" x="500" y="150" text-anchor="middle">Frozen or stunned boss</text><text class="zn" x="500" y="168" text-anchor="middle">= free hits for all</text>
+    <text class="zn" x="770" y="250" text-anchor="middle">Open slot:</text><text class="zn" x="770" y="268" text-anchor="middle">nobody is pure</text><text class="zn" x="770" y="286" text-anchor="middle">control or curses</text>
+    <text class="zn" x="268" y="500" text-anchor="middle">Melee and</text><text class="zn" x="268" y="518" text-anchor="middle">casters with cover</text>
+    <text class="zn" x="745" y="490" text-anchor="middle">Wall, pin and</text><text class="zn" x="745" y="508" text-anchor="middle">armour break</text>
+    <text class="zn" x="500" y="282" text-anchor="middle" style="fill:#fff3c4">The core</text>
+<a href="#kody"><g class="fl"><g class="bb"><circle cx="232" cy="235" r="50" fill="#d7263d" stroke="#07090c" stroke-width="3"/><text class="bn" x="232" y="240" text-anchor="middle" style="font-size:15px">Kody</text></g></g></a><a href="#talz"><g class="fl b"><g class="bb"><circle cx="250" cy="365" r="34" fill="#a06cd5" stroke="#07090c" stroke-width="3"/><text class="bn" x="250" y="370" text-anchor="middle" style="font-size:13px">Talz</text></g></g></a><a href="#tat"><g class="fl b"><g class="bb"><circle cx="458" cy="340" r="44" fill="#94a63f" stroke="#07090c" stroke-width="3"/><text class="bn" x="458" y="345" text-anchor="middle" style="font-size:15px">Tat</text></g></g></a><a href="#capin"><g class="fl"><g class="bb"><circle cx="545" cy="345" r="42" fill="#7fb8d4" stroke="#07090c" stroke-width="3"/><text class="bn" x="545" y="350" text-anchor="middle" style="font-size:15px">Capin</text></g></g></a><a href="#quijibo"><g class="fl"><g class="bb"><circle cx="372" cy="430" r="38" fill="#e9c46a" stroke="#07090c" stroke-width="3"/><text class="bn" x="372" y="435" text-anchor="middle" style="font-size:13px">Quijibo</text></g></g></a><a href="#guac"><g class="fl b"><g class="bb"><circle cx="432" cy="505" r="34" fill="#3fc1b0" stroke="#07090c" stroke-width="3"/><text class="bn" x="432" y="510" text-anchor="middle" style="font-size:13px">Guac</text></g></g></a><a href="#soot"><g class="fl b"><g class="bb"><circle cx="615" cy="420" r="44" fill="#c41e28" stroke="#07090c" stroke-width="3"/><text class="bn" x="615" y="425" text-anchor="middle" style="font-size:15px">Soot</text></g></g></a><a href="#grim"><g class="fl"><g class="bb"><circle cx="490" cy="628" r="42" fill="#6f9ab0" stroke="#07090c" stroke-width="3"/><text class="bn" x="490" y="633" text-anchor="middle" style="font-size:15px">Grim</text></g></g></a><g class="fl b"><circle cx="548" cy="662" r="17" fill="#d2a84c" stroke="#07090c" stroke-width="3"/></g>
   </svg>
-  <figcaption>The comp on paper. Rows are guesses until sheets come in. The dashed red line is the open question for every front-liner: nobody has a taunt.</figcaption>
+  <figcaption>Bigger bubble, further along. Tap a bubble for the full file. Placement is from what we know of each kit; three or four of us run at once, so most squads cover all three rings.</figcaption>
+</figure>
+<figure class="fig">
+  <h3>What a squad of four should be worth <em>Assumed</em></h3>
+  <p class="s">Four layers, each a guess until session one. They multiply.</p>
+  <div class="chain">
+    <div><b>x1.20</b><span>Control: boss frozen or stunned part of the fight</span></div>
+    <div><b>x1.25</b><span>Armour break and pin on a mostly physical crew</span></div>
+    <div><b>x1.15</b><span>Front line: less dodging, more swinging</span></div>
+    <div><b>x1.10</b><span>Shared buffs: djinn, squire, auras</span></div>
+    <div class="eq2"><b>1.90x</b><span>Net party damage vs four soloists</span></div>
+  </div>
+  <div class="rng">
+    <div class="k">Damage, juiced T15+ boss<small>low / expected / high</small></div><div class="t "><i style="left:15.2%;width:49.6%"></i><b style="left:36.0%"></b><em style="left:36.0%">+90%</em></div><div class="k">Damage, pinnacle boss<small>control lands half as often</small></div><div class="t "><i style="left:12.8%;width:44.0%"></i><b style="left:29.6%"></b><em style="left:29.6%">+74%</em></div><div class="k">Survival time, everyone not tanking<small>front line takes 30 / 50 / 70% of the hits</small></div><div class="t sv"><i style="left:17.2%;width:76.0%"></i><b style="left:40.0%"></b><em style="left:40.0%">+100%</em></div>
+    <div class="ax"><span>+0%</span><span>+50%</span><span>+100%</span><span>+150%</span><span>+200%</span><span>+250%</span></div>
+  </div>
+  <div class="facts">
+    <div><b>1.9x faster</b>Boss Life scales one for one with headcount, so headcount cancels out. Only synergy is left: the boss dies about 1.9x faster than it does solo.</div>
+    <div><b>3x faster</b>Trash only gets +50% Life per head. Four of us at 1.90x clear packs about three times faster than one of us.</div>
+    <div><b>Break-even</b>At four players, 1.89x is the line where loot per head matches solo. The expected 1.90x sits right on it. Bosses need more.</div>
+  </div>
 </figure>
   </div>
 </section>
 
-<section class="band l" aria-labelledby="b1">
-  <img data-plx="0.2" src="img/coop-art-whakapanu.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async" style="object-position:30% 50%">
-  <div class="cap"><h2 class="shout" id="b1">All hands</h2><p>Nobody sails this alone. Six on the rope, more loot in the hold.</p></div>
-</section>
+<div class="band l" aria-hidden="true"><img data-plx="0.2" src="img/coop-art-whakapanu.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async" style="object-position:30% 50%"></div>
 
 <section class="chap" aria-labelledby="c4">
   <div class="wrap">
-    <header class="chead"><span class="num" aria-hidden="true">II</span><h2 class="chh" id="c4">Why six beats one</h2>
-      <p class="lede">The sales pitch for getting out of your own hideout: the numbers, the perks, what 1.0 fixed, then the fine print.</p></header>
-    <div class="big3">
-      <div><b>+51%</b><h3>Loot in a six-stack</h3><p>Currency and gear both. It applies no matter who lands the kill.</p></div>
-      <div><b>6</b><h3>Builds on one screen</h3><p>Picked from eight. Chunks, traps, djinn, a mace, a wall, a squire. Shared XP for all of it.</p></div>
-      <div><b>0</b><h3>Extra freeze or stun resist</h3><p>Mobs get fatter, but ailments and stuns still use their solo Life. CC stays good.</p></div>
-    </div>
-    <div class="tbl"><table class="ptab">
-      <thead><tr><th>Players in the map</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr></thead>
-      <tbody>
-        <tr class="loot"><td>Currency drops</td><td>+11%</td><td>+22%</td><td>+32%</td><td>+42%</td><td class="six">+51%</td></tr>
-        <tr class="loot"><td>Other item drops</td><td>+11%</td><td>+22%</td><td>+32%</td><td>+42%</td><td class="six">+51%</td></tr>
-        <tr><td>Item rarity from the party</td><td>+0%</td><td>+0%</td><td>+0%</td><td>+0%</td><td>+0%</td></tr>
-        <tr><td>Normal monster Life</td><td>+50%</td><td>+100%</td><td>+150%</td><td>+200%</td><td>+250%</td></tr>
-        <tr><td>Magic monster Life</td><td>+60%</td><td>+120%</td><td>+180%</td><td>+240%</td><td>+300%</td></tr>
-        <tr><td>Rare monster Life</td><td>+80%</td><td>+160%</td><td>+240%</td><td>+320%</td><td>+400%</td></tr>
-        <tr class="hot"><td>Unique and boss Life</td><td>+100%</td><td>+200%</td><td>+300%</td><td>+400%</td><td>+500%</td></tr>
-      </tbody>
-    </table></div>
-    <p class="note" style="margin-top:10px">The community wiki's table, which it says the game shows on a controller. Mostly pre-1.0 data: we read the live numbers in session one.</p>
-
-    <h3 class="subh">The perks</h3>
-    <ul class="perks">
-      <li><b>More loot, every kill</b><span>The party bonus counts whoever gets the kill. Nobody has to tag anything.</span><em>Wiki table, community confirmed</em></li>
-      <li><b>CC does not get worse</b><span>Stun and ailment duration use the monster's solo Life. A boss with 6x Life freezes, stuns and pins like a solo boss.</span><em>Community wiki</em></li>
-      <li><b>Shared XP</b><span>Kills pay the whole party. Whoever is behind levels in the wake of whoever is ahead.</span><em>Game8 guide</em></li>
-      <li><b>Combos across builds</b><span>Skills interact between players. Soot's Shield Walls shatter to Slams, and a Titan with two maces is on the roster.</span><em>Wiki for the rule, our test for the combo</em></li>
-      <li><b>Respawns for everyone</b><span>Every party member gets the map's respawn count, and after a boss dies the fallen can be revived fast.</span><em>GGG 0.2.0 and 0.5.0 notes, via a party guide</em></li>
-      <li><b>Loot rules you pick</b><span>Free for all, short allocation or permanent allocation. The leader sets it. For this crew: free for all and trust.</span><em>Community wiki</em></li>
-      <li><b>Sevira is party-safe now</b><span>1.0.0c fixed the bug where only one player at a time could push her to the next phase.</span><em>1.0.0c patch notes</em></li>
-      <li><b>Six people, any platform</b><span>PC, PS5 and Xbox can all party, up to six.</span><em>1.0 party guide</em></li>
-    </ul>
-
-    <h3 class="subh">What 1.0 made better</h3>
-    <ul class="perks">
-      <li class="new"><b>Opening Blows works with friends</b><span>It used to need a full-life target, which a party ruins instantly. Now it triggers above a Life threshold: 65% on normal monsters up to 95% on uniques. GGG said the old rule "didn't feel great when playing with friends".</span><em>1.0.0 notes</em></li>
-      <li class="new"><b>Everyone gets full league supplies</b><span>Conquerors Supplies now pay out in full to every player through Act 5. Before 1.0.0c, anyone who did not own the area got half.</span><em>1.0.0c</em></li>
-      <li class="new"><b>Party bugs in the league fights, fixed</b><span>Sevira's phases, joining after a Conquerors boss starts, the Fallen Estates blockers and a party crash are all patched. You can also leave a Conquerors mission during prep.</span><em>1.0.0b, 1.0.0c, 1.0.1, hotfix 3</em></li>
-      <li class="new"><b>Couch co-op with two accounts</b><span>Two players on one screen can each log in to their own account now.</span><em>1.0.0 notes</em></li>
-      <li class="new"><b>A league built for a clan</b><span>The Faction War has everyone in a faction sieging the same 100+ castles. Private leagues exist for Standard, Hardcore and SSF Conquerors.</span><em>1.0.0 notes</em></li>
-      <li class="new"><b>The groundwork from early access</b><span>Each member gets the map's full respawn count, the dead can spectate, fixed Atlas locations count for the whole party, and everyone earns their own Ritual Tribute.</span><em>0.2.0 to 0.5.5</em></li>
-    </ul>
-
-    <h3 class="subh">The fine print</h3>
-    <ul class="perks">
-      <li class="bad"><b>Cull shrinks on bosses</b><span>Since 0.5 the cull threshold only drops with party size against Unique monsters. On a boss the 5% cull is about 0.8% in a six-stack. On packs and rares it works at full value.</span><em>0.5.0 notes via a party guide, forum math</em></li>
-      <li class="bad"><b>Only the killer's rarity counts</b><span>The party adds drops, not rarity. Gear rarity applies from whoever lands the kill, so the last hit is a loot decision. Bring your rarity number to session one.</span><em>Community wiki</em></li>
-      <li class="bad"><b>Bosses take six times the beating</b><span>+500% Life at six players. That is the front line's whole job interview.</span><em>Wiki table</em></li>
-      <li class="bad"><b>Slows may hit softer</b><span>One guide says slows on monsters lose 10% per extra player, capped at 50%. Single source.</span><em>Unconfirmed</em></li>
-      <li class="bad"><b>Presence buffs do not stack</b><span>Allies-in-Presence modifiers stopped stacking across party members in 0.5. Two of the same aura build is not double.</span><em>0.5.0 notes via a party guide</em></li>
-      <li class="bad"><b>The host gets the hideout chest</b><span>Atlas reward chest items go to the map owner. Rotate who opens the map.</span><em>1.0.0 notes</em></li>
-      <li class="myth"><b>Bonus item quality: not a thing we can find</b><span>No source shows a party bonus to item quality, item level or a bigger loot pool. The pool is the same. There is just more of it.</span><em>Looked, found nothing</em></li>
-      <li class="myth"><b>+100% currency per player: that is PoE1</b><span>Some guides repeat the first game's numbers. The PoE2 table says +11% a head.</span><em>Conflicting sources</em></li>
-    </ul>
-
-    <div class="short" style="margin-top:clamp(22px,3vw,36px)">
-      <p><b>The profit plan, v1.</b> +51% loot only pays if six of us clear faster than our best solo farmer does alone, against +250% Life. The lab below puts a number on that. So: the damage builds kill, the front line keeps them alive and the target debuffed, the back line holds it still, and the highest-rarity build takes last hits on anything rare or better. Split six ways it is less per head than solo unless the clear speed holds. That is the number session one has to produce.</p>
-    </div>
-    <ul class="unv">
-      <li><b>Untested</b>Do one player's debuffs and ground effects boost everyone's hits?</li>
-      <li><b>Untested</b>Does a front line hold a boss's attention with no taunt?</li>
-      <li><b>Untested</b>Do the meta builds still one-shot packs at +250% Life?</li>
-      <li><b>Untested</b>Which djinn commands reach the whole party?</li>
-    </ul>
+    <header class="chead"><h2 class="chh" id="c4">Why co-op</h2></header>
+    <figure class="fig seesaw" style="margin-top:0">
+      <h3>More bodies, more loot, fatter monsters</h3>
+      <svg viewBox="0 0 900 430" role="img" aria-label="Chart by party size from one to six players. Loot bonus: 0, 11, 22, 32, 42, 51 percent. Normal monster Life: plus 0, 50, 100, 150, 200, 250 percent. Boss Life: plus 0, 100, 200, 300, 400, 500 percent. Three and four players are marked as our squad."><rect x="345" y="14" width="290" height="402" fill="#d2a84c" opacity=".1" stroke="#d2a84c" stroke-dasharray="4 6"/><rect x="430" y="14" width="120" height="22" fill="#d2a84c"/><text class="sq" x="490" y="30" text-anchor="middle">OUR SQUAD</text><path d="M60 190H880" stroke="#49525f" stroke-width="2"/><text x="56" y="120" text-anchor="end" style="fill:#a9c98a">LOOT</text><text x="56" y="290" text-anchor="end" style="fill:#e0912b">LIFE</text><text class="v" x="130" y="212" text-anchor="middle" style="font-size:15px;fill:#8b8778">1P</text><text x="130" y="176" text-anchor="middle">solo</text><text class="v" x="270" y="212" text-anchor="middle" style="font-size:15px;fill:#8b8778">2P</text><rect x="232" y="152" width="76" height="28" fill="#a9c98a"/><text class="v" x="270" y="144" text-anchor="middle" style="fill:#a9c98a">+11%</text><rect x="232" y="222" width="34" height="19" fill="#e0912b"/><rect x="274" y="222" width="34" height="38" fill="#e0323a"/><text x="249" y="257" text-anchor="middle">+50</text><text x="291" y="276" text-anchor="middle" style="fill:#ff8a7a">+100</text><text class="v" x="410" y="212" text-anchor="middle" style="font-size:15px;fill:#8b8778">3P</text><rect x="372" y="124" width="76" height="56" fill="#a9c98a"/><text class="v" x="410" y="116" text-anchor="middle" style="fill:#a9c98a">+22%</text><rect x="372" y="222" width="34" height="38" fill="#e0912b"/><rect x="414" y="222" width="34" height="76" fill="#e0323a"/><text x="389" y="276" text-anchor="middle">+100</text><text x="431" y="314" text-anchor="middle" style="fill:#ff8a7a">+200</text><text class="v" x="550" y="212" text-anchor="middle" style="font-size:15px;fill:#8b8778">4P</text><rect x="512" y="98" width="76" height="82" fill="#a9c98a"/><text class="v" x="550" y="90" text-anchor="middle" style="fill:#a9c98a">+32%</text><rect x="512" y="222" width="34" height="57" fill="#e0912b"/><rect x="554" y="222" width="34" height="114" fill="#e0323a"/><text x="529" y="295" text-anchor="middle">+150</text><text x="571" y="352" text-anchor="middle" style="fill:#ff8a7a">+300</text><text class="v" x="690" y="212" text-anchor="middle" style="font-size:15px;fill:#8b8778">5P</text><rect x="652" y="73" width="76" height="107" fill="#a9c98a"/><text class="v" x="690" y="65" text-anchor="middle" style="fill:#a9c98a">+42%</text><rect x="652" y="222" width="34" height="76" fill="#e0912b"/><rect x="694" y="222" width="34" height="152" fill="#e0323a"/><text x="669" y="314" text-anchor="middle">+200</text><text x="711" y="390" text-anchor="middle" style="fill:#ff8a7a">+400</text><text class="v" x="830" y="212" text-anchor="middle" style="font-size:15px;fill:#8b8778">6P</text><rect x="792" y="50" width="76" height="130" fill="#a9c98a"/><text class="v" x="830" y="42" text-anchor="middle" style="fill:#a9c98a">+51%</text><rect x="792" y="222" width="34" height="95" fill="#e0912b"/><rect x="834" y="222" width="34" height="190" fill="#e0323a"/><text x="809" y="333" text-anchor="middle">+250</text><text x="851" y="428" text-anchor="middle" style="fill:#ff8a7a">+500</text><rect x="70" y="30" width="14" height="14" fill="#a9c98a"/><text x="90" y="42">loot</text><rect x="70" y="52" width="14" height="14" fill="#e0912b"/><text x="90" y="64">pack Life</text><rect x="70" y="74" width="14" height="14" fill="#e0323a"/><text x="90" y="86">boss Life</text></svg>
+    </figure>
+    <p class="lbl">The perks</p>
+    <ul class="tiles "><li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="13"/><path d="M20 12v16M15 16h7a3 3 0 0 1 0 6h-6"/></svg><b>Loot on every kill</b><span>Bonus applies whoever lands it.</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5v30M7 12l26 16M33 12L7 28M15 7l5 5 5-5M15 33l5-5 5 5"/></svg><b>CC stays strong</b><span>Stun and freeze use solo Life.</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 30l8-10 6 6 10-16"/><path d="M26 10h6v6"/></svg><b>Shared XP</b><span>Level in the carry's wake.</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="13" cy="20" r="7"/><circle cx="27" cy="20" r="7"/></svg><b>Cross-build combos</b><span>Walls shatter to Slams.</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 33S6 24 6 15a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 9-14 18-14 18z"/></svg><b>Respawns each</b><span>Full count per player, fast revive.</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 6v28M8 12h24M8 12l-4 10h8zM32 12l-4 10h8zM13 34h14"/></svg><b>Pick the loot rule</b><span>Free for all, short or permanent.</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14"/><path d="M6 20h28M20 6c7 8 7 20 0 28M20 6c-7 8-7 20 0 28"/></svg><b>Crossplay</b><span>PC, PS5 and Xbox, up to six.</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M30 8a8 8 0 0 0-10 10L7 31l3 3 13-13a8 8 0 0 0 10-10l-5 5-4-4z"/></svg><b>1.0 cleaned it up</b><span>League fights fixed for parties.</span></li></ul>
+    <p class="lbl">What the patches fixed for parties</p>
+    <ul class="tl10"><li><b>0.2</b>Full respawn count per player; the dead can spectate</li><li><b>0.5</b>Quick revive after the boss; Atlas locations count for all</li><li><b>0.5.5</b>Everyone earns their own Ritual Tribute</li><li><b>1.0.0</b>Opening Blows works without a full-life target</li><li><b>1.0.0</b>Couch co-op with two accounts; private leagues</li><li><b>1.0.0c</b>Full league supplies for every player</li><li><b>1.0.0c</b>Sevira's phases fixed for parties</li><li><b>1.0.1</b>Fallen Estates entrance visible to the party</li></ul>
+    <p class="lbl">The fine print</p>
+    <ul class="tiles warn"><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 20a12 12 0 1 1 24 0v6l-4 2v6H12v-6l-4-2z"/><circle cx="15" cy="20" r="3"/><circle cx="25" cy="20" r="3"/><path d="M18 34v-4M22 34v-4"/></svg><b>Bosses scale hard</b><span>+100% Life per extra player.</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="13"/><path d="M20 12v16M15 16h7a3 3 0 0 1 0 6h-6"/></svg><b>Killer's rarity only</b><span>Party adds drops, not rarity.</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 6l16 28H4z"/><path d="M20 16v9M20 29v1"/></svg><b>Boss cull shrinks</b><span>5% becomes about 1.3% at four.</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="13" cy="20" r="7"/><circle cx="27" cy="20" r="7"/></svg><b>Presence buffs</b><span>Same aura twice does not stack.</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30V12l8 8 6-12 6 12 8-8v18z"/></svg><b>Host gets the chest</b><span>Rotate who opens the map.</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 6v28M8 12h24M8 12l-4 10h8zM32 12l-4 10h8zM13 34h14"/></svg><b>Split the loot</b><span>More drops, more hands.</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5v30M7 12l26 16M33 12L7 28M15 7l5 5 5-5M15 33l5-5 5 5"/></svg><b>Slows may soften</b><span>One guide says so. Unconfirmed.</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 6l16 28H4z"/><path d="M20 16v9M20 29v1"/></svg><b>No quality bonus</b><span>We looked. Nothing found.</span></li></ul>
     <p class="srcs">Sources: <a href="https://poe2wiki.net/wiki/Party">PoE2 community wiki, Party</a>; <a href="https://game8.co/games/Path-of-Exile-2/archives/497855">Game8, party bonuses</a>; <a href="https://www.u4gm.com/path-of-exile-2/blog-poe-2-party-bonuses-scaling">U4GM, party scaling table</a>; <a href="https://de.pathofexile.com/forum/view-thread/3761283">official forum, cull in parties</a>; <a href="https://gamertagmythras.com/blog/path-of-exile-2/path-of-exile-2-crossplay-multiplayer">party guide citing GGG patch notes 0.2 to 1.0.1</a>; <a href="https://www.poe2way.com/patch-notes/1.0.0/en">1.0.0c patch notes</a>; <a href="https://guildorder.com/games/poe2/guides/party-mapping-and-loot-rules">GuildOrder, group mapping</a>; <a href="https://conquestcapped.com/guides/path-of-exile-2/league-quests/">league quests walkthrough</a>; <a href="https://www.poe-vault.com/poe2/guides/conquerors-of-wraeclast">PoE Vault, league guide</a>; build assumptions from the <a href="https://conquestcapped.com/guides/path-of-exile-2/eviscerate-master-at-arms-build/">Eviscerate</a>, <a href="https://games.gg/path-of-exile-2/guides/path-of-exile-2-trap-infiltrator-build/">Trap Infiltrator</a> and <a href="https://game8.co/games/Path-of-Exile-2/archives/513806">Disciple of Varashta</a> guides. Checked 26 Dec 2026.</p>
+  </div>
+</section>
+
+<div class="band r" aria-hidden="true"><img data-plx="0.2" src="img/coop-art-town3.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async" style="object-position:40% 50%"></div>
+
+<section class="chap" aria-labelledby="c6">
+  <div class="wrap">
+    <header class="chead"><h2 class="chh" id="c6"><span class="torch" aria-hidden="true"></span>The quest board</h2></header>
+    <figure class="dmap">
+      <svg viewBox="0 0 1000 430" role="img" aria-label="Dungeon map of the co-op campaign: from camp, through juiced tier 15 maps, Sevira as a party, the Faction War castles and the pinnacle bosses, to an unknown final room marked Silas">
+        <path id="trail" class="trail" d="M70 360C150 360 150 300 215 300S330 170 395 170 500 300 575 300 660 150 735 150 810 270 870 270 900 110 940 96" fill="none" stroke="#e0912b" stroke-width="4" stroke-linecap="round"/>
+        <g fill="#1a140c" stroke="#b9a57e" stroke-width="3">
+          <rect x="40" y="335" width="60" height="50"/><rect x="180" y="268" width="70" height="64"/><rect x="356" y="136" width="78" height="68"/><rect x="536" y="266" width="78" height="68"/><rect x="694" y="114" width="82" height="72"/><rect x="832" y="238" width="76" height="64"/>
+          <rect x="902" y="52" width="80" height="80" stroke="#e0323a"/>
+        </g>
+        <g class="tf" fill="#ffb648"><path d="M44 330q6-14 0-22 12 8 8 22z"/><path d="M96 330q6-14 0-22 12 8 8 22z"/><path d="M360 131q6-14 0-22 12 8 8 22z"/><path d="M698 109q6-14 0-22 12 8 8 22z"/><path d="M906 47q6-14 0-22 12 8 8 22z"/><path d="M970 47q6-14 0-22 12 8 8 22z"/></g>
+        <text class="rl" x="70" y="408" text-anchor="middle">Camp</text><text class="rs" x="70" y="424" text-anchor="middle">Session one</text>
+        <text class="rl" x="215" y="356" text-anchor="middle">Juiced T15s</text><text class="rs" x="215" y="372" text-anchor="middle">Squad of 4, no wipes</text>
+        <text class="rl" x="395" y="228" text-anchor="middle">Talz ascends</text><text class="rs" x="395" y="244" text-anchor="middle">Escort quest</text>
+        <text class="rl" x="575" y="358" text-anchor="middle">Sevira</text><text class="rs" x="575" y="374" text-anchor="middle">Party kill</text>
+        <text class="rl" x="735" y="210" text-anchor="middle">Faction War</text><text class="rs" x="735" y="226" text-anchor="middle">100+ castles</text>
+        <text class="rl" x="870" y="326" text-anchor="middle">Pinnacles</text><text class="rs" x="870" y="342" text-anchor="middle">Eleven on the wall</text>
+        <text x="942" y="106" text-anchor="middle" style="font:900 44px 'Cinzel Decorative',serif;fill:#e0323a">?</text><text class="rl" x="942" y="158" text-anchor="middle" style="fill:#e0323a">Silas</text>
+        <g><g fill="#ece5d5" stroke="#0d0a07" stroke-width="2"><circle r="7" cx="-8" cy="-5"/><circle r="7" cx="8" cy="-5" fill="#94a63f"/><circle r="7" cx="0" cy="7" fill="#c41e28"/><circle r="5" cx="-16" cy="8" fill="#7fb8d4"/><circle r="5" cx="16" cy="8" fill="#e9c46a"/><circle r="5" cx="0" cy="-16" fill="#3fc1b0"/></g>
+          <animateMotion dur="22s" repeatCount="indefinite" rotate="0"><mpath href="#trail"/></animateMotion></g>
+      </svg>
+      <figcaption>The campaign map. The party token walks it on a loop. We have not left camp.</figcaption>
+    </figure>
+    <p class="lbl">The boss wall: every pinnacle, as a squad</p>
+    <ul class="bwall"><li class=""><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30V12l8 8 6-12 6 12 8-8v18z"/></svg><b>Arbiter of Ash</b><span>Precursor Fortress</span><i class="s">Solo kills on file</i></li><li class=""><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30V12l8 8 6-12 6 12 8-8v18z"/></svg><b>Arbiter of Divinity</b><span>Final Atlas boss</span><i class="s">Solo kills on file</i></li><li class=""><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 20a12 12 0 1 1 24 0v6l-4 2v6H12v-6l-4-2z"/><circle cx="15" cy="20" r="3"/><circle cx="25" cy="20" r="3"/><path d="M18 34v-4M22 34v-4"/></svg><b>Sevira</b><span>League boss</span><i class="s">Solo kills on file</i></li><li class=""><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 20a12 12 0 1 1 24 0v6l-4 2v6H12v-6l-4-2z"/><circle cx="15" cy="20" r="3"/><circle cx="25" cy="20" r="3"/><path d="M18 34v-4M22 34v-4"/></svg><b>Trialmaster</b><span>Trial of Chaos</span><i class="s">Solo kills on file</i></li><li class=""><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 20a12 12 0 1 1 24 0v6l-4 2v6H12v-6l-4-2z"/><circle cx="15" cy="20" r="3"/><circle cx="25" cy="20" r="3"/><path d="M18 34v-4M22 34v-4"/></svg><b>Zarokh</b><span>Trial of the Sekhemas</span><i class="">Party kill: open</i></li><li class=""><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 20a12 12 0 1 1 24 0v6l-4 2v6H12v-6l-4-2z"/><circle cx="15" cy="20" r="3"/><circle cx="25" cy="20" r="3"/><path d="M18 34v-4M22 34v-4"/></svg><b>Xesht</b><span>Breach</span><i class="">Party kill: open</i></li><li class=""><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 20a12 12 0 1 1 24 0v6l-4 2v6H12v-6l-4-2z"/><circle cx="15" cy="20" r="3"/><circle cx="25" cy="20" r="3"/><path d="M18 34v-4M22 34v-4"/></svg><b>King in the Mists</b><span>Ritual</span><i class="">Party kill: open</i></li><li class=""><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 20a12 12 0 1 1 24 0v6l-4 2v6H12v-6l-4-2z"/><circle cx="15" cy="20" r="3"/><circle cx="25" cy="20" r="3"/><path d="M18 34v-4M22 34v-4"/></svg><b>Olroth</b><span>Expedition</span><i class="">Party kill: open</i></li><li class=""><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 20a12 12 0 1 1 24 0v6l-4 2v6H12v-6l-4-2z"/><circle cx="15" cy="20" r="3"/><circle cx="25" cy="20" r="3"/><path d="M18 34v-4M22 34v-4"/></svg><b>Simulacrum</b><span>Delirium</span><i class="">Party kill: open</i></li><li class=""><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 20a12 12 0 1 1 24 0v6l-4 2v6H12v-6l-4-2z"/><circle cx="15" cy="20" r="3"/><circle cx="25" cy="20" r="3"/><path d="M18 34v-4M22 34v-4"/></svg><b>Vessel of Kulemak</b><span>Abyss</span><i class="">Party kill: open</i></li><li class=""><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 20a12 12 0 1 1 24 0v6l-4 2v6H12v-6l-4-2z"/><circle cx="15" cy="20" r="3"/><circle cx="25" cy="20" r="3"/><path d="M18 34v-4M22 34v-4"/></svg><b>Atziri</b><span>Vaal Temple</span><i class="">Party kill: open</i></li><li class="fin"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 6l16 28H4z"/><path d="M20 16v9M20 29v1"/></svg><b>Silas</b><span>Location unknown</span><i class="">Not found yet</i></li></ul>
+    <p class="lbl">Also on the board</p>
+    <ul class="egg"><li><b>Juiced T15+ maps</b> in squads</li><li><b>Faction War</b>: 100+ castle sieges</li><li><b>Siege bosses</b> for Bloodmark currency</li><li><b>Trial of Chaos</b> and <b>Sekhemas</b> runs</li><li><b>Simulacrum</b> waves</li><li><b>Abyssal Depths</b></li></ul>
+    <ul class="qb">
+      <li class="quest"><h3>Assemble the party</h3><p>Get three or four of us online on the same night. Historically the hardest boss in any game.</p><dl><dt>Party</dt><dd>3 to 4</dd><dt>Reward</dt><dd><b>Session one happens</b></dd><dt>Difficulty</dt><dd><span class="pips"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></dd></dl></li>
+      <li class="quest"><h3>The ascension of Talz</h3><p>A level 90 Witch with zero ascendancy points. Escort her through the trials. Stand in the bad so she does not have to.</p><dl><dt>Party</dt><dd>Talz plus 2</dd><dt>Reward</dt><dd><b>An actual ascendancy</b></dd><dt>Difficulty</dt><dd><span class="pips"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></dd></dl></li>
+      <li class="quest"><h3>Squad a juiced T15+</h3><p>Four of us, full juice, +150% Life on trash and 4x on the boss. No wipes, then race our best solo time.</p><dl><dt>Party</dt><dd>4</dd><dt>Reward</dt><dd><b>+32% loot</b>, and the first measured synergy number</dd><dt>Difficulty</dt><dd><span class="pips"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></dd></dl></li>
+      <li class="quest"><h3>Everyone to 90, everyone geared</h3><p>Kody carries, XP is shared. Squads of three or four through red maps until nobody in the crew is the slot that slows the party.</p><dl><dt>Party</dt><dd>3 to 4, rotating</dd><dt>Reward</dt><dd><b>Any four of us can form a squad that keeps pace</b></dd><dt>Difficulty</dt><dd><span class="pips"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></dd></dl></li>
+      <li class="quest"><h3>Sevira, for everyone</h3><p>The Faction War opens for each player who finishes the Blood Lord storyline. Run her as a party until the whole crew is through.</p><dl><dt>Party</dt><dd>Whoever still needs her</dd><dt>Reward</dt><dd><b>The castle war</b>, for all eight</dd><dt>Difficulty</dt><dd><span class="pips"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></dd></dl></li>
+      <li class="quest"><h3>One banner</h3><p>Over 100 castles, three factions, the whole league fighting. Put all of HIGE under one flag and siege together. Siege bosses drop Bloodmark crafting currency.</p><dl><dt>Party</dt><dd>All hands</dd><dt>Reward</dt><dd><b>Castles, treasuries, Bloodmarks</b></dd><dt>Difficulty</dt><dd><span class="pips"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></dd></dl></li>
+      <li class="quest"><h3>Clear the boss wall</h3><p>Every pinnacle above as a squad, at three to four times the Life. Control first, debuffs up, then everyone swings.</p><dl><dt>Party</dt><dd>3 to 4</dd><dt>Reward</dt><dd><b>Pinnacle drops</b>, last hit to the rarity build</dd><dt>Difficulty</dt><dd><span class="pips"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></dd></dl></li>
+      <li class="quest"><h3>Avenge Higgins</h3><p>Lumerius, the Saviour. If Higgins logs back in, the party walks him through Act 5 and makes it look easy.</p><dl><dt>Party</dt><dd>Higgins plus 5 bodyguards</dd><dt>Reward</dt><dd><b>A ninth exile</b></dd><dt>Difficulty</dt><dd><span class="pips"><i class="on"></i><i></i><i></i><i></i><i></i></span></dd></dl></li>
+      <li class="quest"><h3>Find Silas</h3><p>Sevira was the Sovereign of Silas. Nobody has found where the master is. Last room on the map. Bring everyone.</p><dl><dt>Party</dt><dd>All hands</dd><dt>Reward</dt><dd><b>Unknown.</b> That is the point.</dd><dt>Difficulty</dt><dd><span class="pips"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></dd></dl></li>
+    </ul>
+    <p class="house"><b>House rules.</b> Squads of three or four. Free-for-all loot and trust. Highest rarity takes the last hit on rares and bosses. Whoever sat out last run is in the next one.</p>
+  </div>
+</section>
+
+<div class="band l" aria-hidden="true"><img data-plx="0.2" src="img/coop-art-camp1.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async" style="object-position:30% 40%"></div>
+
+<section class="chap" aria-labelledby="c2">
+  <div class="wrap">
+    <header class="chead"><h2 class="chh" id="c2"><span class="torch" aria-hidden="true"></span>The dossiers</h2>
+      <p class="lede">Furthest along first. A question mark means no sheet yet; "assumed" means we guessed from the meta.</p></header>
+    <ul class="cnav" aria-label="Jump to a dossier"><li><a href="#kody" style="--c:#d7263d">Kody</a></li><li><a href="#tat" style="--c:#94a63f">Tat</a></li><li><a href="#soot" style="--c:#c41e28">Soot</a></li><li><a href="#capin" style="--c:#7fb8d4">CapinCrunch</a></li><li><a href="#grim" style="--c:#6f9ab0">Grim</a></li><li><a href="#guac" style="--c:#3fc1b0">Guac</a></li><li><a href="#quijibo" style="--c:#e9c46a">Quijibo</a></li><li><a href="#talz" style="--c:#a06cd5">Talz</a></li></ul>
+    
+    <article class="dos t-sam" id="kody">
+      <span class="stampd part">Partial</span>
+      <figure class="dpic"><img data-plx="0.1" src="img/coop-kody-chunks.webp" alt="Kody's duelist in game: green and gold armour with a horned crest helm, standing on cobblestones in a wide heap of red, crystalline chunks and blood" width="1360" height="963" loading="lazy" decoding="async" style="object-position:40% 30%"><span class="ov"></span><figcaption>Kody, mid-farm. Everything red used to be a pack.</figcaption></figure>
+      <div class="dbody"><div class="fx" aria-hidden="true"><div class="art" data-plx="0.1"><img src="img/coop-art-crumbling.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></div><div data-plx="0.34"><span class="word">Samurai</span></div><div data-plx="0.2"><svg style="right:-60px;top:6%;width:min(70%,520px)" viewBox="0 0 400 400"><circle cx="230" cy="170" r="150" fill="#d7263d" opacity=".2"/><g fill="none" stroke="#e8dcc0" stroke-linecap="round" opacity=".3"><path d="M40 380Q210 250 372 40" stroke-width="7"/><path d="M360 380Q190 250 28 40" stroke-width="7"/><path d="M78 350l34-27M322 350l-34-27" stroke-width="13" stroke="#d7263d"/><ellipse cx="124" cy="314" rx="17" ry="7" transform="rotate(-38 124 314)" stroke-width="4"/><ellipse cx="276" cy="314" rx="17" ry="7" transform="rotate(38 276 314)" stroke-width="4"/></g></svg></div><div data-plx="0.08"><svg style="left:0;bottom:10%;width:100%" viewBox="0 0 800 120" preserveAspectRatio="none"><path d="M0 120L120 50l70 36 110-76 90 66 80-40 120 60 90-48 120 82z" fill="#d7263d" opacity=".09"/></svg></div></div><div class="pt fall" aria-hidden="true"><i style="left:27%;animation-duration:13.5s;animation-delay:7.3s"></i><i style="left:24%;animation-duration:11.8s;animation-delay:4.7s"></i><i style="left:57%;animation-duration:8.8s;animation-delay:2.9s"></i><i style="left:72%;animation-duration:10.9s;animation-delay:6.6s"></i><i style="left:49%;animation-duration:11.9s;animation-delay:7.7s"></i><i style="left:86%;animation-duration:8.1s;animation-delay:2.3s"></i><i style="left:79%;animation-duration:12.7s;animation-delay:1.3s"></i><i style="left:15%;animation-duration:7.1s;animation-delay:5.0s"></i></div>
+        <p class="epi">The Samurai</p>
+        <p class="dtag">File 01 · KodyCQ · Meta build</p>
+        <h3>Kody</h3>
+        <p class="dcls">Duelist · Master at Arms</p>
+        <p class="dline">Horned kabuto, green lacquer, a two-hand sword in each fist through Giant's Blood. Max-offense Eviscerate: bleeds it, then turns it into CHUNKS. All content done. The ronin farms alone, for now.</p>
+        <blockquote class="wq"><p>"I have mastered every blade there is. So I picked up two of the big ones."</p><footer>Kody, channeling Abhorash, first of the Blood Dragons</footer></blockquote>
+        <div class="dstats"><div><b>96+</b><i>Level</i></div><div><b>All done</b><i>Content</i></div><div><b>2</b><i>Buttons</i></div><div class="unk"><b>?</b><i>Life</i></div></div>
+        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>Map clear. Packs stop existing.</li><li>The most played build of the launch, so the tech is solved.</li><li>Furthest along in the crew: he can carry a leveling squad.</li></ul></div><div class="need"><h4>Still need</h4><ul><li>PoB export</li><li>Character sheet</li><li>What kills them</li><li>A screenshot</li></ul></div></div>
+        <p class="assume"><b>Assumed</b>He follows the endgame guides, so: Engage builds Frenzy Charges, Eviscerate spends them. The guides call it a two-button build.</p>
+      </div>
+    </article>
+    <article class="dos flip t-gob" id="tat">
+      <span class="stampd part">Partial</span>
+      <figure class="dpic"><img data-plx="0.1" src="img/coop-tat-portrait.webp" alt="Tat's goblin in game: green skin and gold spectacles under a grey hood, a black feathered mantle over dark robes trimmed in silver, gold gauntlets, and a tall staff burning with pale fire" width="628" height="1391" loading="lazy" decoding="async" style="object-position:50% 8%"><span class="ov"></span><figcaption>Tatimus. Goblin, spectacles, feather mantle, bad intentions.</figcaption></figure>
+      <div class="dbody"><div class="fx" aria-hidden="true"><div class="art" data-plx="0.1"><img src="img/coop-art-forest.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></div><div data-plx="0.34"><span class="word">Goblin</span></div><div data-plx="0.22"><svg style="right:-40px;top:8%;width:min(62%,440px)" viewBox="0 0 400 400"><g fill="none" stroke="#94a63f" opacity=".34"><circle cx="200" cy="200" r="150" stroke-width="6"/><circle class="snap" cx="200" cy="200" r="132" stroke-width="26" stroke-dasharray="14 20"/><circle cx="200" cy="200" r="40" stroke-width="5"/><path d="M200 60V340M60 200H340" stroke-width="3" stroke-dasharray="4 10"/></g></svg></div><div data-plx="0.1"><svg style="left:0;top:14%;width:100%;height:80%" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice"><g fill="#e3b341" opacity=".3"><g transform="translate(60 420)"><circle r="13"/><circle r="8" fill="none" stroke="#0a0406" stroke-width="2"/></g><g transform="translate(92 438)"><circle r="13"/><circle r="8" fill="none" stroke="#0a0406" stroke-width="2"/></g><g transform="translate(74 452)"><circle r="13"/><circle r="8" fill="none" stroke="#0a0406" stroke-width="2"/></g><g transform="translate(520 60)"><circle r="13"/><circle r="8" fill="none" stroke="#0a0406" stroke-width="2"/></g><g transform="translate(700 300)"><circle r="13"/><circle r="8" fill="none" stroke="#0a0406" stroke-width="2"/></g><g transform="translate(735 318)"><circle r="13"/><circle r="8" fill="none" stroke="#0a0406" stroke-width="2"/></g><g transform="translate(380 470)"><circle r="13"/><circle r="8" fill="none" stroke="#0a0406" stroke-width="2"/></g><g transform="translate(640 455)"><circle r="13"/><circle r="8" fill="none" stroke="#0a0406" stroke-width="2"/></g></g><g class="trap" fill="#c8f03c" opacity=".26"><path d="M300 90l10 10-10 10-10-10z"/><path d="M610 180l10 10-10 10-10-10z"/><path d="M160 300l10 10-10 10-10-10z"/></g></svg></div></div><div class="pt up" aria-hidden="true"><i style="left:42%;animation-duration:13.6s;animation-delay:7.4s"></i><i style="left:94%;animation-duration:8.0s;animation-delay:3.0s"></i><i style="left:44%;animation-duration:7.3s;animation-delay:8.5s"></i><i style="left:57%;animation-duration:11.8s;animation-delay:9.0s"></i><i style="left:92%;animation-duration:11.8s;animation-delay:6.2s"></i><i style="left:61%;animation-duration:9.9s;animation-delay:6.8s"></i><i style="left:89%;animation-duration:12.8s;animation-delay:3.9s"></i><i style="left:48%;animation-duration:10.7s;animation-delay:7.2s"></i></div>
+        <p class="epi">The Goblin</p>
+        <p class="dtag">File 02 · higetat · Meta build</p>
+        <h3>Tat</h3>
+        <p class="dcls">Tatimus · Shadow · Infiltrator</p>
+        <p class="dline">Goblin trapper. Spectacles, feather mantle, pockets full of teeth. Physical traps that are melting everything right now, and he lays them from the front line, in stealth. The boss never sees who did it.</p>
+        <blockquote class="wq"><p>"Lay da traps, squish da boss, loot da rest. Dat's a balanced diet."</p><footer>Tat, channeling Grom the Paunch</footer><p>"Never fight 'em fair. Fight 'em where da floor's already mine."</p><footer>Tat, channeling Skarsnik, Warlord of the Eight Peaks</footer></blockquote>
+        <div class="dstats"><div><b>Bosses</b><i>Role</i></div><div><b>Front, stealth</b><i>Spot</i></div><div class="unk"><b>?</b><i>Level</i></div><div class="unk"><b>?</b><i>Life</i></div></div>
+        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>Physical trap damage that melts bosses.</li><li>Up front in stealth: traps under the boss, not behind the party.</li><li>Trap control that holds a boss still for everyone.</li></ul></div><div class="need"><h4>Still need</h4><ul><li>PoB export</li><li>Character sheet</li><li>What kills them</li><li>A screenshot</li></ul></div></div>
+        <p class="assume"><b>Assumed</b>He follows the endgame guides, so the physical kit: Shrapnel Trap and Dart Traps, Cluster Trap on bosses, with freeze or electrocute traps for control.</p><figure class="tshot"><img src="img/coop-tat-throne.webp" alt="Tat's goblin in a marble hall, hooded and smoking with pale fire, standing over the gold and green scaled body of a very large, very dead serpent" width="1160" height="1387" loading="lazy" decoding="async"><figcaption>Tatimus again. The big scaly thing on the floor lost.</figcaption></figure>
+      </div>
+    </article>
+    <article class="dos t-vam" id="soot">
+      <span class="stampd ok">On file</span>
+      <figure class="dpic"><img data-plx="0.1" src="img/sootsknecht-shield-hero.webp" alt="Sootsknecht in game: a pale vampire knight in a wine-red wyrm-skull helm, blood-red sword in one hand, a candle-lit tower shield as tall as he is in the other" width="1400" height="1342" loading="lazy" decoding="async" style="object-position:60% 14%"><span class="ov"></span><figcaption>Sootsknecht, level 91. The door is the shield.</figcaption></figure>
+      <div class="dbody"><div class="fx" aria-hidden="true"><div class="art" data-plx="0.1"><img src="img/coop-art-cocoon.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></div><div data-plx="0.34"><span class="word">Vampire</span></div></div><div class="pt fall" aria-hidden="true"><i style="left:81%;animation-duration:13.3s;animation-delay:7.9s"></i><i style="left:86%;animation-duration:11.7s;animation-delay:4.5s"></i><i style="left:72%;animation-duration:10.3s;animation-delay:5.1s"></i><i style="left:78%;animation-duration:9.9s;animation-delay:2.4s"></i><i style="left:49%;animation-duration:13.1s;animation-delay:2.1s"></i><i style="left:32%;animation-duration:13.4s;animation-delay:0.4s"></i><i style="left:34%;animation-duration:13.4s;animation-delay:0.1s"></i><i style="left:49%;animation-duration:7.1s;animation-delay:1.9s"></i></div>
+        <p class="epi">The Vampire</p>
+        <p class="dtag">File 03 · HIGEsoot · Theorycrafted</p>
+        <h3>Soot</h3>
+        <p class="dcls">Sootsknecht · Duelist · Master at Arms</p>
+        <p class="dline">Soot von Carstein. One-hand Sable Edge, tower shield, bleed, zero mana. Respecced on Christmas Day into a front-liner so the damage builds have something to stand behind.</p>
+        <blockquote class="wq"><p>"A lord does not farm alone. He holds the door and lets his court feed."</p><footer>Soot, channeling Vlad von Carstein</footer></blockquote>
+        <div class="dstats"><div><b>91</b><i>Level</i></div><div><b>3,118</b><i>Life</i></div><div><b>36%</b><i>Block</i></div><div><b>12,996</b><i>Armour</i></div></div>
+        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>Stands in front. Does not dodge roll.</li><li>Blood Ground, Pin and armour break on the target.</li><li>Shield Walls that body-block. Not top deeps.</li></ul></div></div>
+        <p class="assume"><b>Origin</b>Theorycrafted with an AI over 39 PoB exports. <a href="sootsknecht.html">Full build file</a>.</p>
+      </div>
+    </article>
+    <article class="dos flip t-vik" id="capin">
+      <span class="stampd part">Partial</span>
+      <figure class="dpic"><img data-plx="0.1" src="img/coop-capin.webp" alt="CapinCrunch's Titan in game: a hulking figure in dark feathered wings and red armour with a skeletal hand across the chest, a tall ornate mace at his side, standing in a ring of fire on a mosaic floor" width="935" height="860" loading="lazy" decoding="async" style="object-position:52% 30%"><span class="ov"></span><figcaption>CapinCrunch. Wings, a ring of fire, and maces.</figcaption></figure>
+      <div class="dbody"><div class="fx" aria-hidden="true"><div class="art" data-plx="0.1"><img src="img/coop-art-prison.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></div><div data-plx="0.34"><span class="word">Viking</span></div><div data-plx="0.14"><svg style="left:40%;top:15%;width:60%" viewBox="0 0 800 40" preserveAspectRatio="xMinYMid slice"><defs><g id="rn" fill="none" stroke="#7fb8d4" stroke-width="3" stroke-linecap="round"><path d="M0 0V30M0 4l10-6M0 14l10-6"/><path d="M26 30V0l10 12V30"/><path d="M52 0V30M52 8l8 6-8 6"/><path d="M78 30V0l8 6-8 6 8 12"/><path d="M109 30V0M109 0l-7 8M109 0l7 8"/><path d="M130 0V30M130 0l10 10M130 12l10 10"/></g></defs><g opacity=".34"><use href="#rn" x="8" y="4"/><use href="#rn" x="176" y="4"/><use href="#rn" x="344" y="4"/><use href="#rn" x="512" y="4"/><use href="#rn" x="680" y="4"/></g></svg><svg style="right:2%;top:24%;width:min(42%,300px)" viewBox="0 0 400 420" opacity=".3"><g stroke="#c9d3da" stroke-linecap="round"><path d="M96 96L304 330M304 96L96 330" stroke-width="11"/></g><circle cx="200" cy="214" r="96" fill="#14202a" stroke="#7fb8d4" stroke-width="6"/><path d="M200 118A96 96 0 0 1 296 214H200zM200 310A96 96 0 0 1 104 214h96z" fill="#7fb8d4" opacity=".5"/><circle cx="200" cy="214" r="25" fill="#c9d3da"/></svg><svg style="left:0;bottom:15%;width:100%" viewBox="0 0 800 30" preserveAspectRatio="none"><path d="M0 15q25-22 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0" fill="none" stroke="#7fb8d4" stroke-width="3" opacity=".3"/></svg></div></div><div class="pt fall" aria-hidden="true"><i style="left:57%;animation-duration:9.4s;animation-delay:5.9s"></i><i style="left:26%;animation-duration:13.5s;animation-delay:2.0s"></i><i style="left:21%;animation-duration:10.4s;animation-delay:5.2s"></i><i style="left:39%;animation-duration:7.5s;animation-delay:7.0s"></i><i style="left:71%;animation-duration:10.2s;animation-delay:0.2s"></i><i style="left:68%;animation-duration:8.7s;animation-delay:5.5s"></i><i style="left:43%;animation-duration:7.7s;animation-delay:6.0s"></i><i style="left:74%;animation-duration:9.0s;animation-delay:6.5s"></i></div>
+        <p class="epi">The Viking</p>
+        <p class="dtag">File 04 · higecapin · Meta build</p>
+        <h3 class="long">CapinCrunch</h3>
+        <p class="dcls">Warrior · Titan</p>
+        <p class="dline">A Titan straight off the longship with a mace in each fist. Slam, stun, slam again. If it is on the floor, it stays on the floor.</p>
+        <blockquote class="wq"><p>"I crossed a sea to challenge your strongest. Then I hit him with this."</p><footer>Capin, channeling Wulfrik the Wanderer</footer></blockquote>
+        <div class="dstats"><div><b>Titan</b><i>Class</i></div><div><b>2 maces</b><i>Weapons</i></div><div class="unk"><b>?</b><i>Level</i></div><div class="unk"><b>?</b><i>Life</i></div></div>
+        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>Slams and heavy stuns: free hits for everyone else.</li><li>A third body on the front line.</li><li>Soot's Shield Walls shatter to Slams. Combo to test.</li></ul></div><div class="need"><h4>Still need</h4><ul><li>PoB export</li><li>Character sheet</li><li>What kills them</li><li>A screenshot</li><li>Level</li></ul></div></div>
+        <p class="assume"><b>Assumed</b>The dual-mace Titan meta: Giant's Blood to hold two maces for the melee skill levels, stun the boss, then drop the big slam.</p>
+      </div>
+    </article>
+    <article class="dos t-kni" id="grim">
+      <span class="stampd pend">Intel pending</span>
+      <figure class="dpic emb" role="img" aria-label="Portrait incoming. Big shield for the knight, small one for the squire."><div data-plx="0.24"><svg viewBox="0 0 400 520"><path d="M70 500L318 60" stroke="#c9c2b0" stroke-width="9" stroke-linecap="round" opacity=".7"/><path d="M318 60l14-26" stroke="#d2a84c" stroke-width="6" stroke-linecap="round"/><path class="flut" d="M318 60q34 2 66-12-10 22 0 40-34-10-58 4z" fill="#d2a84c" opacity=".9"/><path d="M98 450l26 15" stroke="#6f9ab0" stroke-width="16" stroke-linecap="round" opacity=".8"/></svg></div><div data-plx="0.1"><svg viewBox="0 0 400 520"><path d="M100 120h180v118c0 84-90 136-90 136s-90-52-90-136z" fill="#131c24" stroke="#6f9ab0" stroke-width="6"/><path d="M116 262l74-70 74 70" fill="none" stroke="#d2a84c" stroke-width="20" stroke-linejoin="miter"/><path d="M100 120h180v34H100z" fill="#6f9ab0" opacity=".55"/><circle cx="190" cy="137" r="6" fill="#d2a84c"/><circle cx="140" cy="137" r="6" fill="#d2a84c"/><circle cx="240" cy="137" r="6" fill="#d2a84c"/></svg></div><div data-plx="0.02"><svg viewBox="0 0 400 520"><ellipse class="bob" cx="304" cy="402" rx="42" ry="56" fill="#1b2027" stroke="#d2a84c" stroke-width="5"/><path d="M276 414l28-26 28 26" fill="none" stroke="#6f9ab0" stroke-width="9"/></svg></div><div class="pt fall" aria-hidden="true"><i style="left:67%;animation-duration:8.7s;animation-delay:8.5s"></i><i style="left:83%;animation-duration:12.1s;animation-delay:6.0s"></i><i style="left:61%;animation-duration:7.6s;animation-delay:7.1s"></i><i style="left:30%;animation-duration:13.0s;animation-delay:6.5s"></i><i style="left:49%;animation-duration:12.2s;animation-delay:8.5s"></i><i style="left:92%;animation-duration:11.7s;animation-delay:2.7s"></i><i style="left:38%;animation-duration:9.0s;animation-delay:2.0s"></i><i style="left:66%;animation-duration:13.4s;animation-delay:6.6s"></i><i style="left:56%;animation-duration:8.5s;animation-delay:7.9s"></i><i style="left:91%;animation-duration:7.2s;animation-delay:0.0s"></i></div><figcaption>Portrait incoming. Big shield for the knight, small one for the squire.</figcaption></figure>
+      <div class="dbody"><div class="fx" aria-hidden="true"><div class="art" data-plx="0.1"><img src="img/coop-art-plaza.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></div><div data-plx="0.34"><span class="word">Hedge Knight</span></div><div data-plx="0.12"><svg style="left:0;top:14%;width:100%" viewBox="0 0 800 44" preserveAspectRatio="none"><g fill="#6f9ab0" opacity=".16"><rect x="0" y="0" width="22" height="22"/><rect x="22" y="22" width="22" height="22"/><rect x="44" y="0" width="22" height="22"/><rect x="66" y="22" width="22" height="22"/><rect x="88" y="0" width="22" height="22"/><rect x="110" y="22" width="22" height="22"/><rect x="132" y="0" width="22" height="22"/><rect x="154" y="22" width="22" height="22"/><rect x="176" y="0" width="22" height="22"/><rect x="198" y="22" width="22" height="22"/><rect x="220" y="0" width="22" height="22"/><rect x="242" y="22" width="22" height="22"/><rect x="264" y="0" width="22" height="22"/><rect x="286" y="22" width="22" height="22"/><rect x="308" y="0" width="22" height="22"/><rect x="330" y="22" width="22" height="22"/><rect x="352" y="0" width="22" height="22"/><rect x="374" y="22" width="22" height="22"/><rect x="396" y="0" width="22" height="22"/><rect x="418" y="22" width="22" height="22"/><rect x="440" y="0" width="22" height="22"/><rect x="462" y="22" width="22" height="22"/><rect x="484" y="0" width="22" height="22"/><rect x="506" y="22" width="22" height="22"/><rect x="528" y="0" width="22" height="22"/><rect x="550" y="22" width="22" height="22"/><rect x="572" y="0" width="22" height="22"/><rect x="594" y="22" width="22" height="22"/><rect x="616" y="0" width="22" height="22"/><rect x="638" y="22" width="22" height="22"/><rect x="660" y="0" width="22" height="22"/><rect x="682" y="22" width="22" height="22"/><rect x="704" y="0" width="22" height="22"/><rect x="726" y="22" width="22" height="22"/><rect x="748" y="0" width="22" height="22"/><rect x="770" y="22" width="22" height="22"/><rect x="792" y="0" width="22" height="22"/></g></svg></div></div>
+        <p class="epi">The Hedge Knight and his Squire</p>
+        <p class="dtag">File 05 · grimwolf36 · Squire build</p>
+        <h3>Grim</h3>
+        <p class="dcls">Duelist · Knight, with a squire</p>
+        <p class="dline">A KNIGHT with a dutiful squire, and all in on the squire. Full Dunk and Egg energy: one big hedge knight, one small squire wearing the good gear, two bodies for one party slot.</p>
+        <blockquote class="wq"><p>"For the Lady, for the realm, and for the squire carrying all of it."</p><footer>Grim, channeling Louen Leoncoeur of Bretonnia</footer></blockquote>
+        <div class="dstats"><div><b>Knight</b><i>Class</i></div><div><b>+1</b><i>Squire</i></div><div class="unk"><b>?</b><i>Level</i></div><div class="unk"><b>?</b><i>Life</i></div></div>
+        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>A second front line.</li><li>The squire: an extra body that comes back 15 seconds after it dies.</li><li>Possible aura support: the squire meta has an aurabot version.</li></ul></div><div class="need"><h4>Still need</h4><ul><li>PoB export</li><li>Character sheet</li><li>What kills them</li><li>A screenshot</li><li>Level</li></ul></div></div>
+        <p class="assume"><b>Assumed</b>Doubling down on the squire meta: Esteemed Mentor for Summon Squire, then gear and skill gems go on the squire. He still builds his own way, so the sheet decides.</p>
+      </div>
+    </article>
+    <article class="dos flip t-dji" id="guac">
+      <span class="stampd pend">Intel pending</span>
+      <figure class="dpic emb" role="img" aria-label="Portrait incoming. Until then: one lamp, three djinn."><div data-plx="0.24"><svg viewBox="0 0 400 520"><path d="M214 318c-70-40 60-70-10-120s50-90-6-150" fill="none" stroke="#3fc1b0" stroke-width="18" stroke-linecap="round" opacity=".45"/><path d="M214 318c-50-40 50-70-6-120" fill="none" stroke="#e3b341" stroke-width="5" stroke-linecap="round" opacity=".7"/></svg></div><div data-plx="0.12"><svg viewBox="0 0 400 520"><g class="orbit"><circle cx="200" cy="120" r="20" fill="#e3b341"/><circle cx="96" cy="300" r="20" fill="#3fc1b0"/><circle cx="304" cy="300" r="20" fill="#e64a3c"/></g></svg></div><div data-plx="0.04"><svg viewBox="0 0 400 520"><path d="M110 372q90-50 180 0-10 56-90 56t-90-56z" fill="#1b1408" stroke="#e3b341" stroke-width="6"/><path d="M290 380q64-20 76-64-30 16-66 22" fill="#e3b341"/><path d="M110 380q-40-6-40 26 0 24 34 14" fill="none" stroke="#e3b341" stroke-width="7"/><path d="M176 346h48l-8-22h-32z" fill="#e3b341"/><path d="M150 428h100v16H150z" fill="#e3b341"/></svg></div><div class="pt up" aria-hidden="true"><i style="left:69%;animation-duration:7.9s;animation-delay:7.2s"></i><i style="left:72%;animation-duration:7.5s;animation-delay:0.3s"></i><i style="left:52%;animation-duration:7.7s;animation-delay:2.6s"></i><i style="left:74%;animation-duration:10.8s;animation-delay:1.3s"></i><i style="left:79%;animation-duration:11.0s;animation-delay:7.6s"></i><i style="left:84%;animation-duration:8.3s;animation-delay:7.4s"></i><i style="left:72%;animation-duration:9.7s;animation-delay:3.7s"></i><i style="left:27%;animation-duration:9.1s;animation-delay:7.1s"></i><i style="left:87%;animation-duration:11.0s;animation-delay:4.9s"></i><i style="left:10%;animation-duration:12.3s;animation-delay:2.0s"></i></div><figcaption>Portrait incoming. Until then: one lamp, three djinn.</figcaption></figure>
+      <div class="dbody"><div class="fx" aria-hidden="true"><div class="art" data-plx="0.1"><img src="img/coop-art-dread.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></div><div data-plx="0.34"><span class="word">Djinn</span></div><div data-plx="0.16"><svg style="left:0;bottom:12%;width:100%" viewBox="0 0 800 80" preserveAspectRatio="none"><path d="M0 80Q120 10 260 50T520 40 800 30V80Z" fill="#e3b341" opacity=".1"/><path d="M0 80Q200 30 380 60T800 50V80Z" fill="#3fc1b0" opacity=".1"/></svg></div></div>
+        <p class="epi">The Djinn Caller</p>
+        <p class="dtag">File 06 · Guac · Solo artist</p>
+        <h3>Guac</h3>
+        <p class="dcls">Sorceress · Djinn</p>
+        <p class="dline">A djinn sorc around level 90 who mostly solos. Stands back, points, and the djinn do the work. The crew wants him in the party and his genies on the boss.</p>
+        <blockquote class="wq"><p>"A king does not cast. A king points, and three djinn obey."</p><footer>Guac, channeling Settra the Imperishable</footer></blockquote>
+        <div class="dstats"><div><b>~90</b><i>Level</i></div><div><b>3</b><i>Djinn</i></div><div><b>Solo</b><i>Mode</i></div><div class="unk"><b>?</b><i>Life</i></div></div>
+        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>Damage that does not need him in melee range.</li><li>Djinn commands: some of them help allies, not just the caster.</li><li>A solo-proven level 90. No carry needed.</li></ul></div><div class="need"><h4>Still need</h4><ul><li>PoB export</li><li>Character sheet</li><li>What kills them</li><li>A screenshot</li></ul></div></div>
+        <p class="assume"><b>Assumed</b>Disciple of Varashta, the Sorceress ascendancy that commands three djinn. Which commands he runs: unknown.</p>
+      </div>
+    </article>
+    <article class="dos t-pal" id="quijibo">
+      <span class="stampd part">Partial</span>
+      <figure class="dpic"><img data-plx="0.1" src="img/coop-quij.webp" alt="Quijibo's duelist in game: grey plate armour, a short blade in each hand, standing on a mosaic floor beside the bloodied body of a huge boss and its gold-trimmed greatsword" width="1017" height="802" loading="lazy" decoding="async" style="object-position:72% 30%"><span class="ov"></span><figcaption>Quijibo, two blades out, next to something much bigger that lost.</figcaption></figure>
+      <div class="dbody"><div class="fx" aria-hidden="true"><div class="art" data-plx="0.1"><img src="img/coop-art-gates.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></div><div data-plx="0.34"><span class="word">Paladin</span></div><div data-plx="0.18"><svg style="right:-10%;top:0;width:min(70%,520px)" viewBox="0 0 400 520"><g class="spin" fill="#e9c46a" opacity=".13"><path d="M200 250L530 250L526 296Z"/><path d="M200 250L497 393L474 433Z"/><path d="M200 250L405 508L367 534Z"/><path d="M200 250L273 571L227 578Z"/><path d="M200 250L126 571L82 558Z"/><path d="M200 250L-5 508L-39 476Z"/><path d="M200 250L-97 393L-114 350Z"/><path d="M200 250L-130 250L-126 203Z"/><path d="M200 250L-97 106L-74 66Z"/><path d="M200 250L-5 -8L32 -34Z"/><path d="M200 250L126 -71L172 -78Z"/><path d="M200 250L273 -71L317 -58Z"/><path d="M200 250L405 -8L439 23Z"/><path d="M200 250L497 106L514 149Z"/></g><circle cx="200" cy="250" r="90" fill="none" stroke="#fff3c4" stroke-width="4" opacity=".25"/></svg></div></div><div class="pt up" aria-hidden="true"><i style="left:34%;animation-duration:11.8s;animation-delay:8.8s"></i><i style="left:40%;animation-duration:11.1s;animation-delay:3.2s"></i><i style="left:80%;animation-duration:11.7s;animation-delay:7.8s"></i><i style="left:7%;animation-duration:11.6s;animation-delay:8.7s"></i><i style="left:81%;animation-duration:9.1s;animation-delay:2.2s"></i><i style="left:74%;animation-duration:10.6s;animation-delay:3.9s"></i><i style="left:78%;animation-duration:9.5s;animation-delay:3.0s"></i><i style="left:70%;animation-duration:8.6s;animation-delay:0.5s"></i></div>
+        <p class="epi">The Paladin</p>
+        <p class="dtag">File 07 · HIGEQuijibo · Homebrew</p>
+        <h3>Quijibo</h3>
+        <p class="dcls">Duelist · Master at Arms</p>
+        <p class="dline">A man at arms going full martial paladin, dual-wielding one-handers. Took the oath, wrote his own build, smites first and prays after. Coming up through the atlas.</p>
+        <blockquote class="wq"><p>"Faith is my shield. The second sword is also my shield."</p><footer>Quijibo, channeling Luthor Huss, Prophet of Sigmar</footer></blockquote>
+        <div class="dstats"><div><b>2x 1H</b><i>Weapons</i></div><div><b>DIY</b><i>Build</i></div><div class="unk"><b>?</b><i>Level</i></div><div class="unk"><b>?</b><i>Life</i></div></div>
+        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>A second melee on the boss.</li><li>Paladin energy. Every party needs one guy who believes.</li><li>A build nobody has a guide for, so nobody knows its ceiling.</li></ul></div><div class="need"><h4>Still need</h4><ul><li>PoB export</li><li>Character sheet</li><li>What kills them</li><li>A screenshot</li><li>Level</li></ul></div></div>
+        <p class="assume"><b>Homebrew</b>Builds organically. No guide to compare against, so the sheet matters most here.</p>
+      </div>
+    </article>
+    <article class="dos flip t-wit" id="talz">
+      <span class="stampd pend">Intel pending</span>
+      <figure class="dpic emb" role="img" aria-label="Portrait incoming. The question mark is the ascendancy."><div data-plx="0.24"><svg viewBox="0 0 400 520"><path d="M250 60a110 110 0 1 0 70 180A92 92 0 1 1 250 60z" fill="#e0c3fc" opacity=".8"/><g fill="#e0c3fc" opacity=".7"><circle cx="90" cy="90" r="3"/><circle cx="60" cy="200" r="2"/><circle cx="330" cy="330" r="3"/><circle cx="120" cy="40" r="2"/></g></svg></div><div data-plx="0.06"><svg viewBox="0 0 400 520"><g fill="#a06cd5" opacity=".9"><circle class="bub" cx="170" cy="330" r="9"/><circle class="bub" cx="215" cy="330" r="6" style="animation-delay:1.3s"/><circle class="bub" cx="240" cy="330" r="11" style="animation-delay:2.4s"/></g><path d="M96 330h208c0 78-40 120-104 120S96 408 96 330z" fill="#14101c" stroke="#a06cd5" stroke-width="6"/><path d="M84 318h232v18H84z" fill="#a06cd5"/><path d="M150 450l-16 34M250 450l16 34" stroke="#a06cd5" stroke-width="8" stroke-linecap="round"/><text x="200" y="402" text-anchor="middle" style="font:900 44px Cinzel,serif;fill:#e0c3fc">?</text></svg></div><div class="pt up" aria-hidden="true"><i style="left:3%;animation-duration:7.4s;animation-delay:7.8s"></i><i style="left:53%;animation-duration:13.6s;animation-delay:4.0s"></i><i style="left:55%;animation-duration:13.2s;animation-delay:2.2s"></i><i style="left:55%;animation-duration:8.2s;animation-delay:3.8s"></i><i style="left:16%;animation-duration:9.5s;animation-delay:4.6s"></i><i style="left:6%;animation-duration:9.7s;animation-delay:1.7s"></i><i style="left:65%;animation-duration:8.2s;animation-delay:7.6s"></i><i style="left:16%;animation-duration:11.7s;animation-delay:6.8s"></i><i style="left:35%;animation-duration:10.8s;animation-delay:1.4s"></i><i style="left:62%;animation-duration:8.0s;animation-delay:3.8s"></i></div><figcaption>Portrait incoming. The question mark is the ascendancy.</figcaption></figure>
+      <div class="dbody"><div class="fx" aria-hidden="true"><div class="art" data-plx="0.1"><img src="img/coop-art-deshar.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></div><div data-plx="0.34"><span class="word">Witch</span></div><div data-plx="0.16"><svg style="right:4%;top:10%;width:min(40%,260px)" viewBox="0 0 200 200"><path d="M130 20a80 80 0 1 0 50 130A66 66 0 1 1 130 20z" fill="#a06cd5" opacity=".22"/></svg></div></div>
+        <p class="epi">The Witch</p>
+        <p class="dtag">File 08 · Talz · Unascended</p>
+        <h3>Talz</h3>
+        <p class="dcls">Witch · No ascendancy</p>
+        <p class="dline">Level 90. Witch. Still no ascendancy, lol. Got to endgame on raw base-class power, which is either the most impressive or the most stubborn thing on this page.</p>
+        <blockquote class="wq"><p>"Ascendancy is a crutch for lesser sorceresses. I will get to it."</p><footer>Talz, channeling Morathi, the Hag Sorceress</footer></blockquote>
+        <div class="dstats"><div><b>90</b><i>Level</i></div><div><b>None</b><i>Ascendancy</i></div><div><b>Witch</b><i>Class</i></div><div class="unk"><b>?</b><i>Life</i></div></div>
+        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>Level 90 without ascendancy points. Imagine with them.</li><li>A caster at range, behind three melee.</li><li>The crew's first group quest: get Talz ascended.</li></ul></div><div class="need"><h4>Still need</h4><ul><li>PoB export</li><li>Character sheet</li><li>What kills them</li><li>A screenshot</li></ul></div></div>
+        <p class="assume"><b>Origin</b>Unknown build. Eight ascendancy points are sitting on the table.</p>
+      </div>
+    </article>
+    <div class="tomb">
+      <svg viewBox="0 0 110 130" aria-hidden="true"><path d="M15 125V50a40 40 0 0 1 80 0v75z" fill="#1b2027" stroke="#49525f" stroke-width="4"/><path d="M55 40v44M38 56h34" stroke="#8b8778" stroke-width="6" stroke-linecap="round"/><path d="M0 126h110" stroke="#49525f" stroke-width="4"/></svg>
+      <div><b>Here rests the run of Higgins</b><span>Fell to Lumerius, the Saviour, at the end of Act 5, and logged off. No shame: GGG has patched that fight more than once since launch. The seat stays warm and the res is free.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="chap" aria-labelledby="c7">
+  <div class="wrap">
+    <header class="chead"><h2 class="chh" id="c7">Session one</h2></header>
+    <ol class="nextg">
+      <li><div><b>One juiced T15 as a squad of four</b><span>Note who dies, to what, and whether having a front line changed anything.</span></div><i>Map</i></li>
+      <li><div><b>Same boss, two ways</b><span>Once everyone for themselves, once with the plan: control first, debuffs up, then damage. Time both. That ratio is S.</span></div><i>Lab</i></li>
+      <li><div><b>Read the live party table</b><span>Plug in a controller and check the party bonus numbers the game shows. Our table is mostly pre-1.0.</span></div><i>Verify</i></li>
+      <li><div><b>Pick the last-hitter</b><span>Rarity only counts for the killer. Everyone brings their number; highest takes the kill.</span></div><i>Loot</i></li>
+      <li><div><b>Screenshot and PoB from everyone</b><span>That is what fills in the question marks above.</span></div><i>Intel</i></li>
+      <li><div><b>One-line verdict from each player</b><span>In their words. Goes straight on the page.</span></div><i>Quotes</i></li>
+    </ol>
   </div>
 </section>
 
 <section class="chap" aria-labelledby="c5">
   <div class="wrap">
-    <header class="chead"><span class="num" aria-hidden="true">III</span><h2 class="chh" id="c5">The synergy lab</h2>
-      <p class="lede">Can eight solo builds be worth more together than apart? We did the math. The math says: only if we actually combo.</p></header>
+    <header class="chead"><h2 class="chh" id="c5">The synergy model</h2></header>
     <div class="lab">
       <h3>1. The model</h3>
       <p>Take N players who each do the same damage alone. In a party their damage adds up, monster Life goes up by L(N), and total drops go up by b(N). Split the loot N ways and you get loot per head, relative to farming solo:</p>
@@ -912,16 +1099,15 @@ html{scrollbar-color:#8a6a25 #07090c}
       <p>S is the synergy multiplier: how much more the party kills than the sum of its solo parts, from debuffs, crowd control, uptime and not dying. With S = 1 (six people playing solo next to each other) every party size loses to solo. Setting R = 1 gives the break-even:</p>
       <div class="eq"><span>S* =</span><span class="fr"><span>L<sub>N</sub></span><span>1 + b<sub>N</sub></span></span><span class="no">Eq. 2</span></div>
       <div class="labg">
-        <div>
-          <div class="tbl"><table>
-            <thead><tr><th>N</th><th>L maps</th><th>L boss</th><th>b</th><th>R at S=1</th><th>S* maps</th><th>S* boss</th></tr></thead>
-            <tbody><tr><td>2</td><td>1.5x</td><td>2x</td><td>+11%</td><td class='bad'>74%</td><td class='k'>1.35x</td><td class='k'>1.80x</td></tr><tr><td>3</td><td>2.0x</td><td>3x</td><td>+22%</td><td class='bad'>61%</td><td class='k'>1.64x</td><td class='k'>2.46x</td></tr><tr><td>4</td><td>2.5x</td><td>4x</td><td>+32%</td><td class='bad'>53%</td><td class='k'>1.89x</td><td class='k'>3.03x</td></tr><tr><td>5</td><td>3.0x</td><td>5x</td><td>+42%</td><td class='bad'>47%</td><td class='k'>2.11x</td><td class='k'>3.52x</td></tr><tr><td>6</td><td>3.5x</td><td>6x</td><td>+51%</td><td class='bad'>43%</td><td class='k'>2.32x</td><td class='k'>3.97x</td></tr></tbody>
-          </table></div>
-          <p class="fig">Table 1. L maps uses normal monster Life (+50% per extra player). L boss uses unique Life (+100%). b is the party loot bonus. R at S=1 is for maps.</p>
+        <div class="keyn">
+          <div><b>1.64x<small>2.46x</small></b><span>Squad of three: maps / bosses</span></div>
+          <div><b>1.89x<small>3.03x</small></b><span>Squad of four: maps / bosses</span></div>
+          <div><b>1.35x<small>1.80x</small></b><span>Duo</span></div>
+          <div><b>2.32x<small>3.97x</small></b><span>Full six</span></div>
         </div>
         <figure><svg viewBox="0 0 560 300" role="img" aria-label="Line chart: synergy multiplier needed to match solo loot per head, by party size. Maps rise from 1.35 at two players to 2.32 at six. Bosses rise from 1.80 at two players to 3.97 at six."><path d="M60 260 H520" stroke="#1f4a44"/><text x="30" y="264" text-anchor="end">1x</text><path d="M60 190 H520" stroke="#1f4a44"/><text x="30" y="194" text-anchor="end">2x</text><path d="M60 120 H520" stroke="#1f4a44"/><text x="30" y="124" text-anchor="end">3x</text><path d="M60 50 H520" stroke="#1f4a44"/><text x="30" y="54" text-anchor="end">4x</text><text x="60" y="284" text-anchor="middle">N=2</text><text x="170" y="284" text-anchor="middle">N=3</text><text x="280" y="284" text-anchor="middle">N=4</text><text x="390" y="284" text-anchor="middle">N=5</text><text x="500" y="284" text-anchor="middle">N=6</text><path d="M60 235.4 L170 215.2 L280 197.4 L390 182.1 L500 167.7" fill="none" stroke="#6fd3c1" stroke-width="3"/><path d="M60 203.9 L170 157.9 L280 117.9 L390 83.5 L500 51.9" fill="none" stroke="#ff8a7a" stroke-width="3"/><circle cx="60" cy="235.4" r="5" fill="#6fd3c1"/><text x="60" y="255.4" text-anchor="middle" style="fill:#6fd3c1">1.35</text><circle cx="170" cy="215.2" r="5" fill="#6fd3c1"/><text x="170" y="235.2" text-anchor="middle" style="fill:#6fd3c1">1.64</text><circle cx="280" cy="197.4" r="5" fill="#6fd3c1"/><text x="280" y="217.4" text-anchor="middle" style="fill:#6fd3c1">1.89</text><circle cx="390" cy="182.1" r="5" fill="#6fd3c1"/><text x="390" y="202.1" text-anchor="middle" style="fill:#6fd3c1">2.11</text><circle cx="500" cy="167.7" r="5" fill="#6fd3c1"/><text x="500" y="187.7" text-anchor="middle" style="fill:#6fd3c1">2.32</text><circle cx="60" cy="203.9" r="5" fill="#ff8a7a"/><text x="60" y="193.9" text-anchor="middle" style="fill:#ff8a7a">1.80</text><circle cx="170" cy="157.9" r="5" fill="#ff8a7a"/><text x="170" y="147.9" text-anchor="middle" style="fill:#ff8a7a">2.46</text><circle cx="280" cy="117.9" r="5" fill="#ff8a7a"/><text x="280" y="107.9" text-anchor="middle" style="fill:#ff8a7a">3.03</text><circle cx="390" cy="83.5" r="5" fill="#ff8a7a"/><text x="390" y="73.5" text-anchor="middle" style="fill:#ff8a7a">3.52</text><circle cx="500" cy="51.9" r="5" fill="#ff8a7a"/><text x="500" y="41.9" text-anchor="middle" style="fill:#ff8a7a">3.97</text><text x="70" y="24" style="fill:#ff8a7a">S* bosses</text><text x="70" y="42" style="fill:#6fd3c1">S* maps</text></svg><figcaption>Fig. 1. Synergy needed to beat solo loot per head. Lower is easier.</figcaption></figure>
       </div>
-      <p><b>Reading it.</b> A duo only needs to be 35% better than two soloists to come out ahead on maps. A six-stack needs 2.3x on maps and about 4x on bosses. That matches the group meta: guild guides call three or four the sweet spot and save six for when every slot keeps pace. Bosses are where combos have to carry.</p>
+      <p><b>Reading it.</b> Synergy needed to match solo loot per head. A squad of four needs 1.89x on maps and about 3x on bosses, which is why guild guides call three or four the sweet spot. Bosses are where combos have to carry.</p>
 
       <p>Where S comes from: each synergy layer is its own multiplier, and layers multiply. With k layers of strength m:</p>
       <div class="eq"><span>S = m<sub>1</sub> · m<sub>2</sub> · … · m<sub>k</sub> ≈ m<sup>k</sup></span><span class="no">Eq. 3</span></div>
@@ -948,8 +1134,8 @@ html{scrollbar-color:#8a6a25 #07090c}
       <ul class="hyp">
         <li><b>H1. Armour break is a party buff</b>Six of eight builds hit with physical damage. Soot breaks armour and pins; every physical hitter on that target should gain.<em>Measure: boss kill time with and without Soot</em></li>
         <li><b>H2. A frozen boss is free uptime</b>Stun and freeze duration ignore party Life scaling. If Tat's traps freeze and Capin's mace stuns, five other builds get to stand still and swing.<em>Measure: seconds the boss spends frozen or stunned</em></li>
-        <li><b>H3. Walls plus Slams</b>Soot's Shield Walls shatter to Slams, and a wall broken by a party member may not get his 100% more. Either way it is burst on demand.<em>Measure: does Capin's slam pop the wall</em></li>
-        <li><b>H4. A front line raises everyone's uptime</b>Three melee bodies and a squire between the boss and Tat, Guac and Talz. Casters that never dodge roll keep casting.<em>Measure: back line deaths per run</em></li>
+        <li><b>H3. Walls plus Slams</b>Soot's Shield Walls shatter to Slams, and Capin swings two maces. A wall broken by a party member may not get the 100% more, but it is burst on demand.<em>Measure: does Capin's slam pop the wall</em></li>
+        <li><b>H4. A front line raises everyone's uptime</b>Three melee bodies and a squire between the boss and Guac and Talz, with Tat laying traps from stealth beside them. Casters that never dodge roll keep casting.<em>Measure: back line deaths per run</em></li>
         <li><b>H5. Djinn utility scales with heads</b>The Disciple of Varashta's djinn can act as utility for allies. One buff across six players is six buffs.<em>Measure: ask Guac which commands he runs</em></li>
         <li><b>H6. The carry effect</b>XP is shared and Kody has finished the game. A 96 pulling a squad through red maps levels Quijibo, Grim and Capin faster than they level alone.<em>Measure: XP per hour, squad vs solo</em></li>
       </ul>
@@ -958,217 +1144,15 @@ html{scrollbar-color:#8a6a25 #07090c}
   </div>
 </section>
 
-<section class="band r" aria-labelledby="b2">
-  <img data-plx="0.2" src="img/coop-art-town3.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async" style="object-position:40% 50%">
-  <div class="cap"><h2 class="shout" id="b2">The tavern</h2><p>Where parties form, quests get posted and loot gets split.</p></div>
-</section>
-
-<section class="chap" aria-labelledby="c6">
-  <div class="wrap">
-    <header class="chead"><span class="num" aria-hidden="true">IV</span><h2 class="chh" id="c6"><span class="torch" aria-hidden="true"></span>The quest board</h2>
-      <p class="lede">Posted at the tavern. Take one, bring friends, come back rich.</p></header>
-    <figure class="dmap">
-      <svg viewBox="0 0 1000 430" role="img" aria-label="Dungeon map of the co-op campaign: from camp, through juiced tier 15 maps, Sevira as a party, the Faction War castles and the pinnacle bosses, to an unknown final room marked Silas">
-        <path id="trail" class="trail" d="M70 360C150 360 150 300 215 300S330 170 395 170 500 300 575 300 660 150 735 150 810 270 870 270 900 110 940 96" fill="none" stroke="#e0912b" stroke-width="4" stroke-linecap="round"/>
-        <g fill="#1a140c" stroke="#b9a57e" stroke-width="3">
-          <rect x="40" y="335" width="60" height="50"/><rect x="180" y="268" width="70" height="64"/><rect x="356" y="136" width="78" height="68"/><rect x="536" y="266" width="78" height="68"/><rect x="694" y="114" width="82" height="72"/><rect x="832" y="238" width="76" height="64"/>
-          <rect x="902" y="52" width="80" height="80" stroke="#e0323a"/>
-        </g>
-        <g class="tf" fill="#ffb648"><path d="M44 330q6-14 0-22 12 8 8 22z"/><path d="M96 330q6-14 0-22 12 8 8 22z"/><path d="M360 131q6-14 0-22 12 8 8 22z"/><path d="M698 109q6-14 0-22 12 8 8 22z"/><path d="M906 47q6-14 0-22 12 8 8 22z"/><path d="M970 47q6-14 0-22 12 8 8 22z"/></g>
-        <text class="rl" x="70" y="408" text-anchor="middle">Camp</text><text class="rs" x="70" y="424" text-anchor="middle">Session one</text>
-        <text class="rl" x="215" y="356" text-anchor="middle">Juiced T15s</text><text class="rs" x="215" y="372" text-anchor="middle">Six-stack, no wipes</text>
-        <text class="rl" x="395" y="228" text-anchor="middle">Talz ascends</text><text class="rs" x="395" y="244" text-anchor="middle">Escort quest</text>
-        <text class="rl" x="575" y="358" text-anchor="middle">Sevira</text><text class="rs" x="575" y="374" text-anchor="middle">Party kill</text>
-        <text class="rl" x="735" y="210" text-anchor="middle">Faction War</text><text class="rs" x="735" y="226" text-anchor="middle">100+ castles</text>
-        <text class="rl" x="870" y="326" text-anchor="middle">Pinnacles</text><text class="rs" x="870" y="342" text-anchor="middle">6x boss Life</text>
-        <text x="942" y="106" text-anchor="middle" style="font:900 44px 'Cinzel Decorative',serif;fill:#e0323a">?</text><text class="rl" x="942" y="158" text-anchor="middle" style="fill:#e0323a">Silas</text>
-        <g><g fill="#ece5d5" stroke="#0d0a07" stroke-width="2"><circle r="7" cx="-8" cy="-5"/><circle r="7" cx="8" cy="-5" fill="#94a63f"/><circle r="7" cx="0" cy="7" fill="#c41e28"/><circle r="5" cx="-16" cy="8" fill="#7fb8d4"/><circle r="5" cx="16" cy="8" fill="#e9c46a"/><circle r="5" cx="0" cy="-16" fill="#3fc1b0"/></g>
-          <animateMotion dur="22s" repeatCount="indefinite" rotate="0"><mpath href="#trail"/></animateMotion></g>
-      </svg>
-      <figcaption>The campaign map. The party token walks it on a loop. We have not left camp.</figcaption>
-    </figure>
-    <ul class="qb">
-      <li class="quest"><h3>Assemble the party</h3><p>Get four or more of us online on the same night. Historically the hardest boss in any game.</p><dl><dt>Party</dt><dd>4 to 6</dd><dt>Reward</dt><dd><b>Session one happens</b></dd><dt>Difficulty</dt><dd><span class="pips"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></dd></dl></li>
-      <li class="quest"><h3>The ascension of Talz</h3><p>A level 90 Witch with zero ascendancy points. Escort her through the trials. Stand in the bad so she does not have to.</p><dl><dt>Party</dt><dd>Talz plus 2</dd><dt>Reward</dt><dd><b>An actual ascendancy</b></dd><dt>Difficulty</dt><dd><span class="pips"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></dd></dl></li>
-      <li class="quest"><h3>Six-stack a juiced T15</h3><p>Full party, full juice, +250% Life on trash. Clear it without a wipe, then race the clock against our best solo time.</p><dl><dt>Party</dt><dd>6</dd><dt>Reward</dt><dd><b>+51% loot</b>, and the first real S number for the lab</dd><dt>Difficulty</dt><dd><span class="pips"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></dd></dl></li>
-      <li class="quest"><h3>Everyone to 90, everyone geared</h3><p>Kody carries, XP is shared. Squads of three or four through red maps until nobody in the crew is the slot that slows the party.</p><dl><dt>Party</dt><dd>3 to 4, rotating</dd><dt>Reward</dt><dd><b>A six-stack where every slot keeps pace</b></dd><dt>Difficulty</dt><dd><span class="pips"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></dd></dl></li>
-      <li class="quest"><h3>Sevira, for everyone</h3><p>The Faction War opens for each player who finishes the Blood Lord storyline. Run her as a party until the whole crew is through.</p><dl><dt>Party</dt><dd>Whoever still needs her</dd><dt>Reward</dt><dd><b>The castle war</b>, for all eight</dd><dt>Difficulty</dt><dd><span class="pips"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></dd></dl></li>
-      <li class="quest"><h3>One banner</h3><p>Over 100 castles, three factions, the whole league fighting. Put all of HIGE under one flag and siege together. Siege bosses drop Bloodmark crafting currency.</p><dl><dt>Party</dt><dd>All hands</dd><dt>Reward</dt><dd><b>Castles, treasuries, Bloodmarks</b></dd><dt>Difficulty</dt><dd><span class="pips"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></dd></dl></li>
-      <li class="quest"><h3>Pinnacle night</h3><p>Pinnacle bosses with up to six times the Life. This is the 4x synergy problem from the lab. Freeze it, break it, stun it, then everyone swings.</p><dl><dt>Party</dt><dd>4 first, then 6</dd><dt>Reward</dt><dd><b>Pinnacle drops</b>, last hit to the rarity build</dd><dt>Difficulty</dt><dd><span class="pips"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></dd></dl></li>
-      <li class="quest"><h3>Avenge Higgins</h3><p>Lumerius, the Saviour. If Higgins logs back in, the party walks him through Act 5 and makes it look easy.</p><dl><dt>Party</dt><dd>Higgins plus 5 bodyguards</dd><dt>Reward</dt><dd><b>A ninth exile</b></dd><dt>Difficulty</dt><dd><span class="pips"><i class="on"></i><i></i><i></i><i></i><i></i></span></dd></dl></li>
-      <li class="quest"><h3>Find Silas</h3><p>Sevira was the Sovereign of Silas. Nobody has found where the master is. Last room on the map. Bring everyone.</p><dl><dt>Party</dt><dd>All hands</dd><dt>Reward</dt><dd><b>Unknown.</b> That is the point.</dd><dt>Difficulty</dt><dd><span class="pips"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></dd></dl></li>
-    </ul>
-    <p class="house"><b>House rules.</b> Default squad is three or four; six is for the big nights. Free-for-all loot and trust. Highest rarity takes the last hit on rares and bosses. Two sit out each six-stack and nobody sits twice in a row.</p>
-  </div>
-</section>
-
-<section class="band l" aria-labelledby="b3">
-  <img data-plx="0.2" src="img/coop-art-camp1.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async" style="object-position:30% 40%">
-  <div class="cap"><h2 class="shout" id="b3">The exiles</h2><p>Eight files. Read them by the fire.</p></div>
-</section>
-
-<section class="chap" aria-labelledby="c2">
-  <div class="wrap">
-    <header class="chead"><span class="num" aria-hidden="true">V</span><h2 class="chh" id="c2"><span class="torch" aria-hidden="true"></span>The dossiers</h2>
-      <p class="lede">One file each, in alphabetical order, same size for everyone. A question mark means we have not seen the sheet. "Assumed" means we guessed from the guides they follow.</p></header>
-    <ul class="cnav" aria-label="Jump to a dossier"><li><a href="#capin" style="--c:#7fb8d4">CapinCrunch</a></li><li><a href="#grim" style="--c:#6f9ab0">Grim</a></li><li><a href="#guac" style="--c:#3fc1b0">Guac</a></li><li><a href="#kody" style="--c:#d7263d">Kody</a></li><li><a href="#quijibo" style="--c:#e9c46a">Quijibo</a></li><li><a href="#soot" style="--c:#c41e28">Soot</a></li><li><a href="#talz" style="--c:#a06cd5">Talz</a></li><li><a href="#tat" style="--c:#94a63f">Tat</a></li></ul>
-    
-    <article class="dos t-vik" id="capin">
-      <span class="stampd part">Partial</span>
-      <figure class="dpic"><img data-plx="0.1" src="img/coop-capin.webp" alt="CapinCrunch's Titan in game: a hulking figure in dark feathered wings and red armour with a skeletal hand across the chest, a tall ornate mace at his side, standing in a ring of fire on a mosaic floor" width="935" height="860" loading="lazy" decoding="async" style="object-position:52% 30%"><span class="ov"></span><figcaption>CapinCrunch. Wings, a ring of fire, and one very large mace.</figcaption></figure>
-      <div class="dbody"><div class="fx" aria-hidden="true"><div class="art" data-plx="0.1"><img src="img/coop-art-prison.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></div><div data-plx="0.34"><span class="word">Viking</span></div><div data-plx="0.14"><svg style="left:40%;top:15%;width:60%" viewBox="0 0 800 40" preserveAspectRatio="xMinYMid slice"><defs><g id="rn" fill="none" stroke="#7fb8d4" stroke-width="3" stroke-linecap="round"><path d="M0 0V30M0 4l10-6M0 14l10-6"/><path d="M26 30V0l10 12V30"/><path d="M52 0V30M52 8l8 6-8 6"/><path d="M78 30V0l8 6-8 6 8 12"/><path d="M109 30V0M109 0l-7 8M109 0l7 8"/><path d="M130 0V30M130 0l10 10M130 12l10 10"/></g></defs><g opacity=".34"><use href="#rn" x="8" y="4"/><use href="#rn" x="176" y="4"/><use href="#rn" x="344" y="4"/><use href="#rn" x="512" y="4"/><use href="#rn" x="680" y="4"/></g></svg><svg style="right:2%;top:24%;width:min(42%,300px)" viewBox="0 0 400 420" opacity=".3"><g stroke="#c9d3da" stroke-linecap="round"><path d="M96 96L304 330M304 96L96 330" stroke-width="11"/></g><circle cx="200" cy="214" r="96" fill="#14202a" stroke="#7fb8d4" stroke-width="6"/><path d="M200 118A96 96 0 0 1 296 214H200zM200 310A96 96 0 0 1 104 214h96z" fill="#7fb8d4" opacity=".5"/><circle cx="200" cy="214" r="25" fill="#c9d3da"/></svg><svg style="left:0;bottom:15%;width:100%" viewBox="0 0 800 30" preserveAspectRatio="none"><path d="M0 15q25-22 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0" fill="none" stroke="#7fb8d4" stroke-width="3" opacity=".3"/></svg></div></div><div class="pt fall" aria-hidden="true"><i style="left:43%;animation-duration:9.5s;animation-delay:2.7s"></i><i style="left:37%;animation-duration:11.8s;animation-delay:2.1s"></i><i style="left:7%;animation-duration:8.1s;animation-delay:2.9s"></i><i style="left:47%;animation-duration:11.1s;animation-delay:2.8s"></i><i style="left:39%;animation-duration:11.4s;animation-delay:4.9s"></i><i style="left:2%;animation-duration:9.2s;animation-delay:5.3s"></i><i style="left:61%;animation-duration:13.5s;animation-delay:0.6s"></i><i style="left:82%;animation-duration:7.4s;animation-delay:2.7s"></i></div>
-        <p class="epi">The Viking</p>
-        <p class="dtag">File 01 · higecapin · Origin unknown</p>
-        <h3 class="long">CapinCrunch</h3>
-        <p class="dcls">Warrior · Titan</p>
-        <p class="dline">A Titan straight off the longship with a BIG mace and no plan B. If it works the way a mace that size should work, things get flat and stay stunned.</p>
-        <blockquote class="wq"><p>"I crossed a sea to challenge your strongest. Then I hit him with this."</p><footer>Capin, channeling Wulfrik the Wanderer</footer></blockquote>
-        <div class="dstats"><div><b>Titan</b><i>Class</i></div><div><b>Big mace</b><i>Weapon</i></div><div class="unk"><b>?</b><i>Level</i></div><div class="unk"><b>?</b><i>Life</i></div></div>
-        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>Slams. The floor is a weapon.</li><li>Heavy hits that should stagger whatever the party is on.</li><li>Soot's Shield Walls shatter to Slams. Combo to test.</li></ul></div><div class="need"><h4>Still need</h4><ul><li>PoB export</li><li>Character sheet</li><li>What kills them</li><li>A screenshot</li><li>Level</li></ul></div></div>
-        <p class="assume"><b>Origin</b>Unknown. Guide, homebrew or pure vibes: he has to tell us.</p>
-      </div>
-    </article>
-    <article class="dos flip t-kni" id="grim">
-      <span class="stampd pend">Intel pending</span>
-      <figure class="dpic emb" role="img" aria-label="Portrait incoming. Big shield for the knight, small one for the squire."><div data-plx="0.24"><svg viewBox="0 0 400 520"><path d="M70 500L318 60" stroke="#c9c2b0" stroke-width="9" stroke-linecap="round" opacity=".7"/><path d="M318 60l14-26" stroke="#d2a84c" stroke-width="6" stroke-linecap="round"/><path class="flut" d="M318 60q34 2 66-12-10 22 0 40-34-10-58 4z" fill="#d2a84c" opacity=".9"/><path d="M98 450l26 15" stroke="#6f9ab0" stroke-width="16" stroke-linecap="round" opacity=".8"/></svg></div><div data-plx="0.1"><svg viewBox="0 0 400 520"><path d="M100 120h180v118c0 84-90 136-90 136s-90-52-90-136z" fill="#131c24" stroke="#6f9ab0" stroke-width="6"/><path d="M116 262l74-70 74 70" fill="none" stroke="#d2a84c" stroke-width="20" stroke-linejoin="miter"/><path d="M100 120h180v34H100z" fill="#6f9ab0" opacity=".55"/><circle cx="190" cy="137" r="6" fill="#d2a84c"/><circle cx="140" cy="137" r="6" fill="#d2a84c"/><circle cx="240" cy="137" r="6" fill="#d2a84c"/></svg></div><div data-plx="0.02"><svg viewBox="0 0 400 520"><ellipse class="bob" cx="304" cy="402" rx="42" ry="56" fill="#1b2027" stroke="#d2a84c" stroke-width="5"/><path d="M276 414l28-26 28 26" fill="none" stroke="#6f9ab0" stroke-width="9"/></svg></div><div class="pt fall" aria-hidden="true"><i style="left:68%;animation-duration:13.0s;animation-delay:3.6s"></i><i style="left:31%;animation-duration:10.4s;animation-delay:7.0s"></i><i style="left:49%;animation-duration:9.1s;animation-delay:1.8s"></i><i style="left:13%;animation-duration:11.9s;animation-delay:8.9s"></i><i style="left:36%;animation-duration:10.8s;animation-delay:7.1s"></i><i style="left:16%;animation-duration:11.8s;animation-delay:2.7s"></i><i style="left:28%;animation-duration:11.2s;animation-delay:5.2s"></i><i style="left:49%;animation-duration:9.9s;animation-delay:5.1s"></i><i style="left:65%;animation-duration:7.6s;animation-delay:5.1s"></i><i style="left:65%;animation-duration:12.5s;animation-delay:1.9s"></i></div><figcaption>Portrait incoming. Big shield for the knight, small one for the squire.</figcaption></figure>
-      <div class="dbody"><div class="fx" aria-hidden="true"><div class="art" data-plx="0.1"><img src="img/coop-art-plaza.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></div><div data-plx="0.34"><span class="word">Hedge Knight</span></div><div data-plx="0.12"><svg style="left:0;top:14%;width:100%" viewBox="0 0 800 44" preserveAspectRatio="none"><g fill="#6f9ab0" opacity=".16"><rect x="0" y="0" width="22" height="22"/><rect x="22" y="22" width="22" height="22"/><rect x="44" y="0" width="22" height="22"/><rect x="66" y="22" width="22" height="22"/><rect x="88" y="0" width="22" height="22"/><rect x="110" y="22" width="22" height="22"/><rect x="132" y="0" width="22" height="22"/><rect x="154" y="22" width="22" height="22"/><rect x="176" y="0" width="22" height="22"/><rect x="198" y="22" width="22" height="22"/><rect x="220" y="0" width="22" height="22"/><rect x="242" y="22" width="22" height="22"/><rect x="264" y="0" width="22" height="22"/><rect x="286" y="22" width="22" height="22"/><rect x="308" y="0" width="22" height="22"/><rect x="330" y="22" width="22" height="22"/><rect x="352" y="0" width="22" height="22"/><rect x="374" y="22" width="22" height="22"/><rect x="396" y="0" width="22" height="22"/><rect x="418" y="22" width="22" height="22"/><rect x="440" y="0" width="22" height="22"/><rect x="462" y="22" width="22" height="22"/><rect x="484" y="0" width="22" height="22"/><rect x="506" y="22" width="22" height="22"/><rect x="528" y="0" width="22" height="22"/><rect x="550" y="22" width="22" height="22"/><rect x="572" y="0" width="22" height="22"/><rect x="594" y="22" width="22" height="22"/><rect x="616" y="0" width="22" height="22"/><rect x="638" y="22" width="22" height="22"/><rect x="660" y="0" width="22" height="22"/><rect x="682" y="22" width="22" height="22"/><rect x="704" y="0" width="22" height="22"/><rect x="726" y="22" width="22" height="22"/><rect x="748" y="0" width="22" height="22"/><rect x="770" y="22" width="22" height="22"/><rect x="792" y="0" width="22" height="22"/></g></svg></div></div>
-        <p class="epi">The Hedge Knight and his Squire</p>
-        <p class="dtag">File 02 · grimwolf36 · Homebrew</p>
-        <h3>Grim</h3>
-        <p class="dcls">Duelist · Knight, with a squire</p>
-        <p class="dline">A KNIGHT with a dutiful squire. Full Dunk and Egg energy: one big hedge knight, one small squire, two bodies for one party slot. Built his own way, no guide open in the other tab.</p>
-        <blockquote class="wq"><p>"For the Lady, for the realm, and for the squire carrying all of it."</p><footer>Grim, channeling Louen Leoncoeur of Bretonnia</footer></blockquote>
-        <div class="dstats"><div><b>Knight</b><i>Class</i></div><div><b>+1</b><i>Squire</i></div><div class="unk"><b>?</b><i>Level</i></div><div class="unk"><b>?</b><i>Life</i></div></div>
-        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>A second front line.</li><li>The squire: one more body between the boss and the casters.</li><li>The only actual knight on a page full of guys calling themselves knights.</li></ul></div><div class="need"><h4>Still need</h4><ul><li>PoB export</li><li>Character sheet</li><li>What kills them</li><li>A screenshot</li><li>Level</li></ul></div></div>
-        <p class="assume"><b>Homebrew</b>Builds organically. The sheet is the only source of truth.</p>
-      </div>
-    </article>
-    <article class="dos t-dji" id="guac">
-      <span class="stampd pend">Intel pending</span>
-      <figure class="dpic emb" role="img" aria-label="Portrait incoming. Until then: one lamp, three djinn."><div data-plx="0.24"><svg viewBox="0 0 400 520"><path d="M214 318c-70-40 60-70-10-120s50-90-6-150" fill="none" stroke="#3fc1b0" stroke-width="18" stroke-linecap="round" opacity=".45"/><path d="M214 318c-50-40 50-70-6-120" fill="none" stroke="#e3b341" stroke-width="5" stroke-linecap="round" opacity=".7"/></svg></div><div data-plx="0.12"><svg viewBox="0 0 400 520"><g class="orbit"><circle cx="200" cy="120" r="20" fill="#e3b341"/><circle cx="96" cy="300" r="20" fill="#3fc1b0"/><circle cx="304" cy="300" r="20" fill="#e64a3c"/></g></svg></div><div data-plx="0.04"><svg viewBox="0 0 400 520"><path d="M110 372q90-50 180 0-10 56-90 56t-90-56z" fill="#1b1408" stroke="#e3b341" stroke-width="6"/><path d="M290 380q64-20 76-64-30 16-66 22" fill="#e3b341"/><path d="M110 380q-40-6-40 26 0 24 34 14" fill="none" stroke="#e3b341" stroke-width="7"/><path d="M176 346h48l-8-22h-32z" fill="#e3b341"/><path d="M150 428h100v16H150z" fill="#e3b341"/></svg></div><div class="pt up" aria-hidden="true"><i style="left:20%;animation-duration:10.2s;animation-delay:3.8s"></i><i style="left:28%;animation-duration:7.2s;animation-delay:2.4s"></i><i style="left:78%;animation-duration:12.4s;animation-delay:6.6s"></i><i style="left:3%;animation-duration:9.3s;animation-delay:3.6s"></i><i style="left:45%;animation-duration:7.2s;animation-delay:3.5s"></i><i style="left:49%;animation-duration:10.9s;animation-delay:7.6s"></i><i style="left:37%;animation-duration:12.5s;animation-delay:6.3s"></i><i style="left:47%;animation-duration:8.6s;animation-delay:6.9s"></i><i style="left:57%;animation-duration:8.9s;animation-delay:5.2s"></i><i style="left:73%;animation-duration:11.3s;animation-delay:3.6s"></i></div><figcaption>Portrait incoming. Until then: one lamp, three djinn.</figcaption></figure>
-      <div class="dbody"><div class="fx" aria-hidden="true"><div class="art" data-plx="0.1"><img src="img/coop-art-dread.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></div><div data-plx="0.34"><span class="word">Djinn</span></div><div data-plx="0.16"><svg style="left:0;bottom:12%;width:100%" viewBox="0 0 800 80" preserveAspectRatio="none"><path d="M0 80Q120 10 260 50T520 40 800 30V80Z" fill="#e3b341" opacity=".1"/><path d="M0 80Q200 30 380 60T800 50V80Z" fill="#3fc1b0" opacity=".1"/></svg></div></div>
-        <p class="epi">The Djinn Caller</p>
-        <p class="dtag">File 03 · Guac · Solo artist</p>
-        <h3>Guac</h3>
-        <p class="dcls">Sorceress · Djinn</p>
-        <p class="dline">A djinn sorc around level 90 who mostly solos. Stands back, points, and the djinn do the work. The crew wants him in the party and his genies on the boss.</p>
-        <blockquote class="wq"><p>"A king does not cast. A king points, and three djinn obey."</p><footer>Guac, channeling Settra the Imperishable</footer></blockquote>
-        <div class="dstats"><div><b>~90</b><i>Level</i></div><div><b>3</b><i>Djinn</i></div><div><b>Solo</b><i>Mode</i></div><div class="unk"><b>?</b><i>Life</i></div></div>
-        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>Damage that does not need him in melee range.</li><li>Djinn commands: some of them help allies, not just the caster.</li><li>A solo-proven level 90. No carry needed.</li></ul></div><div class="need"><h4>Still need</h4><ul><li>PoB export</li><li>Character sheet</li><li>What kills them</li><li>A screenshot</li></ul></div></div>
-        <p class="assume"><b>Assumed</b>Disciple of Varashta, the Sorceress ascendancy that commands three djinn. Which commands he runs: unknown.</p>
-      </div>
-    </article>
-    <article class="dos flip t-sam" id="kody">
-      <span class="stampd part">Partial</span>
-      <figure class="dpic"><img data-plx="0.1" src="img/coop-kody-chunks.webp" alt="Kody's duelist in game: green and gold armour with a horned crest helm, standing on cobblestones in a wide heap of red, crystalline chunks and blood" width="1360" height="963" loading="lazy" decoding="async" style="object-position:40% 30%"><span class="ov"></span><figcaption>Kody, mid-farm. Everything red used to be a pack.</figcaption></figure>
-      <div class="dbody"><div class="fx" aria-hidden="true"><div class="art" data-plx="0.1"><img src="img/coop-art-crumbling.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></div><div data-plx="0.34"><span class="word">Samurai</span></div><div data-plx="0.2"><svg style="right:-60px;top:6%;width:min(70%,520px)" viewBox="0 0 400 400"><circle cx="230" cy="170" r="150" fill="#d7263d" opacity=".2"/><g fill="none" stroke="#e8dcc0" stroke-linecap="round" opacity=".3"><path d="M40 380Q210 250 372 40" stroke-width="7"/><path d="M360 380Q190 250 28 40" stroke-width="7"/><path d="M78 350l34-27M322 350l-34-27" stroke-width="13" stroke="#d7263d"/><ellipse cx="124" cy="314" rx="17" ry="7" transform="rotate(-38 124 314)" stroke-width="4"/><ellipse cx="276" cy="314" rx="17" ry="7" transform="rotate(38 276 314)" stroke-width="4"/></g></svg></div><div data-plx="0.08"><svg style="left:0;bottom:10%;width:100%" viewBox="0 0 800 120" preserveAspectRatio="none"><path d="M0 120L120 50l70 36 110-76 90 66 80-40 120 60 90-48 120 82z" fill="#d7263d" opacity=".09"/></svg></div></div><div class="pt fall" aria-hidden="true"><i style="left:94%;animation-duration:9.0s;animation-delay:4.3s"></i><i style="left:3%;animation-duration:12.3s;animation-delay:1.4s"></i><i style="left:77%;animation-duration:8.9s;animation-delay:2.9s"></i><i style="left:53%;animation-duration:8.9s;animation-delay:5.1s"></i><i style="left:61%;animation-duration:9.0s;animation-delay:3.2s"></i><i style="left:14%;animation-duration:10.7s;animation-delay:5.8s"></i><i style="left:92%;animation-duration:12.3s;animation-delay:2.0s"></i><i style="left:17%;animation-duration:12.5s;animation-delay:0.5s"></i></div>
-        <p class="epi">The Samurai</p>
-        <p class="dtag">File 04 · KodyCQ · Meta build</p>
-        <h3>Kody</h3>
-        <p class="dcls">Duelist · Master at Arms</p>
-        <p class="dline">Horned kabuto, green lacquer, a two-hand sword in each fist through Giant's Blood. Max-offense Eviscerate: bleeds it, then turns it into CHUNKS. All content done. The ronin farms alone, for now.</p>
-        <blockquote class="wq"><p>"I have mastered every blade there is. So I picked up two of the big ones."</p><footer>Kody, channeling Abhorash, first of the Blood Dragons</footer></blockquote>
-        <div class="dstats"><div><b>96+</b><i>Level</i></div><div><b>All done</b><i>Content</i></div><div><b>2</b><i>Buttons</i></div><div class="unk"><b>?</b><i>Life</i></div></div>
-        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>Map clear. Packs stop existing.</li><li>The most played build of the launch, so the tech is solved.</li><li>Furthest along in the crew: he can carry a leveling squad.</li></ul></div><div class="need"><h4>Still need</h4><ul><li>PoB export</li><li>Character sheet</li><li>What kills them</li><li>A screenshot</li></ul></div></div>
-        <p class="assume"><b>Assumed</b>He follows the endgame guides, so: Engage builds Frenzy Charges, Eviscerate spends them. The guides call it a two-button build.</p>
-      </div>
-    </article>
-    <article class="dos t-pal" id="quijibo">
-      <span class="stampd part">Partial</span>
-      <figure class="dpic"><img data-plx="0.1" src="img/coop-quij.webp" alt="Quijibo's duelist in game: grey plate armour, a short blade in each hand, standing on a mosaic floor beside the bloodied body of a huge boss and its gold-trimmed greatsword" width="1017" height="802" loading="lazy" decoding="async" style="object-position:72% 30%"><span class="ov"></span><figcaption>Quijibo, two blades out, next to something much bigger that lost.</figcaption></figure>
-      <div class="dbody"><div class="fx" aria-hidden="true"><div class="art" data-plx="0.1"><img src="img/coop-art-gates.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></div><div data-plx="0.34"><span class="word">Paladin</span></div><div data-plx="0.18"><svg style="right:-10%;top:0;width:min(70%,520px)" viewBox="0 0 400 520"><g class="spin" fill="#e9c46a" opacity=".13"><path d="M200 250L530 250L526 296Z"/><path d="M200 250L497 393L474 433Z"/><path d="M200 250L405 508L367 534Z"/><path d="M200 250L273 571L227 578Z"/><path d="M200 250L126 571L82 558Z"/><path d="M200 250L-5 508L-39 476Z"/><path d="M200 250L-97 393L-114 350Z"/><path d="M200 250L-130 250L-126 203Z"/><path d="M200 250L-97 106L-74 66Z"/><path d="M200 250L-5 -8L32 -34Z"/><path d="M200 250L126 -71L172 -78Z"/><path d="M200 250L273 -71L317 -58Z"/><path d="M200 250L405 -8L439 23Z"/><path d="M200 250L497 106L514 149Z"/></g><circle cx="200" cy="250" r="90" fill="none" stroke="#fff3c4" stroke-width="4" opacity=".25"/></svg></div></div><div class="pt up" aria-hidden="true"><i style="left:56%;animation-duration:12.6s;animation-delay:0.2s"></i><i style="left:64%;animation-duration:14.0s;animation-delay:1.7s"></i><i style="left:42%;animation-duration:12.5s;animation-delay:0.8s"></i><i style="left:94%;animation-duration:7.7s;animation-delay:1.8s"></i><i style="left:20%;animation-duration:9.7s;animation-delay:4.0s"></i><i style="left:79%;animation-duration:7.0s;animation-delay:1.2s"></i><i style="left:33%;animation-duration:7.8s;animation-delay:5.1s"></i><i style="left:49%;animation-duration:11.0s;animation-delay:6.2s"></i></div>
-        <p class="epi">The Paladin</p>
-        <p class="dtag">File 05 · HIGEQuijibo · Homebrew</p>
-        <h3>Quijibo</h3>
-        <p class="dcls">Duelist · Master at Arms</p>
-        <p class="dline">A man at arms going full martial paladin, dual-wielding one-handers. Took the oath, wrote his own build, smites first and prays after. Coming up through the atlas.</p>
-        <blockquote class="wq"><p>"Faith is my shield. The second sword is also my shield."</p><footer>Quijibo, channeling Luthor Huss, Prophet of Sigmar</footer></blockquote>
-        <div class="dstats"><div><b>2x 1H</b><i>Weapons</i></div><div><b>DIY</b><i>Build</i></div><div class="unk"><b>?</b><i>Level</i></div><div class="unk"><b>?</b><i>Life</i></div></div>
-        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>A second melee on the boss.</li><li>Paladin energy. Every party needs one guy who believes.</li><li>A build nobody has a guide for, so nobody knows its ceiling.</li></ul></div><div class="need"><h4>Still need</h4><ul><li>PoB export</li><li>Character sheet</li><li>What kills them</li><li>A screenshot</li><li>Level</li></ul></div></div>
-        <p class="assume"><b>Homebrew</b>Builds organically. No guide to compare against, so the sheet matters most here.</p>
-      </div>
-    </article>
-    <article class="dos flip t-vam" id="soot">
-      <span class="stampd ok">On file</span>
-      <figure class="dpic"><img data-plx="0.1" src="img/sootsknecht-shield-hero.webp" alt="Sootsknecht in game: a pale vampire knight in a wine-red wyrm-skull helm, blood-red sword in one hand, a candle-lit tower shield as tall as he is in the other" width="1400" height="1342" loading="lazy" decoding="async" style="object-position:60% 14%"><span class="ov"></span><figcaption>Sootsknecht, level 91. The door is the shield.</figcaption></figure>
-      <div class="dbody"><div class="fx" aria-hidden="true"><div class="art" data-plx="0.1"><img src="img/coop-art-cocoon.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></div><div data-plx="0.34"><span class="word">Vampire</span></div></div><div class="pt fall" aria-hidden="true"><i style="left:93%;animation-duration:11.4s;animation-delay:2.8s"></i><i style="left:91%;animation-duration:9.5s;animation-delay:6.9s"></i><i style="left:40%;animation-duration:9.3s;animation-delay:0.2s"></i><i style="left:65%;animation-duration:10.6s;animation-delay:5.5s"></i><i style="left:74%;animation-duration:12.6s;animation-delay:1.3s"></i><i style="left:76%;animation-duration:11.8s;animation-delay:4.6s"></i><i style="left:2%;animation-duration:13.4s;animation-delay:5.1s"></i><i style="left:50%;animation-duration:9.0s;animation-delay:7.1s"></i></div>
-        <p class="epi">The Vampire</p>
-        <p class="dtag">File 06 · HIGEsoot · Theorycrafted</p>
-        <h3>Soot</h3>
-        <p class="dcls">Sootsknecht · Duelist · Master at Arms</p>
-        <p class="dline">Soot von Carstein. One-hand Sable Edge, tower shield, bleed, zero mana. Respecced on Christmas Day into a front-liner so the damage builds have something to stand behind.</p>
-        <blockquote class="wq"><p>"A lord does not farm alone. He holds the door and lets his court feed."</p><footer>Soot, channeling Vlad von Carstein</footer></blockquote>
-        <div class="dstats"><div><b>91</b><i>Level</i></div><div><b>3,118</b><i>Life</i></div><div><b>36%</b><i>Block</i></div><div><b>12,996</b><i>Armour</i></div></div>
-        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>Stands in front. Does not dodge roll.</li><li>Blood Ground, Pin and armour break on the target.</li><li>Shield Walls that body-block. Not top deeps.</li></ul></div></div>
-        <p class="assume"><b>Origin</b>Theorycrafted with an AI over 39 PoB exports. <a href="sootsknecht.html">Full build file</a>.</p>
-      </div>
-    </article>
-    <article class="dos t-wit" id="talz">
-      <span class="stampd pend">Intel pending</span>
-      <figure class="dpic emb" role="img" aria-label="Portrait incoming. The question mark is the ascendancy."><div data-plx="0.24"><svg viewBox="0 0 400 520"><path d="M250 60a110 110 0 1 0 70 180A92 92 0 1 1 250 60z" fill="#e0c3fc" opacity=".8"/><g fill="#e0c3fc" opacity=".7"><circle cx="90" cy="90" r="3"/><circle cx="60" cy="200" r="2"/><circle cx="330" cy="330" r="3"/><circle cx="120" cy="40" r="2"/></g></svg></div><div data-plx="0.06"><svg viewBox="0 0 400 520"><g fill="#a06cd5" opacity=".9"><circle class="bub" cx="170" cy="330" r="9"/><circle class="bub" cx="215" cy="330" r="6" style="animation-delay:1.3s"/><circle class="bub" cx="240" cy="330" r="11" style="animation-delay:2.4s"/></g><path d="M96 330h208c0 78-40 120-104 120S96 408 96 330z" fill="#14101c" stroke="#a06cd5" stroke-width="6"/><path d="M84 318h232v18H84z" fill="#a06cd5"/><path d="M150 450l-16 34M250 450l16 34" stroke="#a06cd5" stroke-width="8" stroke-linecap="round"/><text x="200" y="402" text-anchor="middle" style="font:900 44px Cinzel,serif;fill:#e0c3fc">?</text></svg></div><div class="pt up" aria-hidden="true"><i style="left:53%;animation-duration:8.1s;animation-delay:1.6s"></i><i style="left:20%;animation-duration:8.2s;animation-delay:1.9s"></i><i style="left:32%;animation-duration:10.0s;animation-delay:0.3s"></i><i style="left:70%;animation-duration:13.4s;animation-delay:2.8s"></i><i style="left:43%;animation-duration:13.6s;animation-delay:5.5s"></i><i style="left:65%;animation-duration:9.3s;animation-delay:7.8s"></i><i style="left:77%;animation-duration:11.2s;animation-delay:8.2s"></i><i style="left:77%;animation-duration:10.2s;animation-delay:5.7s"></i><i style="left:30%;animation-duration:7.0s;animation-delay:8.3s"></i><i style="left:69%;animation-duration:9.5s;animation-delay:3.8s"></i></div><figcaption>Portrait incoming. The question mark is the ascendancy.</figcaption></figure>
-      <div class="dbody"><div class="fx" aria-hidden="true"><div class="art" data-plx="0.1"><img src="img/coop-art-deshar.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></div><div data-plx="0.34"><span class="word">Witch</span></div><div data-plx="0.16"><svg style="right:4%;top:10%;width:min(40%,260px)" viewBox="0 0 200 200"><path d="M130 20a80 80 0 1 0 50 130A66 66 0 1 1 130 20z" fill="#a06cd5" opacity=".22"/></svg></div></div>
-        <p class="epi">The Witch</p>
-        <p class="dtag">File 07 · Talz · Unascended</p>
-        <h3>Talz</h3>
-        <p class="dcls">Witch · No ascendancy</p>
-        <p class="dline">Level 90. Witch. Still no ascendancy, lol. Got to endgame on raw base-class power, which is either the most impressive or the most stubborn thing on this page.</p>
-        <blockquote class="wq"><p>"Ascendancy is a crutch for lesser sorceresses. I will get to it."</p><footer>Talz, channeling Morathi, the Hag Sorceress</footer></blockquote>
-        <div class="dstats"><div><b>90</b><i>Level</i></div><div><b>None</b><i>Ascendancy</i></div><div><b>Witch</b><i>Class</i></div><div class="unk"><b>?</b><i>Life</i></div></div>
-        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>Level 90 without ascendancy points. Imagine with them.</li><li>A caster at range, behind three melee.</li><li>The crew's first group quest: get Talz ascended.</li></ul></div><div class="need"><h4>Still need</h4><ul><li>PoB export</li><li>Character sheet</li><li>What kills them</li><li>A screenshot</li></ul></div></div>
-        <p class="assume"><b>Origin</b>Unknown build. Eight ascendancy points are sitting on the table.</p>
-      </div>
-    </article>
-    <article class="dos flip t-gob" id="tat">
-      <span class="stampd part">Partial</span>
-      <figure class="dpic"><img data-plx="0.1" src="img/coop-tat-portrait.webp" alt="Tat's goblin in game: green skin and gold spectacles under a grey hood, a black feathered mantle over dark robes trimmed in silver, gold gauntlets, and a tall staff burning with pale fire" width="628" height="1391" loading="lazy" decoding="async" style="object-position:50% 8%"><span class="ov"></span><figcaption>Tatimus. Goblin, spectacles, feather mantle, bad intentions.</figcaption></figure>
-      <div class="dbody"><div class="fx" aria-hidden="true"><div class="art" data-plx="0.1"><img src="img/coop-art-forest.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></div><div data-plx="0.34"><span class="word">Goblin</span></div><div data-plx="0.22"><svg style="right:-40px;top:8%;width:min(62%,440px)" viewBox="0 0 400 400"><g fill="none" stroke="#94a63f" opacity=".34"><circle cx="200" cy="200" r="150" stroke-width="6"/><circle class="snap" cx="200" cy="200" r="132" stroke-width="26" stroke-dasharray="14 20"/><circle cx="200" cy="200" r="40" stroke-width="5"/><path d="M200 60V340M60 200H340" stroke-width="3" stroke-dasharray="4 10"/></g></svg></div><div data-plx="0.1"><svg style="left:0;top:14%;width:100%;height:80%" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice"><g fill="#e3b341" opacity=".3"><g transform="translate(60 420)"><circle r="13"/><circle r="8" fill="none" stroke="#0a0406" stroke-width="2"/></g><g transform="translate(92 438)"><circle r="13"/><circle r="8" fill="none" stroke="#0a0406" stroke-width="2"/></g><g transform="translate(74 452)"><circle r="13"/><circle r="8" fill="none" stroke="#0a0406" stroke-width="2"/></g><g transform="translate(520 60)"><circle r="13"/><circle r="8" fill="none" stroke="#0a0406" stroke-width="2"/></g><g transform="translate(700 300)"><circle r="13"/><circle r="8" fill="none" stroke="#0a0406" stroke-width="2"/></g><g transform="translate(735 318)"><circle r="13"/><circle r="8" fill="none" stroke="#0a0406" stroke-width="2"/></g><g transform="translate(380 470)"><circle r="13"/><circle r="8" fill="none" stroke="#0a0406" stroke-width="2"/></g><g transform="translate(640 455)"><circle r="13"/><circle r="8" fill="none" stroke="#0a0406" stroke-width="2"/></g></g><g class="trap" fill="#c8f03c" opacity=".26"><path d="M300 90l10 10-10 10-10-10z"/><path d="M610 180l10 10-10 10-10-10z"/><path d="M160 300l10 10-10 10-10-10z"/></g></svg></div></div><div class="pt up" aria-hidden="true"><i style="left:76%;animation-duration:11.9s;animation-delay:0.5s"></i><i style="left:45%;animation-duration:12.8s;animation-delay:6.8s"></i><i style="left:44%;animation-duration:8.6s;animation-delay:4.1s"></i><i style="left:33%;animation-duration:7.5s;animation-delay:8.5s"></i><i style="left:9%;animation-duration:13.6s;animation-delay:6.9s"></i><i style="left:48%;animation-duration:9.0s;animation-delay:2.5s"></i><i style="left:78%;animation-duration:9.7s;animation-delay:3.5s"></i><i style="left:82%;animation-duration:13.4s;animation-delay:9.0s"></i></div>
-        <p class="epi">The Goblin</p>
-        <p class="dtag">File 08 · higetat · Meta build</p>
-        <h3>Tat</h3>
-        <p class="dcls">Tatimus · Shadow · Infiltrator</p>
-        <p class="dline">Goblin trapper. Spectacles, feather mantle, pockets full of teeth. Physical traps: he lays the floor, the boss walks onto it, the boss is gone. Then he loots it. Ahead on the atlas.</p>
-        <blockquote class="wq"><p>"Lay da traps, squish da boss, loot da rest. Dat's a balanced diet."</p><footer>Tat, channeling Grom the Paunch</footer><p>"Never fight 'em fair. Fight 'em where da floor's already mine."</p><footer>Tat, channeling Skarsnik, Warlord of the Eight Peaks</footer></blockquote>
-        <div class="dstats"><div><b>Bosses</b><i>Role</i></div><div><b>Ahead</b><i>Atlas</i></div><div class="unk"><b>?</b><i>Level</i></div><div class="unk"><b>?</b><i>Life</i></div></div>
-        <div class="dl2"><div><h4>Brings to the party</h4><ul><li>Endgame boss deletes.</li><li>Damage on the ground before the pull, and freezes that hold a boss still.</li><li>The most played Shadow setup, so the tech is solved.</li></ul></div><div class="need"><h4>Still need</h4><ul><li>PoB export</li><li>Character sheet</li><li>What kills them</li><li>A screenshot</li></ul></div></div>
-        <p class="assume"><b>Assumed</b>He follows the endgame guides, so: Shrapnel Trap and Dart Traps for clear, Cluster and Electrocution Traps on bosses, Freezing Trap for control.</p><figure class="tshot"><img src="img/coop-tat-throne.webp" alt="Tat's goblin in a marble hall, hooded and smoking with pale fire, standing over the gold and green scaled body of a very large, very dead serpent" width="1160" height="1387" loading="lazy" decoding="async"><figcaption>Tatimus again. The big scaly thing on the floor lost.</figcaption></figure>
-      </div>
-    </article>
-    <div class="tomb">
-      <svg viewBox="0 0 110 130" aria-hidden="true"><path d="M15 125V50a40 40 0 0 1 80 0v75z" fill="#1b2027" stroke="#49525f" stroke-width="4"/><path d="M55 40v44M38 56h34" stroke="#8b8778" stroke-width="6" stroke-linecap="round"/><path d="M0 126h110" stroke="#49525f" stroke-width="4"/></svg>
-      <div><b>Here rests the run of Higgins</b><span>Fell to Lumerius, the Saviour, at the end of Act 5, and logged off. No shame: GGG has patched that fight more than once since launch. The seat stays warm and the res is free.</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="chap" aria-labelledby="c7">
-  <div class="wrap">
-    <header class="chead"><span class="num" aria-hidden="true">VI</span><h2 class="chh" id="c7">Session one</h2>
-      <p class="lede">Six things to do the first night. Then we write down what happened, deaths included.</p></header>
-    <ol class="nextg">
-      <li><div><b>One juiced T15 as a group</b><span>Note who dies, to what, and whether having a front line changed anything.</span></div><i>Map</i></li>
-      <li><div><b>Same boss, two ways</b><span>Once everyone for themselves, once with the plan: control first, debuffs up, then damage. Time both. That ratio is S.</span></div><i>Lab</i></li>
-      <li><div><b>Read the live party table</b><span>Plug in a controller and check the party bonus numbers the game shows. Our table is mostly pre-1.0.</span></div><i>Verify</i></li>
-      <li><div><b>Pick the last-hitter</b><span>Rarity only counts for the killer. Everyone brings their number; highest takes the kill.</span></div><i>Loot</i></li>
-      <li><div><b>Screenshot and PoB from everyone</b><span>That is what fills in the question marks above.</span></div><i>Intel</i></li>
-      <li><div><b>One-line verdict from each player</b><span>In their words. Goes straight on the page.</span></div><i>Quotes</i></li>
-    </ol>
-  </div>
-</section>
-
-<section class="band r" aria-labelledby="b4">
-  <img data-plx="0.2" src="img/coop-art-shrike.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async" style="object-position:70% 50%">
-  <div class="cap"><h2 class="shout" id="b4">Onward</h2><p>Next island. Bring everyone.</p></div>
-</section>
-
 <section class="chap" aria-labelledby="c8">
   <div class="wrap">
-    <header class="chead"><span class="num" aria-hidden="true">VII</span><h2 class="chh" id="c8">More to come</h2></header>
-    <div class="soon"><b>This is v4. The fight has not started.</b><span>Landing on this page as the crew plays:</span>
+    <header class="chead"><h2 class="chh" id="c8">More to come</h2></header>
+    <div class="soon"><b>This is v5. The fight has not started.</b><span>Landing on this page as the crew plays:</span>
       <ul>
         <li>Session one, told straight: what happened, who died, to what.</li>
         <li>Real sheets and PoBs for all eight, replacing every "assumed".</li>
         <li>Portraits for Grim, Guac and Talz.</li>
-        <li>Measured S values for the lab, and which hypotheses survived.</li>
+        <li>Measured numbers to replace every "assumed" in the math.</li>
         <li>The whole party in one pixel-art fight, and a 4K party board for Discord.</li>
         <li>The loot ledger, and the quest board getting crossed off.</li>
       </ul>
@@ -1200,7 +1184,7 @@ html{scrollbar-color:#8a6a25 #07090c}
   window.addEventListener('scroll',function(){if(!queued){queued=true;requestAnimationFrame(upd);}},{passive:true});
   window.addEventListener('resize',upd);upd();
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);e.target.classList.add('in');});},{threshold:.12});
-  [].forEach.call(document.querySelectorAll('.band,.tgt.down,.dos,.stk'),function(n){io.observe(n);});
+  [].forEach.call(document.querySelectorAll('.tgt.down,.dos'),function(n){io.observe(n);});
   var ml=[].slice.call(document.querySelectorAll('.mnav a')),spy=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var id=e.target.querySelector('h2[id]').id;ml.forEach(function(a){var on=a.getAttribute('href')==='#'+id;a.classList.toggle('on',on);if(on&&a.scrollIntoView)a.parentNode.scrollLeft=Math.max(0,a.offsetLeft-60);});});},{rootMargin:'-35% 0px -60% 0px'});
   [].forEach.call(document.querySelectorAll('section.chap'),function(n){spy.observe(n);});
 }catch(e){document.documentElement.className='';}})();
