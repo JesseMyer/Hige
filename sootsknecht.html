@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sootsknecht: A Blood Knight Built in Conversation | HIGE.GG</title>
-<meta name="description" content="Twelve days, level 50 to 91, thirty-nine Path of Building exports. How Soot built a Path of Exile 2 1.0 Blood Knight with an AI theorycrafter: the level 91 sword-and-shield tank, the road there, animated pixel-art fights, the mistakes, and a shop that sold a sword for 6 Divines.">
+<meta name="description" content="Twelve days, level 50 to 91, thirty-nine Path of Building exports. How Soot built a Path of Exile 2 1.0 Blood Knight with an AI theorycrafter: the sword-and-shield tank he runs tonight, every pivot on one diagram, the fights, the mistakes, and a shop that sold a sword for 6 Divines.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="HIGE">
-<meta name="theme-color" content="#070a0f">
+<meta name="theme-color" content="#0a0406">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://hige.gg/sootsknecht">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="HIGE.GG">
 <meta property="og:title" content="Sootsknecht: A Blood Knight Built in Conversation">
-<meta property="og:description" content="A Path of Exile 2 1.0 Master at Arms, theorycrafted with an AI from level 50 to a level 91 sword-and-shield tank. Where he stands, how he got there, and what went wrong.">
+<meta property="og:description" content="A Path of Exile 2 1.0 Master at Arms, theorycrafted with an AI from level 50 to a level 91 sword-and-shield tank. Every pivot on one diagram.">
 <meta property="og:url" content="https://hige.gg/sootsknecht">
 <meta property="og:image" content="https://hige.gg/img/sootsknecht-og.jpg?v=5">
 <meta property="og:image:width" content="1200">
@@ -24,18 +24,19 @@
 <meta property="article:modified_time" content="2026-12-26">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Sootsknecht: A Blood Knight Built in Conversation">
-<meta name="twitter:description" content="A Path of Exile 2 1.0 Master at Arms, theorycrafted with an AI from level 50 to a level 91 sword-and-shield tank. Where he stands, how he got there, and what went wrong.">
+<meta name="twitter:description" content="A Path of Exile 2 1.0 Master at Arms, theorycrafted with an AI from level 50 to a level 91 sword-and-shield tank. Every pivot on one diagram.">
 <meta name="twitter:image" content="https://hige.gg/img/sootsknecht-og.jpg?v=5">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="img/hige-seal.webp" type="image/webp">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="manifest" href="/site.webmanifest">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"Sootsknecht: A Blood Knight Built in Conversation","description":"How Soot built a Path of Exile 2 1.0 Blood Knight with an AI theorycrafter: the level 91 sword-and-shield tank, the road from level 50, the blood economy, the mistakes, and an addendum on setting up shop.","image":["https://hige.gg/img/sootsknecht-og.jpg?v=5","https://hige.gg/img/sootsknecht-blood-economy-4k.webp"],"datePublished":"2026-12-19","dateModified":"2026-12-26T02:00:00-05:00","author":{"@type":"Organization","name":"HIGE","url":"https://hige.gg/"},"publisher":{"@type":"Organization","name":"HIGE","logo":{"@type":"ImageObject","url":"https://hige.gg/icon-512.png"}},"mainEntityOfPage":"https://hige.gg/sootsknecht","about":"Path of Exile 2"}
+{"@context":"https://schema.org","@type":"Article","headline":"Sootsknecht: A Blood Knight Built in Conversation","description":"How Soot built a Path of Exile 2 1.0 Blood Knight with an AI theorycrafter: the level 91 sword-and-shield tank, the road from level 50, the blood economy, the mistakes, and an addendum on setting up shop.","image":["https://hige.gg/img/sootsknecht-og.jpg?v=5","https://hige.gg/img/sootsknecht-blood-economy-4k.webp"],"datePublished":"2026-12-19","dateModified":"2026-12-26T03:00:00-05:00","author":{"@type":"Organization","name":"HIGE","url":"https://hige.gg/"},"publisher":{"@type":"Organization","name":"HIGE","logo":{"@type":"ImageObject","url":"https://hige.gg/icon-512.png"}},"mainEntityOfPage":"https://hige.gg/sootsknecht","about":"Path of Exile 2"}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=Cinzel+Decorative:wght@700;900&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/sootsknecht-shield-hero-1700.webp" imagesrcset="img/sootsknecht-shield-hero-700.webp 700w, img/sootsknecht-shield-hero.webp 1400w, img/sootsknecht-shield-hero-1700.webp 1697w" imagesizes="(max-width:900px) 100vw, 60vw">
+<script>document.documentElement.className='js'</script>
 <style>
 :root{
   --void:#08090b; --pitch:#0d0f12; --slab:#14171c; --slab2:#1b2027;
@@ -246,6 +247,107 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
 .arch{font:400 11px/1.4 'Share Tech Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--ash);margin:clamp(26px,4vw,40px) 0 8px}
 @media (max-width:820px){.now{grid-template-columns:1fr}}
 @media (max-width:560px){.ba{grid-template-columns:1fr 1fr}}
+
+
+/* ===== 26 Dec redesign: editorial layer ===== */
+:root{--gild:#d2a84c;--gild-lit:#f0d79a;--wine:#7d0f18;--gore:#c41e28;--ink:#0a0406}
+.hero{position:relative;min-height:min(100svh,1040px);display:grid;align-items:end;overflow:hidden;border-bottom:1px solid #5a0d14;background:#060304}
+.hero-img{position:absolute;top:0;bottom:0;right:0;width:min(64%,1180px);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 42%),linear-gradient(180deg,#000 62%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 42%),linear-gradient(180deg,#000 62%,transparent 100%);mask-composite:intersect}
+.hero-img img{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover;object-position:58% 18%;will-change:transform}
+.hero-txt{position:relative;z-index:2;width:100%;padding-top:clamp(120px,18vw,220px);padding-bottom:clamp(34px,6vw,80px)}
+.kick{font:italic 400 clamp(16px,1.5vw,20px)/1.3 Spectral,Georgia,serif;color:var(--gild-lit);margin:0 0 6px}
+h1.mega{font:900 clamp(60px,15vw,210px)/.86 'Cinzel Decorative',Cinzel,serif;letter-spacing:-.012em;margin:0 0 clamp(18px,2.6vw,34px) -.04em;background:linear-gradient(180deg,#fbf4e4 12%,#d2a84c 64%,#7a5a1c);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 0 #3c060b) drop-shadow(0 0 44px rgba(196,30,40,.6))}
+.deck{font:400 clamp(19px,2vw,26px)/1.42 Spectral,Georgia,serif;color:var(--bone);max-width:34em;margin:0 0 18px}
+.by{font:italic 400 15px/1.5 Spectral,Georgia,serif;color:var(--ash);margin:0}
+.scrollcue{position:absolute;right:var(--pad);bottom:22px;z-index:2;font:italic 400 14px/1 Spectral,serif;color:var(--ash)}
+
+.chap{padding:clamp(72px,10vw,150px) 0 0}
+.chead{margin:0 0 clamp(24px,3.6vw,48px)}
+.chead .num{display:block;font:900 clamp(15px,1.5vw,20px)/1 'Cinzel Decorative',serif;letter-spacing:.34em;color:var(--gild);margin:0 0 14px}
+h2.chh{font:900 clamp(36px,6.6vw,104px)/.96 Cinzel,serif;letter-spacing:-.008em;color:var(--bone);margin:0;padding:0;border:0;max-width:15ch;text-wrap:balance}
+h2.chh:before{display:none}
+.lede{font:italic 400 clamp(20px,2.3vw,29px)/1.36 Spectral,Georgia,serif;color:var(--parch);max-width:36em;margin:clamp(16px,2vw,26px) 0 0}
+.chap .prose{max-width:68ch;font-size:19px}
+.chap .prose>h2:first-child,.chap .prose h2{font-size:clamp(22px,2.4vw,30px)}
+
+.tonight .tw{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.tonight figure{border:2px solid var(--gild);box-shadow:0 0 90px rgba(196,30,40,.4);background:#0a0608;overflow:hidden}
+.tonight figure img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.tonight figcaption{padding:10px 14px 12px;font:italic 400 15px/1.3 Spectral,serif;color:var(--ash);text-align:left}
+.said{margin:0 0 clamp(22px,3vw,40px);padding:0;border:0}
+.said p{font:400 clamp(26px,3.5vw,50px)/1.12 Cinzel,serif;font-weight:600;color:var(--bone);margin:0 0 12px;text-wrap:balance}
+.said footer{border:0;padding:0;text-align:left;font:italic 400 16px/1.3 Spectral,serif;color:var(--ash)}
+.ledger{margin:0;display:grid;grid-template-columns:1fr auto auto;column-gap:clamp(14px,2.4vw,30px);align-items:baseline;border-top:1px solid #5a0d14}
+.ledger>div{display:contents}
+.ledger dt,.ledger dd{margin:0;padding:clamp(8px,1.1vw,14px) 0;border-bottom:1px solid #3c060b}
+.ledger dt{font:400 clamp(16px,1.5vw,20px)/1.2 Spectral,serif;color:var(--parch)}
+.ledger .was{font:400 clamp(15px,1.4vw,19px)/1 Spectral,serif;color:var(--ash);text-align:right;font-variant-numeric:tabular-nums}
+.ledger .is{font:900 clamp(30px,4.4vw,64px)/1 Cinzel,serif;color:var(--gild-lit);text-align:right;font-variant-numeric:tabular-nums;min-width:4.2ch}
+.ledger-note{font:italic 400 15px/1.4 Spectral,serif;color:var(--ash);margin:12px 0 0}
+
+.band{position:relative;height:clamp(250px,34vw,580px);overflow:hidden;margin-top:clamp(72px,10vw,150px);border-top:1px solid #5a0d14;border-bottom:1px solid #5a0d14;background:#060304}
+.band+.band{margin-top:0;border-top:0}
+.band img{position:absolute;left:0;top:-10%;width:100%;height:120%;object-fit:cover;will-change:transform}
+.band.r img{object-position:0 50%}.band.l img{object-position:100% 50%}
+.band:after{content:"";position:absolute;inset:0;pointer-events:none}
+.band.r:after{background:linear-gradient(270deg,rgba(6,3,4,.82) 0,rgba(6,3,4,.35) 38%,transparent 62%)}
+.band.l:after{background:linear-gradient(90deg,rgba(6,3,4,.86) 0,rgba(6,3,4,.4) 40%,transparent 66%)}
+.band .cap{position:absolute;z-index:2;bottom:clamp(18px,4vw,60px);max-width:min(92%,46ch)}
+.band.r .cap{right:var(--pad);text-align:right}.band.l .cap{left:var(--pad)}
+.shout{font:900 clamp(36px,7.4vw,128px)/.88 'Cinzel Decorative',Cinzel,serif;letter-spacing:-.01em;color:var(--bone);margin:0 0 10px;padding:0;border:0;text-shadow:0 5px 0 #3c060b,0 0 50px rgba(196,30,40,.7)}
+h2.shout:before{display:none}
+.band .cap p{font:400 clamp(16px,1.7vw,22px)/1.38 Spectral,serif;color:var(--bone);margin:0;text-shadow:0 2px 10px #000}
+
+.skwrap{overflow-x:auto;margin:0 calc(var(--pad)*-1);padding:0 var(--pad) 6px;scrollbar-color:#8e1c22 #0a0608}
+.sk{display:block;width:100%;min-width:940px;height:auto}
+.sk text{font-family:Spectral,Georgia,serif;fill:var(--parch)}
+.sk .sk-date{font:900 19px Cinzel,serif;fill:var(--bone);letter-spacing:.04em}
+.sk .sk-lvl{font:italic 400 15px Spectral,serif;fill:var(--ash)}
+.sk .sk-core{font:900 22px Cinzel,serif;fill:#fff3df;letter-spacing:.03em}
+.sk .sk-in{font:400 14.5px Spectral,serif;fill:#f6e9d6}
+.sk .sk-ind{font:600 15px Spectral,serif;fill:#1b1404}
+.sk .sk-lab{font:400 14.5px Spectral,serif;fill:var(--parch)}
+.sk .sk-why{font:italic 400 14.5px Spectral,serif;fill:var(--ash)}
+.sk .sk-num{font:900 19px Cinzel,serif;fill:var(--gild-lit)}
+.sk .sk-axis{font:900 15px Cinzel,serif;fill:var(--gild);letter-spacing:.2em}
+.sk .sk-gain{font:italic 400 14.5px Spectral,serif;fill:var(--parch)}
+.sknote{font:italic 400 15px/1.45 Spectral,serif;color:var(--ash);max-width:70ch;margin:14px 0 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(24px,5vw,72px);align-items:start;margin-top:clamp(30px,4vw,56px)}
+.two aside{position:sticky;top:84px}
+
+.kit{margin-top:clamp(72px,10vw,150px)}
+.kit .chead{margin-bottom:10px}
+
+.nextg{list-style:none;margin:0;padding:0;border-top:1px solid #5a0d14;counter-reset:n}
+.nextg li{display:grid;grid-template-columns:clamp(46px,6vw,92px) minmax(0,1fr) auto;gap:clamp(12px,2vw,28px);align-items:baseline;margin:0;padding:clamp(14px,1.8vw,22px) 0;border-bottom:1px solid #3c060b;counter-increment:n}
+.nextg li:before{content:counter(n,upper-roman);font:900 clamp(22px,3vw,40px)/1 'Cinzel Decorative',serif;color:var(--gore)}
+.nextg b{display:block;font:900 clamp(20px,2.3vw,30px)/1.15 Cinzel,serif;color:var(--bone)}
+.nextg span{display:block;font-size:17px;color:var(--parch);margin-top:4px;max-width:58ch}
+.nextg i{font:italic 400 16px/1 Spectral,serif;color:var(--gild-lit);white-space:nowrap}
+
+.archive{margin-top:clamp(80px,11vw,160px);padding:clamp(50px,7vw,100px) 0 clamp(30px,5vw,60px);border-top:1px solid #5a0d14;background:linear-gradient(180deg,#0d0507,#060304)}
+.archive .theatre{margin-left:0}
+.archive h3.sub{font:900 clamp(20px,2.2vw,28px)/1.2 Cinzel,serif;color:var(--bone);margin:clamp(40px,5vw,64px) 0 0}
+details.vault{margin:clamp(26px,3vw,40px) 0 0;border-top:1px solid #5a0d14;border-bottom:1px solid #5a0d14}
+details.vault+details.vault{margin-top:0;border-top:0}
+details.vault>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:clamp(16px,2vw,24px) 0;font:900 clamp(20px,2.4vw,32px)/1.15 Cinzel,serif;color:var(--bone)}
+details.vault>summary::-webkit-details-marker{display:none}
+details.vault>summary:after{content:"Open";font:italic 400 16px/1 Spectral,serif;color:var(--gild-lit);flex:none}
+details.vault[open]>summary:after{content:"Close"}
+details.vault>summary:hover{color:var(--gild-lit)}
+details.vault>summary:focus-visible,a:focus-visible{outline:2px solid var(--gild-lit);outline-offset:4px}
+details.vault .prose{max-width:68ch;padding:0 0 clamp(26px,3vw,40px)}
+footer{margin-top:0}
+@media (max-width:900px){
+  .hero-img{width:100%;opacity:.5;-webkit-mask-image:linear-gradient(180deg,#000 40%,transparent 96%);mask-image:linear-gradient(180deg,#000 40%,transparent 96%);-webkit-mask-composite:initial;mask-composite:initial}
+  .hero-img img{object-position:62% 12%}
+  .tonight .tw,.two{grid-template-columns:minmax(0,1fr)}
+  .two aside{position:static;max-width:420px}
+  .band{height:clamp(240px,58vw,420px)}
+  .band.r:after,.band.l:after{background:linear-gradient(180deg,transparent 30%,rgba(6,3,4,.88) 92%)}
+  .nextg li{grid-template-columns:44px minmax(0,1fr)}.nextg i{grid-column:2}
+}
+@media (prefers-reduced-motion:reduce){.hero-img img,.band img{transform:none!important}}
 </style>
 </head>
 <body>
@@ -268,85 +370,175 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
 
 <main>
 <div class="drips" aria-hidden="true"><svg viewBox="0 0 1200 70" preserveAspectRatio="none"><path d="M0 0H1200V10C1180 10 1176 34 1166 34S1154 12 1140 12 1126 22 1112 22 1100 10 1080 10 1066 52 1054 52 1044 14 1024 14 1010 26 996 26 984 10 960 10 948 40 938 40 928 12 904 12 890 20 874 20 862 10 838 10 826 62 814 62 804 14 780 14 766 28 752 28 740 10 716 10 704 36 694 36 684 12 660 12 646 22 632 22 620 10 596 10 584 48 572 48 562 14 538 14 524 24 510 24 498 10 474 10 462 58 450 58 440 12 416 12 402 30 388 30 376 10 352 10 340 38 330 38 320 14 296 14 282 22 268 22 256 10 232 10 220 54 208 54 198 12 174 12 160 26 146 26 134 10 110 10 98 42 88 42 78 14 54 14 40 22 26 22 14 10 0 10Z"/></svg><i style="left:8.2%"></i><i style="left:31.1%;animation-delay:2.1s"></i><i style="left:59.9%;animation-delay:.9s"></i><i style="left:81.6%;animation-delay:3.4s"></i></div>
-<header class="top">
-  <div class="wrap">
-    <p class="eye">Path of Exile 2 · 1.0 · Conquerors of Wraeclast · A blood diary</p>
-    <h1>Sootsknecht</h1>
-    <p class="stand">A Blood Knight built in conversation, and paid for in his own blood. Twelve days, level 50 to 91, thirty-nine Path of Building exports, one AI theorycrafter and two AI illustrators. He began with a two-handed sword and a rule against Rage. He now swings that same sword in one hand from behind a tower shield. Below: where he stands tonight, how he got here, the level 88 fights as pixel theatre, the parts that went wrong, and an addendum on opening a shop.</p>
-    <p class="meta">By Soot · Duelist, Master at Arms · 19 December 2026 · rebuilt for level 88 on 23 December · the shield wall added 26 December</p>
-
-    <section class="now" aria-labelledby="now-h">
-      <figure>
-        <img src="img/sootsknecht-shield-hero.webp" srcset="img/sootsknecht-shield-hero-700.webp 700w, img/sootsknecht-shield-hero.webp 1400w" sizes="(max-width:820px) 100vw, 640px" alt="Sootsknecht in game at level 91, standing in a dark forest beside a campfire: a pale vampire face under a wine-red wyrm-skull helm, a bat wing on one shoulder, a blood-red sword in one hand, and a tower shield as tall as he is, red-lit, carved with a pentagram and set with burning candles top and bottom" width="1400" height="1342" fetchpriority="high" decoding="async">
-      </figure>
-      <div class="card">
-        <p class="eye">Tonight · level 91</p>
-        <h2 id="now-h">The shield wall</h2>
-        <p>On Christmas Day Soot asked for one thing: to stand on the front line with his clanmates and survive it. By evening the daggers and the bats were gone, the greatsword was in one hand, a tower shield was in the other, and the league boss was dead.</p>
-        <dl aria-label="Level 88 against level 91">
-          <dt>Life</dt><dd>2,473</dd><dd class="to"><em>3,118</em></dd>
-          <dt>Block</dt><dd>none</dd><dd class="to"><em>36%</em></dd>
-          <dt>Recoup</dt><dd>12%</dd><dd class="to">18%</dd>
-          <dt>Regeneration</dt><dd>48 / s</dd><dd class="to">67 / s</dd>
-          <dt>Chaos resistance</dt><dd>36%</dd><dd class="to">57%</dd>
-          <dt>Armour, at rest</dt><dd>11,740</dd><dd class="to">12,996</dd>
-        </dl>
-      </div>
-    </section>
-
-    <p class="arch">From the archive · the level 88 kit, when he still carried daggers</p>
-    <section class="theatre" aria-label="The boss fight at level 88, animated">
-      <div class="marquee"><span class="dot"></span>Level 88 cut<b>The Boss Fight</b><i>23 seconds · loops</i></div>
-      <figure class="screen">
-        <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="img/sootsknecht-engage-poster.webp?v=7">
-          <img src="img/sootsknecht-engage.webp?v=7" alt="Pixel-art animation of the level 88 boss fight. A small red knight with a dagger and a tower shield stands in a dark hall as a tall hooded boss with an hourglass on its chest winds up a slam. The knight steps into Stealth and leaves a purple Shade behind; the slam lands on the Shade, which bursts. He dashes out of Stealth with a red greatsword for the ambush, then thrusts: a bleed starts and is marked Aggravated. One wide cut makes six red crystals burst out of the boss. Two more thrusts fill a Rage bar, and a second dash cashes the blood loss; his Life bar runs past full into a gold overflow section. The floor turns to lava and the boss becomes immune. The knight leaves as a swarm of bats, raises the shield at the safe edge and blocks bolts that leave the boss in fear, while his Life drains and a flask tops it up. When the lava drains he steps into Stealth again, dashes back in and finishes the boss with a thrust, a crystal burst and a last thrust. A strip along the bottom names the gear in play at each moment." width="1120" height="650" fetchpriority="high" decoding="async">
-        </picture>
-      </figure>
-      <ol class="beats">
-        <li><b>II</b>Shroud + decoy</li><li><b>I</b>Rending Dash: ambush</li><li><b>I</b>Perforate: Aggravated bleed</li><li><b>I</b>Blade: crystals</li><li><b>I</b>Perforate ×2</li><li class="g">Dash: overflow</li><li class="l">Lava</li><li><b>II</b>Bats out</li><li><b>II</b>Shield + flask</li><li><b>I</b>Back in, dead things</li>
-      </ol>
-      <details class="play"><summary>Gear in play, phase by phase</summary><div class="tbl"><table class="play"><thead><tr><th>Phase</th><th>In play</th></tr></thead><tbody><tr><td>Shroud</td><td><b>Belmund's Bane</b> and <b>Doomgate</b> on set II; Resilient Shades II and Beguiling Shades keep the decoy alive just long enough</td></tr><tr><td>Rending Dash</td><td>Haemocrystals, Heavy Swing, Life Leech III, Second Wind III and the lineage support <b>Amanamu's Tithe</b></td></tr><tr><td>Perforate</td><td><b>Sable Edge</b> with a Soul Core of Opiloti; lineage support <b>Silas' Hunger</b>; <b>Vaal Artefacts</b> for the Aggravate</td></tr><tr><td>Bloodied Blade</td><td>Haemocrystals and the lineage support <b>Uruk's Smelting</b>; Pin, Sitting Duck and Breaking Pin</td></tr><tr><td>Rage</td><td>Berserk, and <b>Reins of the Lord</b> anointed with Bestial Rage</td></tr><tr><td>Overflow</td><td>Blood of the Arena leech and the fourth ascendancy choice, <b>Abundance</b></td></tr><tr><td>Lava</td><td>Batwing Brume from <b>Belmund's Bane</b> to leave; Raise Shield on <b>Doomgate</b>; the Life flask and Hard to Kill's regeneration while there is nothing to leech</td></tr><tr><td>Dead things</td><td><b>Ryslatha's Coil</b> and the Conviction mastery (Lucky Physical hits); two <b>Ventor's Gambles</b> for the loot</td></tr></tbody></table></div></details>
-      <p class="tnote">Pixel theatre, drawn for this page at level 88. The Shroud, the bats and Doomgate have since left the kit; the sword loop in the middle is the same one he runs today. The strip at the bottom of the screen names what is in play. Numbers are for show. <a href="img/sootsknecht-engage.gif" download>Grab the GIF</a> for your own chat.</p>
-    </section>
-
-    <div class="counts" aria-label="The build by the numbers">
-      <div><b>50 → 91</b><i>Character level</i></div>
-      <div><b>5</b><i>Endgame bosses down</i></div>
-      <div><b>39</b><i>PoB exports decoded</i></div>
-      <div><b>3,118</b><i>Life, before overflow</i></div>
-      <div><b>36%</b><i>Block, was zero</i></div>
-      <div class="gold"><b>6 div</b><i>First shop sale</i></div>
-    </div>
-
-    <h2 class="boardh">The level 88 build on one board</h2>
-    <figure class="board">
-      <a href="img/sootsknecht-blood-economy-4k.webp?v=5" target="_blank" rel="noopener" aria-label="Open the full 4K infographic">
-        <img src="img/sootsknecht-blood-economy-1920.webp?v=5"
-             srcset="img/sootsknecht-blood-economy-960.webp?v=5 960w, img/sootsknecht-blood-economy-1920.webp?v=5 1920w, img/sootsknecht-blood-economy-4k.webp?v=5 3840w"
-             sizes="(max-width:1280px) 100vw, 1280px"
-             alt="Infographic for the level 88 build. A Sankey diagram traces Life from the flask, regeneration and recoup into the Life pool, out through skill costs, Berserk and Silas' Hunger, into Rage, the Bestial Rage anoint, Vaal Artefacts and Reins of the Lord, through Perforate, Bloodied Blade and Rending Dash, and out as an Aggravated bleed, hit damage, Haemocrystals, cashed Blood Loss, Herald of Blood explosions and leech that overflows Life. Below it, a timeline shows every gear slot and house rule from level 50 to 88, ending in a portrait with the character sheet. Side panels list the two weapon sets, the boss loop, and an addendum on the shop: four items, their crafts and what they sold or listed for."
-             width="1920" height="1080" loading="lazy" decoding="async">
-      </a>
-    </figure>
-    <a class="open" href="img/sootsknecht-blood-economy-4k.webp?v=5" target="_blank" rel="noopener">Open the full 4K board</a>
+<header class="hero">
+  <div class="hero-img"><img data-plx="0.14" src="img/sootsknecht-shield-hero-1700.webp" srcset="img/sootsknecht-shield-hero-700.webp 700w, img/sootsknecht-shield-hero.webp 1400w, img/sootsknecht-shield-hero-1700.webp 1697w" sizes="(max-width:900px) 100vw, 64vw" alt="Sootsknecht in game at level 91, standing in a dark forest beside a campfire: a pale vampire face under a wine-red wyrm-skull helm, a bat wing on one shoulder, a blood-red sword in one hand, and a tower shield as tall as he is, red-lit, carved with a pentagram and set with burning candles top and bottom" width="1697" height="1627" fetchpriority="high" decoding="async"></div>
+  <div class="hero-txt wrap">
+    <p class="kick">Path of Exile 2, patch 1.0. A build diary.</p>
+    <h1 class="mega">Sootsknecht</h1>
+    <p class="deck">A Blood Knight built in conversation, and paid for in his own blood. Twelve days, level 50 to 91, thirty-nine Path of Building exports and one AI theorycrafter. He began with a two-handed sword and a rule against Rage. Tonight he swings that same sword in one hand from behind a tower shield, and the bosses come to him.</p>
+    <p class="by">By Soot, Duelist, Master at Arms. First published 19 December 2026. This edition, 26 December.</p>
   </div>
 </header>
 
-<section class="kit" aria-labelledby="kit-h">
+<section class="chap tonight" aria-labelledby="c1">
   <div class="wrap">
-    <p class="eye">What makes him a vampire</p>
-    <h2 id="kit-h">Eight ways to spend blood, at level 91</h2>
-    <ul class="kitg"><li><img src="img/sootsknecht-ico-shade.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Pale Sovereign's Demand<span>Jewel</span></h3><p>The league boss's own jewel. More leech, more Life, and he hits harder while he is feeding.</p></div></li><li><img src="img/sootsknecht-ico-pool.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Rending Dash<span>I</span></h3><p>In fast. The second dash cashes the boss's Blood Loss and heals him.</p></div></li><li><img src="img/sootsknecht-ico-sword.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Perforate<span>I</span></h3><p>The bleed. Sable Edge runs it at double speed, and Vaal Artefacts can Aggravate it on any hit.</p></div></li><li><img src="img/sootsknecht-ico-drop.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Haemocrystals<span>I</span></h3><p>Bloodied Blade on a bleeding boss bursts shards out of it, each one a slice of the bleed still to come.</p></div></li><li><img src="img/sootsknecht-ico-chalice.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Abundance<span>Ascendancy</span></h3><p>Life does not stop at full. The globe has read about one and a half times the pool.</p></div></li><li><img src="img/sootsknecht-ico-heart.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Bestial Rage<span>Anoint</span></h3><p>Rage on every melee hit, and more Physical damage for every ten Rage held.</p></div></li><li><img src="img/sootsknecht-ico-skull.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Herald of Blood<span>Spirit</span></h3><p>The first corpse bursts. Then the rest of the pack does.</p></div></li><li><img src="img/sootsknecht-ico-bat.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Bat Idol<span>Boots</span></h3><p>Blood Ground wherever he walks. What stands in it catches Blood Fever.</p></div></li></ul>
-    <blockquote class="pull">He has no mana. Every swing is paid in Life, and the trick is getting it back out of someone else.</blockquote>
+    <header class="chead"><span class="num" aria-hidden="true">I</span><h2 class="chh" id="c1">Tonight, he does not move</h2></header>
+    <div class="tw">
+      <figure>
+        <img src="img/sootsknecht-after.webp" alt="In-game screenshot from above: Sootsknecht on pale sand with his red tower shield raised and a blood-red sword held out, a long crimson cloak pooled behind him, and the torn skeleton of something large lying a few steps away in a spray of blood" width="1200" height="1220" loading="lazy" decoding="async">
+        <figcaption>A juiced tier 15 map, a moment after. Screenshot by Soot.</figcaption>
+      </figure>
+      <div>
+        <blockquote class="said">
+          <p>"We are ROCKING juiced T15 maps now, and bosses are melting as I facetank them."</p>
+          <footer>Soot, 26 December</footer>
+        </blockquote>
+        <dl class="ledger" aria-label="Character sheet, level 88 against level 91">
+          <div><dt>Life</dt><dd class="was">2,473</dd><dd class="is" data-n="3118" data-from="2473">3,118</dd></div>
+          <div><dt>Block</dt><dd class="was">none</dd><dd class="is" data-n="36" data-from="0" data-suf="%">36%</dd></div>
+          <div><dt>Damage recouped as Life</dt><dd class="was">12%</dd><dd class="is" data-n="18" data-from="12" data-suf="%">18%</dd></div>
+          <div><dt>Life regenerated each second</dt><dd class="was">48</dd><dd class="is" data-n="67" data-from="48">67</dd></div>
+          <div><dt>Chaos resistance</dt><dd class="was">36%</dd><dd class="is" data-n="57" data-from="36" data-suf="%">57%</dd></div>
+          <div><dt>Armour, at rest</dt><dd class="was">11,740</dd><dd class="is" data-n="12996" data-from="11740">12,996</dd></div>
+        </dl>
+        <p class="ledger-note">Small figures are his character screen at level 88 on 23 December; large ones are tonight at level 91. Both in his hideout, no buffs running.</p>
+      </div>
+    </div>
   </div>
 </section>
 
-<article>
-  <div class="wrap cols">
-    <div class="prose">
+<section class="band r" aria-labelledby="b1">
+  <img data-plx="0.22" src="img/sootsknecht-charge.webp" srcset="img/sootsknecht-charge-1200.webp 1200w, img/sootsknecht-charge.webp 2400w" sizes="100vw" alt="In-game screenshot: Sootsknecht mid Shield Charge across pale sand, shield forward and cloak streaming, leaving a line of dark red Blood Ground pools behind him" width="2400" height="654" loading="lazy" decoding="async">
+  <div class="cap"><h2 class="shout" id="b1">Shield Charge</h2><p>Shield up, at a sprint, blocking everything in front of him. The pools are Blood Ground, dropped by the Bat Idol in his boots.</p></div>
+</section>
+<section class="band l" aria-labelledby="b2">
+  <img data-plx="0.22" src="img/sootsknecht-perforate.webp" srcset="img/sootsknecht-perforate-1200.webp 1200w, img/sootsknecht-perforate.webp 2400w" sizes="100vw" alt="In-game screenshot: Sootsknecht standing in Blood Ground on a wooden floor, driving a long pale thrust across the whole room with his sword" width="2400" height="584" loading="lazy" decoding="async">
+  <div class="cap"><h2 class="shout" id="b2">Perforate</h2><p>Standing still, at the ready. The thrust that starts every bleed, running at gem level 27.</p></div>
+</section>
 
-      <h2 id="shield">Level 91: one sword, one shield</h2>
+<section class="chap pivots" aria-labelledby="c2">
+  <div class="wrap">
+    <header class="chead"><span class="num" aria-hidden="true">II</span><h2 class="chh" id="c2">Every pivot, on one diagram</h2>
+      <p class="lede">Two things ran from the first day to the last: the sword, and the blood. Everything else joined, left, or left and came back.</p></header>
+    <div class="skwrap" tabindex="0" role="group" aria-label="Pivot diagram, scrolls sideways on small screens">
+<svg class="sk" viewBox="0 0 1200 690" role="img" aria-labelledby="sk-t sk-d" xmlns="http://www.w3.org/2000/svg">
+<title id="sk-t">The pivots: what joined the build, what left it, and Life at each milestone</title>
+<desc id="sk-d">A flow diagram across six milestones from December 14 to December 26. Two thick ribbons run the whole way: the two-handed sword, which becomes Sable Edge and then Sable Edge in one hand, and blood, meaning leech and Herald of Blood. Ribbons that left: stuns and extra boss buttons by December 18, the spear set on December 20, Blood Ground on December 21, and the daggers, Shroud and bats on December 25. Ribbons that joined: Rage and Berserk on December 18, Vaal Artefacts and Abundance by December 22, Blood Ground again on December 23 through the Bat Idol, Giant's Blood with the tower shield on December 25, and Pale Sovereign's Demand on December 26. Below, Life rises from 1,591 at level 50 to 2,447, 2,473, 2,957 and 3,118.</desc>
+<defs><linearGradient id="sk-core" x1="0" x2="1"><stop offset="0" stop-color="#7d0f18"/><stop offset=".62" stop-color="#c41e28"/><stop offset="1" stop-color="#e0323a"/></linearGradient><linearGradient id="sk-bl" x1="0" x2="1"><stop offset="0" stop-color="#5a0d14"/><stop offset="1" stop-color="#8e1c22"/></linearGradient><clipPath id="sk-clip"><rect class="sk-wipe" x="0" y="0" width="1200" height="690"/></clipPath></defs>
+<line x1="100" y1="58" x2="100" y2="640" stroke="#3c060b" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="100" y="26" text-anchor="middle" class="sk-date">Dec 14</text><text x="100" y="46" text-anchor="middle" class="sk-lvl">level 50</text>
+<line x1="300" y1="58" x2="300" y2="640" stroke="#3c060b" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="300" y="26" text-anchor="middle" class="sk-date">Dec 16</text><text x="300" y="46" text-anchor="middle" class="sk-lvl">level 68</text>
+<line x1="500" y1="58" x2="500" y2="640" stroke="#3c060b" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="500" y="26" text-anchor="middle" class="sk-date">Dec 20</text><text x="500" y="46" text-anchor="middle" class="sk-lvl">level 80</text>
+<line x1="700" y1="58" x2="700" y2="640" stroke="#3c060b" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="700" y="26" text-anchor="middle" class="sk-date">Dec 22</text><text x="700" y="46" text-anchor="middle" class="sk-lvl">level 88</text>
+<line x1="900" y1="58" x2="900" y2="640" stroke="#3c060b" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="900" y="26" text-anchor="middle" class="sk-date">Dec 25</text><text x="900" y="46" text-anchor="middle" class="sk-lvl">level 91</text>
+<line x1="1100" y1="58" x2="1100" y2="640" stroke="#3c060b" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="1100" y="26" text-anchor="middle" class="sk-date">Dec 26</text><text x="1100" y="46" text-anchor="middle" class="sk-lvl">tonight</text>
+<g clip-path="url(#sk-clip)">
+<path d="M60,216 L1160,216 L1160,216 L1160,284 L1160,284 L60,284 L60,284 Z" fill="url(#sk-core)"/>
+<path d="M60,292 L1160,292 L1160,292 L1160,324 L1160,324 L60,324 L60,324 Z" fill="url(#sk-bl)"/>
+<path d="M60,87 L384,87 C402.4,87 407.0,96 430,96 C407.0,96 402.4,105 384,105 L60,105 L60,105 Z" fill="#5d5a52" fill-opacity="0.55"/>
+<circle cx="440" cy="100" r="3.2" fill="#5d5a52" fill-opacity=".7"/>
+<circle cx="449" cy="107" r="2.4" fill="#5d5a52" fill-opacity=".7"/>
+<circle cx="458" cy="114" r="1.6" fill="#5d5a52" fill-opacity=".7"/>
+<path d="M460,96 C483.0,96 487.6,87 506,87 L544,87 C562.4,87 567.0,96 590,96 C567.0,96 562.4,105 544,105 L506,105 C487.6,105 483.0,96 460,96 Z" fill="#6f9ab0" fill-opacity="0.55"/>
+<circle cx="600" cy="100" r="3.2" fill="#6f9ab0" fill-opacity=".7"/>
+<circle cx="609" cy="107" r="2.4" fill="#6f9ab0" fill-opacity=".7"/>
+<circle cx="618" cy="114" r="1.6" fill="#6f9ab0" fill-opacity=".7"/>
+<path d="M440,136 C463.0,136 467.6,123 486,123 L804,123 C822.4,123 827.0,136 850,136 C827.0,136 822.4,149 804,149 L486,149 C467.6,149 463.0,136 440,136 Z" fill="#7b5ea7" fill-opacity="0.55"/>
+<circle cx="860" cy="140" r="3.2" fill="#7b5ea7" fill-opacity=".7"/>
+<circle cx="869" cy="147" r="2.4" fill="#7b5ea7" fill-opacity=".7"/>
+<circle cx="878" cy="154" r="1.6" fill="#7b5ea7" fill-opacity=".7"/>
+<path d="M280,178 C303.0,178 307.6,168 326,168 L564,168 C582.4,168 587.0,178 610,178 C587.0,178 582.4,188 564,188 L326,188 C307.6,188 303.0,178 280,178 Z" fill="#8e1c22" fill-opacity="0.55"/>
+<circle cx="620" cy="182" r="3.2" fill="#8e1c22" fill-opacity=".7"/>
+<circle cx="629" cy="189" r="2.4" fill="#8e1c22" fill-opacity=".7"/>
+<circle cx="638" cy="196" r="1.6" fill="#8e1c22" fill-opacity=".7"/>
+<path d="M760,178 C783.0,178 787.6,168 806,168 L1160,168 L1160,168 L1160,188 L1160,188 L806,188 C787.6,188 783.0,178 760,178 Z" fill="#8e1c22" fill-opacity="0.92"/>
+<path d="M390,352 C413.0,352 417.6,336 436,336 L1160,336 L1160,336 L1160,368 L1160,368 L436,368 C417.6,368 413.0,352 390,352 Z" fill="#e0912b" fill-opacity="0.92"/>
+<path d="M650,396 C673.0,396 677.6,383 696,383 L1160,383 L1160,383 L1160,409 L1160,409 L696,409 C677.6,409 673.0,396 650,396 Z" fill="#d2a84c" fill-opacity="0.92"/>
+<path d="M840,440 C863.0,440 867.6,422 886,422 L1160,422 L1160,422 L1160,458 L1160,458 L886,458 C867.6,458 863.0,440 840,440 Z" fill="#f0d79a" fill-opacity="0.92"/>
+<path d="M1060,482 C1083.0,482 1087.6,472 1106,472 L1160,472 L1160,472 L1160,492 L1160,492 L1106,492 C1087.6,492 1083.0,482 1060,482 Z" fill="#ece5d5" fill-opacity="0.92"/>
+<line x1="300" y1="216" x2="300" y2="284" stroke="#0a0608" stroke-width="3"/>
+<line x1="900" y1="216" x2="900" y2="284" stroke="#0a0608" stroke-width="3"/>
+</g>
+<text x="70" y="256" class="sk-core">Hiltless</text>
+<text x="314" y="256" class="sk-core">Sable Edge, in two hands</text>
+<text x="914" y="256" class="sk-core">in one hand</text>
+<text x="70" y="313" class="sk-in">Blood: leech and Herald of Blood, start to finish</text>
+<text x="68" y="80" class="sk-lab">Stuns, Skewer, Haemorrhage, war cries</text>
+<text x="510" y="80" class="sk-lab">Spear set</text>
+<text x="630" y="101" class="sk-why">A button too many</text>
+<text x="492" y="140.5" class="sk-in">Daggers, Shroud, bats</text>
+<text x="890" y="141" class="sk-why">Traded for the shield</text>
+<text x="332" y="182.5" class="sk-in">Blood Ground</text>
+<text x="644" y="162" class="sk-why">"Not worth the HP dip"</text>
+<text x="812" y="182.5" class="sk-in">Blood Ground, by Bat Idol</text>
+<text x="442" y="356.5" class="sk-ind">Rage and Berserk</text>
+<text x="702" y="400.5" class="sk-ind">Vaal Artefacts, Abundance</text>
+<text x="892" y="444.5" class="sk-ind">Giant's Blood and the tower shield</text>
+<text x="1052" y="486" text-anchor="end" class="sk-lab">Pale Sovereign's Demand</text>
+<text x="14" y="552" class="sk-axis">Life</text>
+<path d="M100,630.2 L500,586.5 L700,585.2 L900,560.4 L1100,552.2 L1100,640 L100,640 Z" fill="#c41e28" fill-opacity=".16"/>
+<polyline class="sk-line" points="100,630.2 500,586.5 700,585.2 900,560.4 1100,552.2" fill="none" stroke="#e0323a" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="100" cy="630.2" r="5.5" fill="#0a0608" stroke="#f0d79a" stroke-width="2.5"/>
+<text x="100" y="617.2" text-anchor="middle" class="sk-num">1,591</text>
+<circle cx="500" cy="586.5" r="5.5" fill="#0a0608" stroke="#f0d79a" stroke-width="2.5"/>
+<text x="500" y="573.5" text-anchor="middle" class="sk-num">2,447</text>
+<circle cx="700" cy="585.2" r="5.5" fill="#0a0608" stroke="#f0d79a" stroke-width="2.5"/>
+<text x="700" y="572.2" text-anchor="middle" class="sk-num">2,473</text>
+<circle cx="900" cy="560.4" r="5.5" fill="#0a0608" stroke="#f0d79a" stroke-width="2.5"/>
+<text x="900" y="547.4" text-anchor="middle" class="sk-num">2,957</text>
+<circle cx="1100" cy="552.2" r="5.5" fill="#0a0608" stroke="#f0d79a" stroke-width="2.5"/>
+<text x="1100" y="539.2" text-anchor="middle" class="sk-num">3,118</text>
+<text x="900" y="672" text-anchor="middle" class="sk-gain">Block 0% to 36%</text>
+<text x="1100" y="672" text-anchor="middle" class="sk-gain">Recoup 12% to 18%</text>
+<text x="700" y="672" text-anchor="middle" class="sk-gain">Chaos 36%</text>
+<text x="500" y="672" text-anchor="middle" class="sk-gain">Three weapon sets</text>
+<text x="100" y="672" text-anchor="middle" class="sk-gain">One sword, no Rage</text>
+</svg>
+    </div>
+    <p class="sknote">Ribbon thickness shows how much of the build rested on each piece; it is a sketch, not a measurement. Life is from Soot's character screen or the Path of Building export on that day. No sheet was kept at level 68.</p>
+    <div class="two">
+      <div class="prose">
+      <p>The first build sheet is dated December 14, three days after launch, with the knight at level 50. It ends with three endgame wishes. All three are done, though not the way anyone pictured.</p>
+      <ul>
+        <li><strong>Iron Reflexes.</strong> Done by level 50, and still the reason his Armour number is silly.</li>
+        <li><strong>Spirit of Daresso.</strong> Done on the road to 88.</li>
+        <li><strong>Giant's Blood, "at 90+".</strong> Done at 91. The plan was a second greatsword. It turned out to be the thing that makes a shield possible.</li>
+      </ul>
+      <ol class="tl">
+        <li><b>Dec 14</b>Level 50. A unique sword called Hiltless, and the rules: two buttons, leech big, no Rage.</li>
+        <li><b>Dec 16</b>Level 68, then Sable Edge. Bleeds now run at double speed and the whole sustain plan is rewritten around it.</li>
+        <li><b>Dec 18</b>"No Rage" falls. Berserk goes in and never comes out.</li>
+        <li><b>Dec 19</b>Three weapon sets: sword, daggers, spear and shield. This page goes up.</li>
+        <li><b>Dec 22</b>Level 88. All eight ascendancy points, four bosses dead, the spear already gone. The stash becomes a shop.</li>
+        <li><b>Dec 23</b>Patch 1.0.1. Blood Ground, abandoned twice, comes back for good as an idol in his boots.</li>
+        <li><b>Dec 25</b>Level 91. Giant's Blood, the tower shield, Sevira.</li>
+        <li><b>Dec 26</b>Sevira's jewel. 3,118 Life.</li>
+      </ol>
+      <p>Some things never moved. Duskblight has been on his feet since the sixties. Herald of Blood has popped every pack. He has not had a point of mana since the Blood Price helm went on. And "never making 100, let's build around 90" is holding up in the way these promises do: he is 91 and has plans for 93.</p>
+      <p>The one goal from that first sheet still open is in its title: co-op pinnacle bossing. Two clanmates are already farming the endgame. The shield is how he means to earn a place in front of them.</p>
+
+
+      </div>
+      <aside>
+        <figure>
+          <img src="img/sootsknecht-knight.webp" alt="Sootsknecht at level 88: wine-dark plate, a crested war helm with a snarling mask, and a blood-red greatsword held in both hands" width="900" height="1218" loading="lazy" decoding="async">
+          <figcaption><b>Level 88</b>Two hands on the sword</figcaption>
+        </figure>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="chap" aria-labelledby="c3">
+  <div class="wrap">
+    <header class="chead"><span class="num" aria-hidden="true">III</span><h2 class="chh" id="c3">One sword, one shield</h2></header>
+    <div class="two" style="margin-top:0">
+      <div class="prose">
       <p>The ask on December 25 was short: "I want to be on the front lines and surviving it with buddies." Four ways to get there were drawn up. The one Soot took keeps everything he liked and throws out everything he had stopped using.</p>
       <p><strong>Giant's Blood</strong> is a keystone that lets a two-handed sword be held in one hand, at three times the attribute cost and half the Life from Strength. With the knight's two ascendancy discounts, Sable Edge asks for 126 Strength and 89 Dexterity in one hand. Three small Strength nodes covered it. That freed the other hand for a tower shield, and the daggers, the Shroud and the bats went the same afternoon: they had been the escape plan, and a man behind a slab of steel needs less escaping.</p>
       <div class="ba">
@@ -388,47 +580,124 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
       </div>
       <p class="note">Both columns are Soot's own character screen, in his hideout with no buffs running: 23 December and 26 December. Life is before overflow; Abundance still lets leech run past full.</p>
 
-      <h2>The forty Divine jewel</h2>
+
+      </div>
+      <aside>
+        <figure>
+          <img src="img/sootsknecht-sheet-91.webp" alt="Soot's character screen: Sootsknecht, level 91 Master at Arms, Conquerors of Wraeclast league. Strength 177, Dexterity 92, Intelligence 42. Life 3,118, Spirit 180, Armour 79%, Block 36%. Fire, Cold and Lightning resistance 75%, Chaos 57%. Life regeneration 67 per second, 18% of damage taken recouped as Life, Armour 12,996." width="900" height="1205" loading="lazy" decoding="async">
+          <figcaption><b>Level 91</b>Character screen, 26 December</figcaption>
+        </figure>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="kit" aria-labelledby="kit-h">
+  <div class="wrap">
+    <header class="chead"><h2 class="chh" id="kit-h">Eight ways to spend blood</h2></header>
+    <ul class="kitg"><li><img src="img/sootsknecht-ico-shade.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Pale Sovereign's Demand<span>Jewel</span></h3><p>The league boss's own jewel. More leech, more Life, and he hits harder while he is feeding.</p></div></li><li><img src="img/sootsknecht-ico-pool.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Rending Dash<span>I</span></h3><p>In fast. The second dash cashes the boss's Blood Loss and heals him.</p></div></li><li><img src="img/sootsknecht-ico-sword.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Perforate<span>I</span></h3><p>The bleed. Sable Edge runs it at double speed, and Vaal Artefacts can Aggravate it on any hit.</p></div></li><li><img src="img/sootsknecht-ico-drop.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Haemocrystals<span>I</span></h3><p>Bloodied Blade on a bleeding boss bursts shards out of it, each one a slice of the bleed still to come.</p></div></li><li><img src="img/sootsknecht-ico-chalice.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Abundance<span>Ascendancy</span></h3><p>Life does not stop at full. The globe has read about one and a half times the pool.</p></div></li><li><img src="img/sootsknecht-ico-heart.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Bestial Rage<span>Anoint</span></h3><p>Rage on every melee hit, and more Physical damage for every ten Rage held.</p></div></li><li><img src="img/sootsknecht-ico-skull.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Herald of Blood<span>Spirit</span></h3><p>The first corpse bursts. Then the rest of the pack does.</p></div></li><li><img src="img/sootsknecht-ico-bat.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><h3>Bat Idol<span>Boots</span></h3><p>Blood Ground wherever he walks. What stands in it catches Blood Fever.</p></div></li></ul>
+    <blockquote class="pull">He has no mana. Every swing is paid in Life, and the trick is getting it back out of someone else.</blockquote>
+  </div>
+</section>
+
+<section class="chap" aria-labelledby="c4">
+  <div class="wrap">
+    <header class="chead"><span class="num" aria-hidden="true">IV</span><h2 class="chh" id="c4">The forty Divine jewel</h2></header>
+    <div class="prose">
       <p><strong>Pale Sovereign's Demand</strong> is new in 1.0 and drops from Sevira herself. It has no numbers of its own. It carries two "Affinities", each a ladder whose rungs light up for every piece of gear you wear with a matching kind of modifier. Soot's copy has Lesser Vitae and Moderate Hunger, and both count Life.</p>
       <figure class="shot"><img src="img/sootsknecht-pale-sovereign.webp" alt="Item tooltip: Pale Sovereign's Demand, Diamond jewel, limited to 1. Grants Lesser Vitae Affinity. Grants Moderate Hunger Affinity." width="1100" height="561" loading="lazy" decoding="async"><figcaption><b>Sevira's</b> jewel, in Soot's stash</figcaption></figure>
       <p>A tank stacks Life on every slot anyway, so every rung lit on the first try: three of three and five of five. On the sheet that was Life from 2,957 to 3,118 and recoup from 12% to 18%, with more leech, Life back on every kill, and more damage while leeching.</p>
       <p>The price is the story. The AI put a ceiling of 20 Divines on it and said to walk away at 45. Shops in 1.0 are fixed-price, so there was nobody to haggle with. The cheapest copy with that exact pair was 40. Soot bought it, and listed the rare jewel it replaced.</p>
 
-      <h2>Where we came from</h2>
-      <p>The first build sheet is dated December 14, three days after launch, with the knight at level 50. It ends with three endgame wishes. All three are done, though not the way anyone pictured.</p>
-      <ul>
-        <li><strong>Iron Reflexes.</strong> Done by level 50, and still the reason his Armour number is silly.</li>
-        <li><strong>Spirit of Daresso.</strong> Done on the road to 88.</li>
-        <li><strong>Giant's Blood, "at 90+".</strong> Done at 91. The plan was a second greatsword. It turned out to be the thing that makes a shield possible.</li>
+
+    </div>
+  </div>
+</section>
+
+<section class="chap" aria-labelledby="c5">
+  <div class="wrap">
+    <header class="chead"><span class="num" aria-hidden="true">V</span><h2 class="chh" id="c5">Where the AI was wrong</h2>
+      <p class="lede">Nineteen confident answers that lost an argument with the game.</p></header>
+    <div class="prose">
+      <p>These changed the build. The first eight are from the first six days, the next six from the road to 88, and the last five from the shield pivot.</p>
+      <ul class="led">
+        <li><s>"Leave Feasting Blade toggled off."</s><span>It comes with the sword and cannot be toggled. The whole sustain plan was redone.</span></li>
+        <li><s>"Sevira's Devotion does not make Blood Ground."</s><span>The tooltip says it leaves a four second pool. A passive route opened up.</span></li>
+        <li><s>"Duplicity fires on its own."</s><span>It is an active, channelled bait. The dagger plan was redrawn around Shroud.</span></li>
+        <li><s>"Add Darkness to the Rage build."</s><span>They share one bar. Stealth stayed; Darkness went.</span></li>
+        <li><s>"Blood Price is what needs 103 Strength."</s><span>The requirement curve points at Berserk, which is why it may drop on a weapon swap.</span></li>
+        <li><s>"Time Dad means big telegraphed hits."</s><span>A guess. He is the Trial of Chaos boss.</span></li>
+        <li><s>"Glassblower's Baubles will quality your charms."</s><span>They will not. Charms take no quality.</span></li>
+        <li><s>"Put Sevira's Devotion on Batwing Brume."</s><span>The storm does not count as a hit, so no pool. It went back on Rending Dash.</span></li>
+        <li><s>"The Aggravation notable will fire on older bleeds."</s><span>The bleed never lives four seconds. Soot confirmed it had never fired; Vaal Artefacts replaced it.</span></li>
+        <li><s>"Take the Rage guard for the fourth ascendancy."</s><span>The guides said Abundance and so did the test: 3,687 Life on a 2,460 pool.</span></li>
+        <li><s>"Backup Plan is a dead notable."</s><span>With Iron Reflexes both of its lines end up as Armour. It stayed.</span></li>
+        <li><s>"Take Vial of Tainted Blood at 90."</s><span>"No such thing." It was in the planner's data and not in the game. A jewel socket instead.</span></li>
+        <li><s>"Voracious is the anoint."</s><span>"How is Bestial Rage not competitive?" The numbers were run again and Bestial Rage won.</span></li>
+        <li><s>"Clarity for the spare Spirit."</s><span>The knight has no mana. Precision went in.</span></li>
+        <li><s>"Shroud is not locked to daggers."</s><span>The tooltip reads "Requires: Dagger". Soot: "go check your assumptions next time."</span></li>
+        <li><s>"Banners would suit a front-liner."</s><span>"No banner stuff, too static."</span></li>
+        <li><s>"The sword's own Strength will not count toward holding it."</s><span>It does. A plan to shuffle Intelligence nodes and supports was not needed; three small Strength nodes were.</span></li>
+        <li><s>"Legacy of Svalinn is a cheap craft for the shield."</s><span>About 160 Divines. An Ox Idol went in.</span></li>
+        <li><s>"Run these five tests on Blood Ground first."</s><span>"That's too much testing, research yourself first." Four of the five were answered from the game's own text.</span></li>
       </ul>
-      <ol class="tl">
-        <li><b>Dec 14</b>Level 50. A unique sword called Hiltless, and the rules: two buttons, leech big, no Rage.</li>
-        <li><b>Dec 16</b>Level 68, then Sable Edge. Bleeds now run at double speed and the whole sustain plan is rewritten around it.</li>
-        <li><b>Dec 18</b>"No Rage" falls. Berserk goes in and never comes out.</li>
-        <li><b>Dec 19</b>Three weapon sets: sword, daggers, spear and shield. This page goes up.</li>
-        <li><b>Dec 22</b>Level 88. All eight ascendancy points, four bosses dead, the spear already gone. The stash becomes a shop.</li>
-        <li><b>Dec 23</b>Patch 1.0.1. Blood Ground, abandoned twice, comes back for good as an idol in his boots.</li>
-        <li><b>Dec 25</b>Level 91. Giant's Blood, the tower shield, Sevira.</li>
-        <li><b>Dec 26</b>Sevira's jewel. 3,118 Life.</li>
+      <p>The lesson for anyone trying this: send screenshots, and do not let the confident answer win an argument with the tooltip.</p>
+
+
+    </div>
+  </div>
+</section>
+
+<section class="chap" aria-labelledby="c6">
+  <div class="wrap">
+    <header class="chead"><span class="num" aria-hidden="true">VI</span><h2 class="chh" id="c6">Next, the front line</h2>
+      <p class="lede">The first build sheet was titled for co-op pinnacle bossing. It is the one goal on it still open.</p></header>
+    <ol class="nextg">
+      <li><div><b>A boss hour with the clan</b><span>Two clanmates are already farming the endgame. The shield is how he means to stand in front of them.</span></div><i>Ready now</i></li>
+      <li><div><b>Adrenaline Rush</b><span>Movement speed is +16%, the weakest number on the sheet. Levels 92 and 93 go here.</span></div><i>2 points</i></li>
+      <li><div><b>A Megalomaniac jewel, and a third socket</b><span>Two or three notables from the far side of the passive tree, in a socket four points away.</span></div><i>When the shop pays</i></li>
+      <li><div><b>Corrupted spares</b><span>Cheap copies of his own uniques, each given one Vaal Orb and a prayer. Never the pieces he is wearing.</span></div><i>When the shop pays</i></li>
+      <li><div><b>A shield cut of the pixel theatre</b><span>The animations below still show the level 88 dagger kit.</span></div><i>Owed</i></li>
+    </ol>
+    <p class="ledger-note">Also on watch: Dexterity is 92 and the sword needs 89 to stay in one hand.</p>
+  </div>
+</section>
+
+<section class="archive" aria-labelledby="c7">
+  <div class="wrap">
+    <header class="chead"><h2 class="chh" id="c7">The diary at level 88</h2>
+      <p class="lede">How this page read on 23 December, when he still carried daggers, a Shroud and a way out. Kept as written.</p></header>
+    <section class="theatre" aria-label="The boss fight at level 88, animated">
+      <div class="marquee"><span class="dot"></span>Level 88 cut<b>The Boss Fight</b><i>23 seconds · loops</i></div>
+      <figure class="screen">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="img/sootsknecht-engage-poster.webp?v=7">
+          <img src="img/sootsknecht-engage.webp?v=7" alt="Pixel-art animation of the level 88 boss fight. A small red knight with a dagger and a tower shield stands in a dark hall as a tall hooded boss with an hourglass on its chest winds up a slam. The knight steps into Stealth and leaves a purple Shade behind; the slam lands on the Shade, which bursts. He dashes out of Stealth with a red greatsword for the ambush, then thrusts: a bleed starts and is marked Aggravated. One wide cut makes six red crystals burst out of the boss. Two more thrusts fill a Rage bar, and a second dash cashes the blood loss; his Life bar runs past full into a gold overflow section. The floor turns to lava and the boss becomes immune. The knight leaves as a swarm of bats, raises the shield at the safe edge and blocks bolts that leave the boss in fear, while his Life drains and a flask tops it up. When the lava drains he steps into Stealth again, dashes back in and finishes the boss with a thrust, a crystal burst and a last thrust. A strip along the bottom names the gear in play at each moment." width="1120" height="650" fetchpriority="high" decoding="async">
+        </picture>
+      </figure>
+      <ol class="beats">
+        <li><b>II</b>Shroud + decoy</li><li><b>I</b>Rending Dash: ambush</li><li><b>I</b>Perforate: Aggravated bleed</li><li><b>I</b>Blade: crystals</li><li><b>I</b>Perforate ×2</li><li class="g">Dash: overflow</li><li class="l">Lava</li><li><b>II</b>Bats out</li><li><b>II</b>Shield + flask</li><li><b>I</b>Back in, dead things</li>
       </ol>
-      <p>Some things never moved. Duskblight has been on his feet since the sixties. Herald of Blood has popped every pack. He has not had a point of mana since the Blood Price helm went on. And "never making 100, let's build around 90" is holding up in the way these promises do: he is 91 and has plans for 93.</p>
-      <p>The one goal from that first sheet still open is in its title: co-op pinnacle bossing. Two clanmates are already farming the endgame. The shield is how he means to earn a place in front of them.</p>
+      <details class="play"><summary>Gear in play, phase by phase</summary><div class="tbl"><table class="play"><thead><tr><th>Phase</th><th>In play</th></tr></thead><tbody><tr><td>Shroud</td><td><b>Belmund's Bane</b> and <b>Doomgate</b> on set II; Resilient Shades II and Beguiling Shades keep the decoy alive just long enough</td></tr><tr><td>Rending Dash</td><td>Haemocrystals, Heavy Swing, Life Leech III, Second Wind III and the lineage support <b>Amanamu's Tithe</b></td></tr><tr><td>Perforate</td><td><b>Sable Edge</b> with a Soul Core of Opiloti; lineage support <b>Silas' Hunger</b>; <b>Vaal Artefacts</b> for the Aggravate</td></tr><tr><td>Bloodied Blade</td><td>Haemocrystals and the lineage support <b>Uruk's Smelting</b>; Pin, Sitting Duck and Breaking Pin</td></tr><tr><td>Rage</td><td>Berserk, and <b>Reins of the Lord</b> anointed with Bestial Rage</td></tr><tr><td>Overflow</td><td>Blood of the Arena leech and the fourth ascendancy choice, <b>Abundance</b></td></tr><tr><td>Lava</td><td>Batwing Brume from <b>Belmund's Bane</b> to leave; Raise Shield on <b>Doomgate</b>; the Life flask and Hard to Kill's regeneration while there is nothing to leech</td></tr><tr><td>Dead things</td><td><b>Ryslatha's Coil</b> and the Conviction mastery (Lucky Physical hits); two <b>Ventor's Gambles</b> for the loot</td></tr></tbody></table></div></details>
+      <p class="tnote">Pixel theatre, drawn for this page at level 88. The Shroud, the bats and Doomgate have since left the kit; the sword loop in the middle is the same one he runs today. The strip at the bottom of the screen names what is in play. Numbers are for show. <a href="img/sootsknecht-engage.gif" download>Grab the GIF</a> for your own chat.</p>
+    </section>
 
-      <div class="pair">
-        <div class="wk"><h3>Still open</h3>
-          <p><strong>Movement speed is +16%.</strong> The weakest number on the sheet. Levels 92 and 93 go to Adrenaline Rush.</p>
-          <p><strong>Dexterity is 92; the sword needs 89.</strong> Three points of margin before it switches off.</p>
-          <p><strong>The pixel theatre is out of date.</strong> It still shows the dagger kit. A shield cut is owed.</p>
-        </div>
-        <div class="nx"><h3>Next</h3>
-          <p><strong>A boss hour with the clan.</strong> The reason for all of it.</p>
-          <p><strong>A Megalomaniac jewel</strong> in a third socket, four points away, when the shop pays for it.</p>
-          <p><strong>Corrupted spares.</strong> Cheap copies of his own uniques, each given one Vaal Orb and a prayer.</p>
-        </div>
-      </div>
 
-      <p class="arch">Everything below is the build diary as it stood at level 88</p>
+    <h3 class="sub">The level 88 build on one board</h3>
+    <figure class="board">
+      <a href="img/sootsknecht-blood-economy-4k.webp?v=5" target="_blank" rel="noopener" aria-label="Open the full 4K infographic">
+        <img src="img/sootsknecht-blood-economy-1920.webp?v=5"
+             srcset="img/sootsknecht-blood-economy-960.webp?v=5 960w, img/sootsknecht-blood-economy-1920.webp?v=5 1920w, img/sootsknecht-blood-economy-4k.webp?v=5 3840w"
+             sizes="(max-width:1280px) 100vw, 1280px"
+             alt="Infographic for the level 88 build. A Sankey diagram traces Life from the flask, regeneration and recoup into the Life pool, out through skill costs, Berserk and Silas' Hunger, into Rage, the Bestial Rage anoint, Vaal Artefacts and Reins of the Lord, through Perforate, Bloodied Blade and Rending Dash, and out as an Aggravated bleed, hit damage, Haemocrystals, cashed Blood Loss, Herald of Blood explosions and leech that overflows Life. Below it, a timeline shows every gear slot and house rule from level 50 to 88, ending in a portrait with the character sheet. Side panels list the two weapon sets, the boss loop, and an addendum on the shop: four items, their crafts and what they sold or listed for."
+             width="1920" height="1080" loading="lazy" decoding="async">
+      </a>
+    </figure>
+    <a class="open" href="img/sootsknecht-blood-economy-4k.webp?v=5" target="_blank" rel="noopener">Open the full 4K board</a>
 
+    <details class="vault">
+      <summary>The level 88 diary: rules, loop, blood economy, cost, kit</summary>
+      <div class="prose">
       <h2>The rules came first</h2>
       <p>Sootsknecht is a Death Knight by way of Wraeclast: plate, a two-handed sword, and a habit of paying for everything in his own blood. Before any gear was bought, the constraints were set, and every answer had to fit inside them.</p>
       <ul class="chips">
@@ -565,33 +834,13 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
         </div>
       </div>
 
-      <h2>Where the AI was wrong</h2>
-      <p>These changed the build. The first eight are from the first six days, the next six from the road to 88, and the last five from the shield pivot.</p>
-      <ul class="led">
-        <li><s>"Leave Feasting Blade toggled off."</s><span>It comes with the sword and cannot be toggled. The whole sustain plan was redone.</span></li>
-        <li><s>"Sevira's Devotion does not make Blood Ground."</s><span>The tooltip says it leaves a four second pool. A passive route opened up.</span></li>
-        <li><s>"Duplicity fires on its own."</s><span>It is an active, channelled bait. The dagger plan was redrawn around Shroud.</span></li>
-        <li><s>"Add Darkness to the Rage build."</s><span>They share one bar. Stealth stayed; Darkness went.</span></li>
-        <li><s>"Blood Price is what needs 103 Strength."</s><span>The requirement curve points at Berserk, which is why it may drop on a weapon swap.</span></li>
-        <li><s>"Time Dad means big telegraphed hits."</s><span>A guess. He is the Trial of Chaos boss.</span></li>
-        <li><s>"Glassblower's Baubles will quality your charms."</s><span>They will not. Charms take no quality.</span></li>
-        <li><s>"Put Sevira's Devotion on Batwing Brume."</s><span>The storm does not count as a hit, so no pool. It went back on Rending Dash.</span></li>
-        <li><s>"The Aggravation notable will fire on older bleeds."</s><span>The bleed never lives four seconds. Soot confirmed it had never fired; Vaal Artefacts replaced it.</span></li>
-        <li><s>"Take the Rage guard for the fourth ascendancy."</s><span>The guides said Abundance and so did the test: 3,687 Life on a 2,460 pool.</span></li>
-        <li><s>"Backup Plan is a dead notable."</s><span>With Iron Reflexes both of its lines end up as Armour. It stayed.</span></li>
-        <li><s>"Take Vial of Tainted Blood at 90."</s><span>"No such thing." It was in the planner's data and not in the game. A jewel socket instead.</span></li>
-        <li><s>"Voracious is the anoint."</s><span>"How is Bestial Rage not competitive?" The numbers were run again and Bestial Rage won.</span></li>
-        <li><s>"Clarity for the spare Spirit."</s><span>The knight has no mana. Precision went in.</span></li>
-        <li><s>"Shroud is not locked to daggers."</s><span>The tooltip reads "Requires: Dagger". Soot: "go check your assumptions next time."</span></li>
-        <li><s>"Banners would suit a front-liner."</s><span>"No banner stuff, too static."</span></li>
-        <li><s>"The sword's own Strength will not count toward holding it."</s><span>It does. A plan to shuffle Intelligence nodes and supports was not needed; three small Strength nodes were.</span></li>
-        <li><s>"Legacy of Svalinn is a cheap craft for the shield."</s><span>About 160 Divines. An Ox Idol went in.</span></li>
-        <li><s>"Run these five tests on Blood Ground first."</s><span>"That's too much testing, research yourself first." Four of the five were answered from the game's own text.</span></li>
-      </ul>
-      <p>The lesson for anyone trying this: send screenshots, and do not let the confident answer win an argument with the tooltip.</p>
 
-      <h2 id="shop">Addendum: setting up shop</h2>
-      <p>On December 22 the stash tab was full, so the same loop got pointed at loot: about 110 items pasted in, each one given a verdict. It started badly and that turned out to be the useful part.</p>
+      </div>
+    </details>
+    <details class="vault" id="shop">
+      <summary>Addendum: setting up shop</summary>
+      <div class="prose">
+            <p>On December 22 the stash tab was full, so the same loop got pointed at loot: about 110 items pasted in, each one given a verdict. It started badly and that turned out to be the useful part.</p>
       <p>The first plan sorted items by how good their modifiers looked. A jacket got two Exalted Orbs and half a Divine of reforging marks on that basis. Then Soot ran it through a price overlay: 1,394 matching listings, floor price one Chaos Orb. Four of the next five "Divine" calls failed the same check. A +3 minion amulet, a +3 cold wand and a +4 melee talisman were all worth a few Chaos.</p>
       <p>So the process was rebuilt around the search instead of the guess.</p>
       <ol>
@@ -616,16 +865,11 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
       <p>The reason the sword and the gloves were worth anything showed up when the ladder was checked afterwards. Eviscerate Master at Arms was about 19% of all characters on December 21, it holds a two-handed sword in each hand, and its damage scales with skill levels. Soot had been selling to the most common build in the league without knowing it, which happens to be his own class.</p>
       <p class="note">Prices are asks from one evening, 22 December 2026, at about 305 Exalted or 27.5 Chaos to the Divine. Only the Khanda is a completed sale. Ladder share from poe.ninja as reported by <a href="https://conquestcapped.com/guides/path-of-exile-2/meta-builds/" target="_blank" rel="noopener">ConquestCapped</a>.</p>
 
-    </div>
 
-    <aside>
-      <figure>
-        <img src="img/sootsknecht-sheet-91.webp" alt="Soot's character screen: Sootsknecht, level 91 Master at Arms, Conquerors of Wraeclast league. Strength 177, Dexterity 92, Intelligence 42. Life 3,118, Spirit 180, Armour 79%, Block 36%. Fire, Cold and Lightning resistance 75%, Chaos 57%. Life regeneration 67 per second, 18% of damage taken recouped as Life, Armour 12,996." width="900" height="1205" loading="lazy" decoding="async">
-        <figcaption><b>Level 91</b>Character screen, 26 December</figcaption>
-      </figure>
-    </aside>
+      </div>
+    </details>
   </div>
-</article>
+</section>
 </main>
 
 <footer>
@@ -638,6 +882,24 @@ footer p{margin:5px 0;color:var(--ash);font-size:13.5px}
     <p class="mono"><a href="/">Home</a> · <a href="watch.html">Multi-Stream</a> · <a href="archive/2026-09.html">Archive</a></p>
   </div>
 </footer>
+<script>
+(function(){try{
+  var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(location.hash==='#shop'){var sd=document.getElementById('shop');if(sd){sd.open=true;sd.scrollIntoView();}}
+  if(rm||!('IntersectionObserver' in window))return;
+  var pl=[].slice.call(document.querySelectorAll('[data-plx]')),queued=false;
+  function upd(){queued=false;var vh=window.innerHeight;for(var i=0;i<pl.length;i++){var el=pl[i],r=el.parentNode.getBoundingClientRect();if(r.bottom<-300||r.top>vh+300)continue;var c=(r.top+r.height/2-vh/2)/vh;el.style.transform='translate3d(0,'+(-c*parseFloat(el.getAttribute('data-plx'))*r.height*.5).toFixed(1)+'px,0)';}}
+  window.addEventListener('scroll',function(){if(!queued){queued=true;requestAnimationFrame(upd);}},{passive:true});
+  window.addEventListener('resize',upd);upd();
+  function fmt(v,suf){return Math.round(v).toLocaleString('en-US')+(suf||'');}
+  function run(dur,step,done){var t0=null;function f(t){if(t0===null)t0=t;var k=Math.min(1,(t-t0)/dur);k=1-Math.pow(1-k,3);step(k);if(k<1)requestAnimationFrame(f);else if(done)done();}requestAnimationFrame(f);}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);var t=e.target;
+    if(t.classList.contains('ledger')){[].forEach.call(t.querySelectorAll('[data-n]'),function(d){var a=parseFloat(d.getAttribute('data-from')),b=parseFloat(d.getAttribute('data-n')),s=d.getAttribute('data-suf');run(1400,function(k){d.textContent=fmt(a+(b-a)*k,s);});});}
+    else{var w=t.querySelector('.sk-wipe');if(w){w.setAttribute('width','0');run(2600,function(k){w.setAttribute('width',(1200*k).toFixed(0));});}}
+  });},{threshold:.35});
+  var lg=document.querySelector('.ledger'),sk=document.querySelector('.sk');if(lg)io.observe(lg);if(sk)io.observe(sk);
+}catch(e){}})();
+</script>
 
 </body>
 </html>
