@@ -524,6 +524,20 @@ html.xmas26 .hero .crest-big{display:none}
 html.xmas26 .hero-l img{object-position:50% 42%;filter:saturate(1.05) brightness(.62)}
 html.xmas26 .hero h1{text-shadow:0 4px 30px rgba(0,0,0,.9),0 0 2px #000}
 html:not(.xmas26) .xmas-only{display:none!important}
+/* ---- new year 2027: countdown band and hero fireworks (same season window) ---- */
+#fw{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;mix-blend-mode:screen}
+.hero-in{z-index:2}
+.ny{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:clamp(14px,3vw,34px);flex-wrap:wrap;
+  padding:clamp(16px,2.4vw,24px) var(--pad);border-bottom:1px solid var(--rule);
+  background:radial-gradient(60% 140% at 50% 0%,rgba(243,216,142,.16),transparent 70%),rgba(8,14,11,.92);text-align:center}
+.ny-t{margin:0;font:900 clamp(18px,2.6vw,28px)/1.1 'Cinzel Decorative',Cinzel,serif;letter-spacing:.06em;color:var(--bone)}
+.ny-t b{color:var(--ember-lit);font-weight:900;text-shadow:0 0 18px rgba(243,216,142,.45)}
+.ny-s{margin:6px 0 0;font:400 10px/1.4 'Share Tech Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:var(--ash)}
+.ny .cd{margin-top:0;justify-content:center}
+.ny .cd div{border-color:rgba(243,216,142,.4)}
+.ny .cd b{color:var(--ember-lit)}
+.ny.done .cd{display:none}
+@media(prefers-reduced-motion:reduce){#fw{display:none}}
 .mcrest{display:block;width:min(260px,58vw);height:auto;margin:0 auto 14px;filter:drop-shadow(0 10px 30px rgba(0,0,0,.6))}
 </style>
 </head>
@@ -581,10 +595,11 @@ html:not(.xmas26) .xmas-only{display:none!important}
     <script>if(!document.documentElement.classList.contains("xmas26")){var h=document.getElementById("heroImg");h.srcset="img/hero-myervale-960.webp 960w, img/hero-myervale.webp 1920w";h.src="img/hero-myervale.webp";h.alt="Myervale, the HIGE town in Enshrouded, under a wall of waterfalls";}</script>
   </div>
   <div class="hero-scan"></div>
+  <canvas id="fw" class="xmas-only" aria-hidden="true"></canvas>
   <div class="hero-in" id="heroIn">
     <img class="crest-big" id="crest" src="img/hige-logo-524.webp" alt="HIGE.GG crest" width="524" height="617" fetchpriority="high">
     <h1 id="wordmark">HIGE</h1>
-    <p class="kick">Est. 1995 · Thirty Years Deep · Happy Holidays from the Hold</p>
+    <p class="kick" id="kick">Est. 1995 · Thirty Years Deep · Happy Holidays · Here Comes 2027</p>
     <div class="cta">
       <a class="btn hot" href="watch.html">Watch the Grid</a>
       <a class="btn" href="#launches">Headliners</a>
@@ -594,9 +609,23 @@ html:not(.xmas26) .xmas-only{display:none!important}
   </div>
 </section>
 
+<div class="ny xmas-only" id="ny" role="timer" aria-label="Countdown to the new year">
+  <div>
+    <p class="ny-t" id="nyT">Ringing In <b>2027</b></p>
+    <p class="ny-s" id="nyS">Midnight, your time · see you on the other side</p>
+  </div>
+  <div class="cd">
+    <div><b data-ny="d">--</b><i>Days</i></div>
+    <div><b data-ny="h">--</b><i>Hrs</i></div>
+    <div><b data-ny="m">--</b><i>Min</i></div>
+    <div><b data-ny="s">--</b><i>Sec</i></div>
+  </div>
+</div>
+
 <div class="ticker" aria-hidden="true">
   <div>
     <span>&#10052;&#65038; Happy holidays from <b>&lt;HIGE&gt;</b></span>
+    <span>&#10022; Ringing in <b>2027</b> · happy new year from the Hold</span>
     <span><b>Harold</b> is collecting epics in Kunark</span>
     <span><b>PoE2 co-op</b> · eight exiles · squads of three to five</span>
     <span><b>Jibbish</b> is still building in Embervale</span>
@@ -604,6 +633,7 @@ html:not(.xmas26) .xmas-only{display:none!important}
     <span>Tigers vs Pirates <b>this week</b></span>
     <span>Merch has <b>landed</b> · first orders on doorsteps</span>
     <span>&#10052;&#65038; Happy holidays from <b>&lt;HIGE&gt;</b></span>
+    <span>&#10022; Ringing in <b>2027</b> · happy new year from the Hold</span>
     <span><b>Harold</b> is collecting epics in Kunark</span>
     <span><b>PoE2 co-op</b> · eight exiles · squads of three to five</span>
     <span><b>Jibbish</b> is still building in Embervale</span>
@@ -1323,6 +1353,67 @@ html:not(.xmas26) .xmas-only{display:none!important}
       [].slice.call(document.querySelectorAll('.rv')).forEach(function(el){ el.classList.add('in'); });
     }catch(e){}
   }
+})();
+
+/* ---- new year: countdown to local midnight and hero fireworks; own scope, never blocks the page ---- */
+(function(){
+  try{
+    if(!document.documentElement.classList.contains('xmas26')) return;
+    var band = document.getElementById('ny'), n = {}, timer = 0;
+    var target = new Date(2027,0,1,0,0,0).getTime();
+    ['d','h','m','s'].forEach(function(k){ n[k] = document.querySelector('[data-ny="'+k+'"]'); });
+    function p2(v){ return (v<10?'0':'')+v; }
+    function done(){
+      if(band) band.classList.add('done');
+      var t = document.getElementById('nyT'), u = document.getElementById('nyS'), k = document.getElementById('kick');
+      if(t) t.innerHTML = 'Happy New Year <b>2027</b>';
+      if(u) u.textContent = 'From everyone in <HIGE> · thirty years deep and counting';
+      if(k) k.textContent = 'Est. 1995 · Thirty Years Deep · Happy New Year 2027';
+      if(timer) clearInterval(timer);
+    }
+    function tick(){
+      var gap = target - Date.now();
+      if(gap <= 0){ done(); return; }
+      var s = Math.floor(gap/1000);
+      if(n.d) n.d.textContent = Math.floor(s/86400);
+      if(n.h) n.h.textContent = p2(Math.floor(s/3600)%24);
+      if(n.m) n.m.textContent = p2(Math.floor(s/60)%60);
+      if(n.s) n.s.textContent = p2(s%60);
+    }
+    tick(); if(target > Date.now()) timer = setInterval(tick,1000);
+
+    var cv = document.getElementById('fw');
+    if(!cv || !cv.getContext || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var ctx = cv.getContext('2d'), W = 0, H = 0, parts = [], raf = 0, next = 0, seen = true;
+    var COLS = ['243,216,142','226,70,60','190,225,255','255,255,255','120,200,150'];
+    function size(){ var r = cv.getBoundingClientRect(), d = Math.min(window.devicePixelRatio||1,2);
+      W = r.width; H = r.height; cv.width = W*d; cv.height = H*d; ctx.setTransform(d,0,0,d,0,0); }
+    function burst(){
+      var x = W*(.12+Math.random()*.76), y = H*(.12+Math.random()*.38), c = COLS[Math.floor(Math.random()*COLS.length)];
+      var cnt = W < 700 ? 26 : 44, sp = 2.2+Math.random()*2.2;
+      for(var i=0;i<cnt;i++){ var a = Math.PI*2*i/cnt + Math.random()*.2, v = sp*(.55+Math.random()*.6);
+        parts.push({x:x,y:y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,c:c}); }
+    }
+    function frame(t){
+      raf = 0;
+      if(!seen || document.hidden) return;
+      ctx.clearRect(0,0,W,H);
+      if(t > next && parts.length < 220){ burst(); next = t + 1400 + Math.random()*2200; }
+      for(var i=parts.length-1;i>=0;i--){ var q = parts[i];
+        q.x += q.vx; q.y += q.vy; q.vy += .018; q.vx *= .985; q.vy *= .985; q.l -= .011;
+        if(q.l <= 0){ parts.splice(i,1); continue; }
+        ctx.fillStyle = 'rgba('+q.c+','+(q.l*.9)+')';
+        ctx.beginPath(); ctx.arc(q.x,q.y,1.5+q.l*1.8,0,6.283); ctx.fill(); }
+      raf = requestAnimationFrame(frame);
+    }
+    function kick(){ if(!raf) raf = requestAnimationFrame(frame); }
+    size(); window.addEventListener('resize', size);
+    document.addEventListener('visibilitychange', kick);
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ seen = es[0].isIntersecting; if(seen) kick(); }).observe(cv);
+    }
+    kick();
+  }catch(e){}
 })();
 
 /* ---- holiday snow: own scope, own try, never blocks the page ---- */
