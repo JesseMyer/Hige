@@ -24,6 +24,8 @@
     <image:image><image:loc>https://hige.gg/img/coop-tat-portrait.webp</image:loc></image:image>
     <image:image><image:loc>https://hige.gg/img/coop-kody-chunks.webp</image:loc></image:image>
     <image:image><image:loc>https://hige.gg/img/coop-tat-throne.webp</image:loc></image:image>
+    <image:image><image:loc>https://hige.gg/img/coop-quij.webp</image:loc></image:image>
+    <image:image><image:loc>https://hige.gg/img/coop-capin.webp</image:loc></image:image>
   </url>
   <url><loc>https://hige.gg/watch</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hige.gg/archive/2026-09</loc><lastmod>2026-12-08</lastmod><changefreq>never</changefreq><priority>0.3</priority></url>
